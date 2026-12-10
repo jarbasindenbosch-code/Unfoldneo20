@@ -106178,7 +106178,7 @@ KRITIEK \u2014 GEEN AANNAMES: vul een onderdeel UITSLUITEND wanneer de antwoorde
                     go("thuis");
                     return;
                   }
-                  setActiveChallengeRoute(np.route && np.route !== "bsm" ? "bsm" : null);
+                  setActiveChallengeRoute(np.route === "bsm" ? null : "bsm");
                   go("builder");
                 }
               },
