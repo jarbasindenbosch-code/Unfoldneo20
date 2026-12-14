@@ -64736,6 +64736,68 @@ button.pres-optie:disabled{opacity:.6;cursor:progress}
 .bk-tekstknop{display:inline-flex;align-items:center;gap:7px;padding:8px 4px;border:0;background:none;font:inherit;font-size:.88rem;font-weight:600;color:#55534E;cursor:pointer}
 .bk-tekstknop:hover{color:var(--accent-diep)}
 .bk-tekstknop.is-klein{font-size:.78rem;padding:4px}
+/* \u2500\u2500 v115.0 GROW Theme Picker \u2500\u2500 */
+.gtp-vak{max-width:min(760px,100%)!important;background:var(--bg,#F4F3EF)!important;padding:18px 20px!important;overflow:hidden!important;display:flex;flex-direction:column}
+.gtp{display:flex;flex-direction:column;min-height:0;gap:12px}
+.gtp-vak .gtp{max-height:calc(min(85vh,85dvh) - 96px)}
+.gtp-kop{display:grid;gap:8px;flex:0 0 auto}
+.gtp-zoek{display:flex;align-items:center;gap:8px;height:42px;padding:0 12px;border-radius:12px;background:#fff;border:1px solid var(--lijn-fijn,rgba(28,27,25,.1));color:#55534E}
+.gtp-zoek:focus-within{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-zacht)}
+.gtp-zoek-invoer{flex:1;min-width:0;border:0;outline:0;background:transparent;font:inherit;font-size:.92rem;color:var(--inkt)}
+.gtp-pad{display:flex;flex-wrap:wrap;align-items:center;gap:4px;font-size:.8rem;color:var(--grijs);min-height:24px}
+.gtp-pad-stap{border:0;background:none;font:inherit;font-weight:600;color:#55534E;cursor:pointer;padding:2px 4px;border-radius:6px}
+.gtp-pad-stap:hover{color:var(--accent-diep)}
+.gtp-pad-nu{font-weight:700;color:var(--inkt);padding:2px 4px}
+.gtp-pad-pijl{color:var(--grijs)}
+.gtp-lijst{overflow:auto;min-height:0;flex:1 1 auto;padding:2px;animation:gtpIn .22s ease}
+@keyframes gtpIn{from{opacity:0;transform:translateX(8px)}to{opacity:1;transform:none}}
+.gtp-routes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.gtp-route{display:grid;grid-template-columns:40px 1fr 16px;align-items:center;gap:12px;text-align:left;padding:14px;border-radius:14px;background:#fff;border:1px solid var(--lijn-fijn,rgba(28,27,25,.1));font:inherit;color:var(--inkt);cursor:pointer;min-height:84px}
+.gtp-route-icoon{display:grid;place-items:center;width:40px;height:40px;border-radius:12px;background:var(--bg,#F4F3EF);color:#4A4844}
+.gtp-route-tekst{display:grid;gap:3px;min-width:0}
+.gtp-route-tekst b{font-size:.95rem;font-weight:750;line-height:1.25}
+.gtp-route-tekst span{font-size:.8rem;line-height:1.35;color:var(--grijs)}
+.gtp-pijl{color:#A9A6A0}
+.gtp-themas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.gtp-thema{display:grid;grid-template-columns:28px 1fr auto;align-items:center;gap:8px;text-align:left;padding:10px 10px;border-radius:12px;background:#fff;border:1px solid var(--lijn-fijn,rgba(28,27,25,.1));font:inherit;color:var(--inkt);cursor:pointer;min-height:52px}
+.gtp-thema-icoon{display:grid;place-items:center;width:28px;height:28px;border-radius:8px;background:var(--bg,#F4F3EF);color:#4A4844}
+.gtp-thema-naam{font-size:.86rem;font-weight:650;line-height:1.25;min-width:0;overflow-wrap:break-word;hyphens:auto}
+.gtp-subs{display:inline-flex;align-items:center;gap:1px;font-size:.72rem;font-weight:600;color:var(--grijs);font-variant-numeric:tabular-nums}
+.gtp-subrijen,.gtp-resultaten{display:grid;gap:6px;list-style:none;margin:0;padding:0}
+.gtp-rij{display:flex;align-items:center;gap:10px;width:100%;text-align:left;padding:10px 12px;border-radius:12px;background:#fff;border:1px solid var(--lijn-fijn,rgba(28,27,25,.1));font:inherit;color:var(--inkt);cursor:pointer;min-height:46px}
+.gtp-rij.is-alle{background:transparent;border-style:dashed;margin-bottom:8px}
+.gtp-rij-icoon{display:grid;place-items:center;width:26px;height:26px;flex:0 0 auto;color:#4A4844}
+.gtp-rij-tekst{display:grid;gap:2px;flex:1;min-width:0}
+.gtp-rij-tekst b{font-size:.88rem;font-weight:650}
+.gtp-context{font-size:.75rem;color:var(--grijs);line-height:1.3}
+.gtp-soort{font-size:.7rem;font-weight:600;color:var(--grijs);flex:0 0 auto}
+.gtp-route:hover,.gtp-thema:hover,.gtp-rij:hover{border-color:var(--accent-rand)}
+.gtp-route.is-aan,.gtp-thema.is-aan,.gtp-rij.is-aan{border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent);color:var(--inkt)}
+.gtp-route.is-aan .gtp-route-icoon,.gtp-thema.is-aan .gtp-thema-icoon{background:var(--accent-zacht);color:var(--accent-diep)}
+.gtp-rij.is-aan svg{color:var(--accent-diep)}
+.gtp-route:focus-visible,.gtp-thema:focus-visible,.gtp-rij:focus-visible,.gtp-pad-stap:focus-visible,.gtp-tekstknop:focus-visible,.gtp-mini:focus-visible,.okv-chip-thema:focus-visible{outline:2.5px solid var(--accent);outline-offset:2px}
+.gtp-eigen{display:grid;gap:6px;margin-top:14px;padding-top:12px;border-top:1px solid var(--lijn-fijn,rgba(28,27,25,.1))}
+.gtp-eigen-kop{font-size:.74rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--grijs)}
+.gtp-eigen-rij{display:flex;gap:6px;align-items:center}
+.gtp-mini{display:grid;place-items:center;width:40px;height:40px;border-radius:10px;border:1px solid var(--lijn-fijn,rgba(28,27,25,.1));background:#fff;color:#55534E;cursor:pointer;flex:0 0 auto}
+.gtp-tekstknop{display:inline-flex;align-items:center;gap:6px;border:0;background:none;font:inherit;font-size:.84rem;font-weight:600;color:#55534E;cursor:pointer;padding:8px 4px;justify-self:start}
+.gtp-tekstknop:hover{color:var(--accent-diep)}
+.gtp-eigen-sub{display:flex;gap:8px;align-items:center;margin-top:6px}
+.gtp-eigen-sub .field{flex:1;min-width:0}
+.gtp-voet{display:flex;flex-wrap:wrap;align-items:center;gap:8px;flex:0 0 auto;padding-top:10px;border-top:1px solid var(--lijn-fijn,rgba(28,27,25,.1))}
+.bk-themafilter{text-align:left;cursor:pointer;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.eth-groep{display:block;margin:10px 0 6px;font-size:.72rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--grijs)}
+.gtp-leeg{margin:8px 2px;color:var(--grijs);font-size:.88rem}
+.gtp.is-inline .gtp-lijst{max-height:340px}
+.studio-themaknop{display:flex;align-items:center;gap:10px;width:100%;text-align:left;padding:10px 12px;border-radius:12px;background:#fff;border:1px solid var(--lijn-fijn,rgba(28,27,25,.12));font:inherit;color:var(--inkt);cursor:pointer;min-height:44px}
+.studio-themaknop:hover{border-color:var(--accent-rand)}
+.studio-themaknop .gtp-context{display:block}
+.okv-chip-thema{max-width:min(460px,100%);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.okv-chip-thema > span{overflow:hidden;text-overflow:ellipsis}
+.okv-themamelding{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:8px 0 0;font-size:.8rem;color:var(--grijs)}
+@media (max-width:620px){.gtp-routes{grid-template-columns:1fr}.gtp-route{min-height:68px}.gtp-themas{grid-template-columns:1fr 1fr}.gtp-thema{grid-template-columns:28px 1fr;grid-template-areas:"i s" "n n";align-items:start;row-gap:6px}.gtp-thema-icoon{grid-area:i}.gtp-subs{grid-area:s;justify-self:end}.gtp-thema-naam{grid-area:n;font-size:.84rem}.gtp-vak{padding:14px!important}}
+@media (max-width:380px){.gtp-themas{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.gtp-lijst{animation:none}}
 /* het raster: maximaal vier kolommen, nooit te smal */
 .bk-raster{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(max(250px,calc((100% - 54px)/4)),1fr));align-items:stretch}
 .bk{position:relative;display:flex;flex-direction:column;min-width:0;background:#fff;border-radius:16px;border:1px solid var(--lijn-fijn,rgba(28,27,25,.07));overflow:hidden;transition:box-shadow .2s ease,transform .2s ease}
@@ -82118,6 +82180,10 @@ UNFOLD INTELLIGENCE CORE (enige AI-beslislaag \u2014 alle engine-signalen ge\xEF
       }
     }
   }
+  var SUBTHEMA_BEELD = {};
+  var SUBTHEMA_BEELD_POSITIE = {};
+  Object.assign(THEMA_ACHTERGROND, SUBTHEMA_BEELD);
+  Object.assign(THEMA_FOTO_POSITIE, SUBTHEMA_BEELD_POSITIE);
   function ThemaKaart({ thema, actief, onClick, vergrendeld, lockTekst, aanbevolen }) {
     const foto = THEMA_ACHTERGROND[thema.key];
     return /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)(
@@ -93911,6 +93977,7 @@ ${String(stapTekst).slice(0, 900)}` : ""
       titel: "",
       beschrijving: "",
       thema: "",
+      leerroute: "",
       themaEigen: "",
       subthema: "",
       subthemaEigen: "",
@@ -94186,11 +94253,29 @@ ${String(stapTekst).slice(0, 900)}` : ""
     ];
     return r;
   }
+  function studioNeoThemaContext(d) {
+    const route = studioLeerroute(d || {});
+    const key = d && d.thema === "eigen" ? d.eigenThema && d.eigenThema.koppeling || "" : d && d.thema || "";
+    const richting = GROEI_AI_RICHTING && GROEI_AI_RICHTING[key] || TALENT_AI_RICHTING && TALENT_AI_RICHTING[key] || "";
+    return {
+      leerroute: route ? LEERROUTE_NAAM[route] : "",
+      leerrouteRegel: route ? LEERROUTE_AI_REGEL[route] : "",
+      thema: d && d.thema ? studioThemaLabel(d) : "",
+      subthema: d ? studioSubLabel(d) : "",
+      themaRichting: richting,
+      leerdoelen: (d && Array.isArray(d.leerdoelen) ? d.leerdoelen : []).slice(0, 5),
+      werkvormKeuze: d && d.werkvormen || [],
+      tijdsduur: d ? studioTijd(d) : "",
+      uitdagingsniveau: d && d.niveau || "",
+      ...route === "bsm" ? { route: "bsm" } : {}
+    };
+  }
   async function studioNeoVoorstel({ prompt, basis, platformNeo, gebruiker }) {
     const vraag2 = studioTekst(prompt, 900);
     const contextTekst = {
       rol: "docent",
       studio: true,
+      ...studioNeoThemaContext(basis),
       thema: basis.thema ? studioThemaLabel(basis) : "",
       niveau: basis.niveau,
       challengeType: basis.challengeType,
@@ -94200,7 +94285,8 @@ ${String(stapTekst).slice(0, 900)}` : ""
     };
     let via = null, fout = null;
     try {
-      const r = await askNeo({ action: "studio_design", question: vraag2 || "Ontwerp een " + (STUDIO_TYPE_NAAM[basis.challengeType] || "Core Challenge") + " over " + (studioThemaLabel(basis) || "een thema naar keuze"), context: contextTekst, viaPlatform: platformNeo });
+      const regel = contextTekst.leerrouteRegel ? "\n" + contextTekst.leerrouteRegel : "";
+      const r = await askNeo({ action: "studio_design", question: (vraag2 || "Ontwerp een " + (STUDIO_TYPE_NAAM[basis.challengeType] || "Core Challenge") + " over " + (studioThemaLabel(basis) || "een thema naar keuze") + (contextTekst.subthema ? " (subthema: " + contextTekst.subthema + ")" : "")) + regel, context: contextTekst, viaPlatform: platformNeo });
       const json = studioJsonUit(r && r.answer);
       if (json && json.titel) {
         via = "neo";
@@ -94664,7 +94750,7 @@ ${String(stapTekst).slice(0, 900)}` : ""
     if (!t || typeof t !== "object") return null;
     const naam = studioTekst(t.naam, 60);
     if (!naam) return null;
-    const koppeling = THEMAS.some((x) => x.key === t.koppeling) ? t.koppeling : "";
+    const koppeling = growThemaBestaat(t.koppeling) ? t.koppeling : "";
     const subKoppeling = koppeling && (SUBTHEMAS[koppeling] || []).includes(t.subKoppeling) ? t.subKoppeling : "";
     return {
       id: /^th-[A-Za-z0-9_-]{1,40}$/.test(String(t.id || "")) ? String(t.id) : "th-" + nieuwId(),
@@ -94688,7 +94774,8 @@ ${String(stapTekst).slice(0, 900)}` : ""
       const b = studioBeeldSchoon(d.eigenThema.beeld);
       if (b) return b;
       if (d.eigenThema.koppeling && THEMA_ACHTERGROND[d.eigenThema.koppeling]) return { soort: "grow", ref: d.eigenThema.koppeling };
-    } else if (d.thema && THEMA_ACHTERGROND[d.thema]) return { soort: "grow", ref: d.thema };
+    } else if (d.thema && d.subthema && d.subthema !== "eigen" && THEMA_ACHTERGROND[d.thema + "::" + d.subthema]) return { soort: "grow", ref: d.thema + "::" + d.subthema };
+    else if (d.thema && THEMA_ACHTERGROND[d.thema]) return { soort: "grow", ref: d.thema };
     const sp = sportBeeldBijTekst([d.titel, d.situatie].filter(Boolean).join(" "));
     return sp ? { soort: "sport", ref: sp.key } : null;
   }
@@ -94696,7 +94783,7 @@ ${String(stapTekst).slice(0, 900)}` : ""
     const huidig = studioBeeldSchoon(waarde);
     const [tab, setTab] = (0, import_react3.useState)(() => huidig ? huidig.soort === "upload" ? "upload" : huidig.soort === "grow" ? "grow" : "sport" : start);
     const [sub, setSub] = (0, import_react3.useState)(() => huidig && (huidig.soort === "natuur" || huidig.soort === "omgeving") ? "omgeving" : "foto");
-    const fotoThemas = THEMAS.filter((x) => THEMA_ACHTERGROND[x.key]);
+    const fotoGroepen = growThemaStructuur().map((r) => ({ ...r, themas: r.themas.filter((x) => THEMA_ACHTERGROND[x.key]) })).filter((r) => r.themas.length);
     const tegel = (b, label, key) => {
       const aan = !!(huidig && huidig.soort === b.soort && huidig.ref === b.ref);
       return /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("button", { type: "button", className: "eth-tegel" + (aan ? " is-aan" : ""), "aria-pressed": aan ? "true" : "false", "aria-label": label, "data-beeld": b.soort + ":" + b.ref, onClick: () => onKies(aan ? null : b), children: [
@@ -94709,7 +94796,10 @@ ${String(stapTekst).slice(0, 900)}` : ""
       tab === "sport" && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { className: "eth-sub", role: "group", "aria-label": "Soort sportachtergrond", children: [["foto", "Sportfoto's"], ["omgeving", "Sportomgevingen"]].map(([k, l]) => /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("button", { type: "button", className: "studio-pil is-klein" + (sub === k ? " is-aan" : ""), "aria-pressed": sub === k ? "true" : "false", "data-beeldsub": k, onClick: () => setSub(k), children: l }, k)) }),
       tab === "sport" && sub === "foto" && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { className: "eth-raster", role: "group", "aria-label": "Sportfoto's", children: SPORT_BEELDEN.map((x) => tegel({ soort: "sport", ref: x.key }, "Sportfoto: " + x.naam, x.key)) }),
       tab === "sport" && sub === "omgeving" && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { className: "eth-raster", role: "group", "aria-label": "Sportomgevingen", children: OMGEVINGEN.map((o) => tegel({ soort: "omgeving", ref: o.key }, "Sportomgeving: " + o.naam, o.key)) }),
-      tab === "grow" && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { className: "eth-raster", role: "group", "aria-label": "Thema-afbeeldingen", children: fotoThemas.map((x) => tegel({ soort: "grow", ref: x.key }, "Afbeelding van " + x.label, x.key)) }),
+      tab === "grow" && fotoGroepen.map((r) => /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)(import_react3.Fragment, { children: [
+        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "eth-groep", children: r.naam }),
+        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { className: "eth-raster", role: "group", "aria-label": "Thema-afbeeldingen " + r.naam, children: r.themas.map((x) => tegel({ soort: "grow", ref: x.key }, "Afbeelding van " + x.label, x.key)) })
+      ] }, r.key)),
       tab === "upload" && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(StudioEigenBeeld, { waarde: huidig && huidig.soort === "upload" ? huidig : null, onKies }),
       huidig && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("button", { type: "button", className: "studio-pil is-klein eth-geen", "data-beeld": "auto", onClick: () => onKies(null), children: [
         /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: "refresh", size: 13 }),
@@ -95675,7 +95765,7 @@ ${String(stapTekst).slice(0, 900)}` : ""
       const s2 = studioThemaSchoon({ ...t, gewijzigd: (/* @__PURE__ */ new Date()).toISOString() });
       if (s2) onBewaar(s2);
     };
-    const fotoThemas = THEMAS.filter((x) => THEMA_ACHTERGROND[x.key]);
+    const fotoGroepen = growThemaStructuur().map((r) => ({ ...r, themas: r.themas.filter((x) => THEMA_ACHTERGROND[x.key]) })).filter((r) => r.themas.length);
     return /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)(PfPaneel, { titel: start && start.id ? "Eigen thema bewerken" : "Eigen thema maken", sub: "Alleen zichtbaar voor jou, tenzij je het binnen je school deelt", icoon: "kiem", toon: "groen", breed: 820, onSluit, children: [
       /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "eth", children: [
         /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "eth-velden", children: [
@@ -95684,7 +95774,7 @@ ${String(stapTekst).slice(0, 900)}` : ""
           /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "studio-twee", children: [
             /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(StudioVeld, { label: "Koppelen aan GROW-thema", hint: "Groei en competenties tellen dan mee in dat thema.", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("select", { className: "field studio-select", value: t.koppeling, onChange: (e) => zetT({ koppeling: e.target.value, subKoppeling: "" }), "aria-label": "Koppelen aan GROW-thema", children: [
               /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("option", { value: "", children: "Niet koppelen" }),
-              THEMAS.map((x) => /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("option", { value: x.key, children: x.label }, x.key))
+              growThemaStructuur().map((r) => /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("optgroup", { label: r.naam, children: r.themas.map((x) => /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("option", { value: x.key, children: x.label }, x.key)) }, r.key))
             ] }) }),
             /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(StudioVeld, { label: "Subthema", hint: t.koppeling ? "Optioneel." : "Kies eerst een GROW-thema.", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("select", { className: "field studio-select", value: t.subKoppeling, disabled: !t.koppeling, onChange: (e) => zetT({ subKoppeling: e.target.value }), "aria-label": "Subthema van het gekoppelde thema", children: [
               /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("option", { value: "", children: "Geen subthema" }),
@@ -95694,13 +95784,16 @@ ${String(stapTekst).slice(0, 900)}` : ""
           /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "studio-veld", children: [
             /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "studio-label", children: "Afbeelding" }),
             /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { className: "lv-schakel eth-tabs", role: "tablist", "aria-label": "Soort afbeelding", children: [["grow", "GROW-afbeelding"], ["sport", "Sportfoto's"], ["omgeving", "Sportomgevingen"], ["upload", "Eigen afbeelding"]].map(([k, l]) => /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("button", { type: "button", role: "tab", "aria-selected": tab === k, className: "lv-schakel-knop" + (tab === k ? " is-aan" : ""), onClick: () => setTab(k), children: l }, k)) }),
-            tab === "grow" && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { className: "eth-raster", role: "group", "aria-label": "GROW-afbeeldingen", children: fotoThemas.map((x) => {
-              const aan = t.beeld && t.beeld.soort === "grow" && t.beeld.ref === x.key;
-              return /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("button", { type: "button", className: "eth-tegel" + (aan ? " is-aan" : ""), "aria-pressed": aan ? "true" : "false", "aria-label": "Afbeelding van " + x.label, onClick: () => zetT({ beeld: { soort: "grow", ref: x.key } }), children: [
-                /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(StudioBeeld, { beeld: { soort: "grow", ref: x.key }, className: "is-tegel" }),
-                /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "eth-tegel-naam", children: x.label })
-              ] }, x.key);
-            }) }),
+            tab === "grow" && fotoGroepen.map((r) => /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)(import_react3.Fragment, { children: [
+              /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "eth-groep", children: r.naam }),
+              /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { className: "eth-raster", role: "group", "aria-label": "GROW-afbeeldingen " + r.naam, children: r.themas.map((x) => {
+                const aan = t.beeld && t.beeld.soort === "grow" && t.beeld.ref === x.key;
+                return /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("button", { type: "button", className: "eth-tegel" + (aan ? " is-aan" : ""), "aria-pressed": aan ? "true" : "false", "aria-label": "Afbeelding van " + x.label, onClick: () => zetT({ beeld: { soort: "grow", ref: x.key } }), children: [
+                  /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(StudioBeeld, { beeld: { soort: "grow", ref: x.key }, className: "is-tegel" }),
+                  /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "eth-tegel-naam", children: x.label })
+                ] }, x.key);
+              }) })
+            ] }, r.key)),
             tab === "sport" && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { className: "eth-raster", role: "group", "aria-label": "Sportfoto's", children: SPORT_BEELDEN.map((x) => {
               const aan = t.beeld && t.beeld.soort === "sport" && t.beeld.ref === x.key;
               return /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("button", { type: "button", className: "eth-tegel" + (aan ? " is-aan" : ""), "aria-pressed": aan ? "true" : "false", "aria-label": "Sportfoto: " + x.naam, onClick: () => zetT({ beeld: { soort: "sport", ref: x.key } }), children: [
@@ -95769,42 +95862,357 @@ ${String(stapTekst).slice(0, 900)}` : ""
       ] })
     ] });
   }
-  function StudioThemaKiezer({ d, themas, onKiesGrow, onKiesEigen, onNieuw, compact }) {
-    const waarde = d.thema === "eigen" ? "eigen:" + (d.eigenThema && d.eigenThema.id || "") : d.thema || "";
-    const eigen = themas || [];
-    return /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)(
-      "select",
-      {
-        className: "field studio-select",
-        value: eigen.some((x) => "eigen:" + x.id === waarde) || d.thema !== "eigen" ? waarde : "eigen:los",
-        "aria-label": "Thema",
-        "data-studio": "thema",
-        onChange: (e) => {
-          const v = e.target.value;
-          if (v === "+nieuw") {
-            onNieuw();
-            return;
-          }
-          if (v.startsWith("eigen:")) {
-            const t = eigen.find((x) => "eigen:" + x.id === v);
-            if (t) onKiesEigen(t);
-            return;
-          }
-          onKiesGrow(v);
-        },
-        children: [
-          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("option", { value: "", children: compact ? "Thema" : "Kies een thema" }),
-          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("optgroup", { label: "GROW-thema's", children: THEMAS.map((t) => /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("option", { value: t.key, children: t.label }, t.key)) }),
-          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("optgroup", { label: "Bewegen, Sport & Maatschappij", children: BSM_THEMAS.map((t) => /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("option", { value: t.key, children: t.label }, t.key)) }),
-          "   ",
-          (eigen.length > 0 || d.thema === "eigen") && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("optgroup", { label: "Mijn thema's", children: [
-            eigen.map((t) => /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("option", { value: "eigen:" + t.id, children: t.naam }, t.id)),
-            d.thema === "eigen" && !eigen.some((x) => "eigen:" + x.id === waarde) && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("option", { value: "eigen:los", children: studioThemaLabel(d) })
-          ] }),
-          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("option", { value: "+nieuw", children: "+ Eigen thema maken\u2026" })
-        ]
+  var LEERROUTE_VOLGORDE = ["groei", "topsport", "talent", "bsm"];
+  var LEERROUTE_NAAM = { groei: "Persoonlijke groei", topsport: "Topsport & School", talent: "Talent & Ambitie", bsm: "Bewegen, Sport & Maatschappij" };
+  var LEERROUTE_KORT = {
+    groei: "Studie, planning, motivatie en persoonlijke ontwikkeling.",
+    topsport: "School combineren met intensieve sport.",
+    talent: "Een passie of talent naast school, breder dan sport.",
+    bsm: "Bewegen, sport organiseren en anderen begeleiden."
+  };
+  var LEERROUTE_AI_REGEL = {
+    groei: "Leerroute Persoonlijke groei: voor \xE1lle leerlingen, ook zonder sport. Geen topsport-, wedstrijd- of trainingscontext tenzij de docent daar zelf om vraagt.",
+    topsport: "Leerroute Topsport & School: de combinatie van school en intensieve sport \u2014 trainen, presteren, herstellen en plannen.",
+    talent: "Leerroute Talent & Ambitie: talent is breder dan sport \u2014 kunst, muziek, dans, media, ondernemen, techniek, maatschappelijke impact en persoonlijke ambitie. Ga niet uit van sporttalent.",
+    bsm: "Leerroute Bewegen, Sport & Maatschappij (het havo-vak BSM): bewegen en sportvaardigheden, lesgeven, organiseren, begeleiden en de maatschappelijke betekenis van sport. Geen topsportcontext; een uitdaging telt niet vanzelf mee voor het PTA."
+  };
+  var _growThemaStructuur = null;
+  function growThemaStructuur() {
+    if (_growThemaStructuur) return _growThemaStructuur;
+    _growThemaStructuur = LEERROUTE_VOLGORDE.map((r) => ({
+      key: r,
+      naam: LEERROUTE_NAAM[r],
+      kort: LEERROUTE_KORT[r],
+      themas: (themasVoorRoute(r) || []).filter((t) => t && t.key).map((t) => ({ key: t.key, label: t.label, desc: t.kort || t.desc || "", route: r, subs: [...SUBTHEMAS[t.key] || []] }))
+    }));
+    return _growThemaStructuur;
+  }
+  function growThemaVind(key) {
+    if (!key) return null;
+    for (const r of growThemaStructuur()) {
+      const t = r.themas.find((x) => x.key === key);
+      if (t) return t;
+    }
+    return null;
+  }
+  var growThemaBestaat = (k) => !!growThemaVind(k);
+  function studioLeerroute(d) {
+    if (!d) return "";
+    const t = d.thema === "eigen" ? d.eigenThema && d.eigenThema.koppeling || "" : d.thema;
+    const g = growThemaVind(t);
+    if (g) return g.route;
+    return ROUTE_KEYS.includes(d.leerroute) ? d.leerroute : "";
+  }
+  var growZoekNorm = (t) => String(t || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/&/g, " en ").replace(/\s+/g, " ").trim();
+  function growThemaZoek(vraag2, { metRoutes = false } = {}) {
+    const q = growZoekNorm(vraag2);
+    if (q.length < 2) return [];
+    const delen = q.split(" ").filter(Boolean);
+    const past = (t) => {
+      const n = growZoekNorm(t);
+      return delen.every((d) => n.includes(d));
+    };
+    const uit = [];
+    for (const r of growThemaStructuur()) {
+      if (metRoutes && past(r.naam)) uit.push({ soort: "route", route: r.key, thema: "", sub: "", score: 0 });
+      for (const t of r.themas) {
+        if (past(t.label)) uit.push({ soort: "thema", route: r.key, thema: t.key, sub: "", score: growZoekNorm(t.label).startsWith(q) ? 1 : 2 });
+        for (const s2 of t.subs) if (past(s2)) uit.push({ soort: "sub", route: r.key, thema: t.key, sub: s2, score: growZoekNorm(s2).startsWith(q) ? 3 : 4 });
       }
-    );
+    }
+    return uit.sort((a, b) => a.score - b.score).slice(0, 60);
+  }
+  function growThemaPad(route, thema, sub) {
+    const t = growThemaVind(thema);
+    return [route && LEERROUTE_NAAM[route], t && t.label, sub].filter(Boolean);
+  }
+  function LeerrouteIcoon({ route, size = 20 }) {
+    if (route === "bsm") return /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(ThemaIcon, { theme: "bsm_bewegen", size });
+    return /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: (ROUTES[route] || {}).icon || "target", size });
+  }
+  function GrowThemePicker({ modus = "kies", waarde, onKies, onSluit, eigenThemas, onKiesEigen, onBewerkEigen, onNieuwEigen, inline, titel }) {
+    const w = waarde || {};
+    const beginRoute = w.route || (growThemaVind(w.thema) || {}).route || "";
+    const beginThema = growThemaVind(w.thema) ? w.thema : "";
+    const [route, setRoute] = (0, import_react3.useState)(beginRoute);
+    const [thema, setThema] = (0, import_react3.useState)(beginThema && (growThemaVind(beginThema).subs.length || modus === "filter") ? beginThema : "");
+    const [zoek, setZoek] = (0, import_react3.useState)("");
+    const [eigenSub, setEigenSub] = (0, import_react3.useState)(w.subEigen || "");
+    const filter = modus === "filter";
+    const S2 = growThemaStructuur();
+    const R2 = S2.find((r) => r.key === route) || null, T = thema ? growThemaVind(thema) : null;
+    const niveau = zoek.trim().length >= 2 ? "zoek" : T ? 3 : R2 ? 2 : 1;
+    const lijst2 = (0, import_react3.useRef)(null);
+    (0, import_react3.useEffect)(() => {
+      const t = setTimeout(() => {
+        try {
+          const el2 = lijst2.current && lijst2.current.querySelector("[data-gtp-keuze].is-aan, [data-gtp-keuze]");
+          if (el2 && niveau !== "zoek") el2.focus({ preventScroll: false });
+        } catch {
+        }
+      }, 60);
+      return () => clearTimeout(t);
+    }, [niveau, route, thema]);
+    const kies2 = (r, t, s2, extra) => {
+      onKies && onKies({ route: r || "", thema: t || "", sub: s2 || "", ...extra || {} });
+    };
+    const kiesThema = (t) => {
+      const g = growThemaVind(t);
+      if (!g) return;
+      if (g.subs.length && !filter) {
+        setThema(t);
+        return;
+      }
+      if (filter && g.subs.length) {
+        setThema(t);
+        return;
+      }
+      kies2(g.route, g.key, "");
+    };
+    const isAan = (r, t, s2) => (w.route || "") === (r || "") && (w.thema || "") === (t || "") && (w.sub || "") === (s2 || "") && (r || t);
+    const pad = [["Leerroutes", () => {
+      setRoute("");
+      setThema("");
+      setZoek("");
+    }]];
+    if (R2) pad.push([R2.naam, () => {
+      setThema("");
+      setZoek("");
+    }]);
+    if (T) pad.push([T.label, null]);
+    const kop2 = /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "gtp-kop", children: [
+      /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "gtp-zoek", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(GrowIcoon, { naam: "zoeken", size: 16 }),
+        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(
+          "input",
+          {
+            type: "search",
+            className: "gtp-zoek-invoer",
+            placeholder: "Zoek een thema of subthema...",
+            "aria-label": "Zoek een thema of subthema",
+            "data-gtp": "zoek",
+            value: zoek,
+            onChange: (e) => setZoek(e.target.value),
+            onKeyDown: (e) => {
+              if (e.key === "Escape" && zoek) {
+                e.stopPropagation();
+                setZoek("");
+              }
+            }
+          }
+        )
+      ] }),
+      niveau !== "zoek" && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("nav", { className: "gtp-pad", "aria-label": "Waar ben je in de themakiezer", children: pad.map(([l, f], i) => /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)(import_react3.Fragment, { children: [
+        i > 0 && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "gtp-pad-pijl", "aria-hidden": "true", children: "\u203A" }),
+        f && i < pad.length - 1 ? /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("button", { type: "button", className: "gtp-pad-stap", "data-gtp-pad": i, onClick: f, children: l }) : /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "gtp-pad-nu", "aria-current": "step", children: l })
+      ] }, i)) })
+    ] });
+    let inhoud = null;
+    if (niveau === "zoek") {
+      const res = growThemaZoek(zoek, { metRoutes: filter });
+      inhoud = res.length ? /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("ul", { className: "gtp-resultaten", role: "list", "aria-label": "Zoekresultaten", children: res.map((x, i) => {
+        const p = x.soort === "route" ? [LEERROUTE_NAAM[x.route]] : growThemaPad(x.route, x.thema, x.sub);
+        return /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("li", { children: /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)(
+          "button",
+          {
+            type: "button",
+            "data-gtp-keuze": "",
+            "data-gtp-resultaat": x.soort,
+            className: "gtp-rij" + (isAan(x.route, x.thema, x.sub) ? " is-aan" : ""),
+            onClick: () => {
+              if (x.soort === "route") kies2(x.route, "", "");
+              else kies2(x.route, x.thema, x.sub);
+            },
+            children: [
+              /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "gtp-rij-icoon", children: x.soort === "route" ? /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(LeerrouteIcoon, { route: x.route, size: 17 }) : /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(ThemaIcon, { theme: x.thema, size: 17 }) }),
+              /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { className: "gtp-rij-tekst", children: [
+                /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("b", { children: x.soort === "sub" ? x.sub : x.soort === "thema" ? (growThemaVind(x.thema) || {}).label : LEERROUTE_NAAM[x.route] }),
+                /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "gtp-context", children: p.join(" \u2192 ") })
+              ] }),
+              /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "gtp-soort", children: x.soort === "sub" ? "Subthema" : x.soort === "thema" ? "Thema" : "Leerroute" })
+            ]
+          }
+        ) }, i);
+      }) }) : /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("p", { className: "gtp-leeg", role: "status", children: [
+        "Geen thema of subthema gevonden voor \u2018",
+        zoek,
+        "\u2019."
+      ] });
+    } else if (niveau === 1) {
+      inhoud = /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)(import_jsx_runtime3.Fragment, { children: [
+        filter && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("button", { type: "button", "data-gtp-keuze": "", className: "gtp-rij is-alle" + (!w.route && !w.thema ? " is-aan" : ""), onClick: () => kies2("", "", ""), children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "gtp-rij-tekst", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("b", { children: "Alle leerroutes" }) }) }),
+        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { className: "gtp-routes", role: "list", children: S2.map((r) => /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("button", { type: "button", role: "listitem", "data-gtp-keuze": "", "data-gtp-route": r.key, className: "gtp-route" + (beginRoute === r.key ? " is-aan" : ""), onClick: () => {
+          setRoute(r.key);
+          setThema("");
+        }, children: [
+          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "gtp-route-icoon", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(LeerrouteIcoon, { route: r.key, size: 22 }) }),
+          /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { className: "gtp-route-tekst", children: [
+            /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("b", { children: r.naam }),
+            /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { children: r.kort })
+          ] }),
+          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "gtp-pijl", "aria-hidden": "true", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: "chevron", size: 16 }) })
+        ] }, r.key)) }),
+        !filter && (eigenThemas || onNieuwEigen) && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "gtp-eigen", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "gtp-eigen-kop", children: "Mijn thema's" }),
+          (eigenThemas || []).map((t) => /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { className: "gtp-eigen-rij", children: [
+            /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("button", { type: "button", "data-gtp-keuze": "", "data-gtp-eigen": t.id, className: "gtp-rij" + (w.eigenId === t.id ? " is-aan" : ""), onClick: () => onKiesEigen && onKiesEigen(t), children: /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { className: "gtp-rij-tekst", children: [
+              /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("b", { children: t.naam }),
+              t.koppeling && growThemaVind(t.koppeling) ? /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { className: "gtp-context", children: [
+                "Hoort bij ",
+                growThemaPad(growThemaVind(t.koppeling).route, t.koppeling, t.subKoppeling).join(" \u2192 ")
+              ] }) : null
+            ] }) }),
+            onBewerkEigen && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("button", { type: "button", className: "gtp-mini", "aria-label": "Eigen thema \u2018" + t.naam + "\u2019 en afbeelding bewerken", title: "Bewerken", onClick: () => onBewerkEigen(t), children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(GrowIcoon, { naam: "bewerken", size: 15 }) })
+          ] }, t.id)),
+          onNieuwEigen && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("button", { type: "button", className: "gtp-tekstknop", "data-gtp": "eigen-nieuw", onClick: onNieuwEigen, children: [
+            /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(GrowIcoon, { naam: "uploaden", size: 15 }),
+            " Eigen thema maken"
+          ] })
+        ] })
+      ] });
+    } else if (niveau === 2) {
+      inhoud = /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)(import_jsx_runtime3.Fragment, { children: [
+        filter && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("button", { type: "button", "data-gtp-keuze": "", className: "gtp-rij is-alle" + (w.route === R2.key && !w.thema ? " is-aan" : ""), "data-gtp": "hele-route", onClick: () => kies2(R2.key, "", ""), children: [
+          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "gtp-rij-icoon", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(LeerrouteIcoon, { route: R2.key, size: 17 }) }),
+          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "gtp-rij-tekst", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("b", { children: [
+            "Alle uitdagingen in ",
+            R2.naam
+          ] }) })
+        ] }),
+        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { className: "gtp-themas", role: "list", children: R2.themas.map((t) => /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)(
+          "button",
+          {
+            type: "button",
+            role: "listitem",
+            "data-gtp-keuze": "",
+            "data-gtp-thema": t.key,
+            className: "gtp-thema" + (w.thema === t.key ? " is-aan" : ""),
+            onClick: () => kiesThema(t.key),
+            "aria-label": t.label + (t.subs.length ? ", " + t.subs.length + " subthema's" : ""),
+            children: [
+              /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "gtp-thema-icoon", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(ThemaIcon, { theme: t.key, size: 18 }) }),
+              /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "gtp-thema-naam", children: t.label }),
+              t.subs.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { className: "gtp-subs", "aria-hidden": "true", children: [
+                t.subs.length,
+                /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: "chevron", size: 12 })
+              ] })
+            ]
+          },
+          t.key
+        )) })
+      ] });
+    } else {
+      inhoud = /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "gtp-subrijen", role: "list", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("button", { type: "button", role: "listitem", "data-gtp-keuze": "", "data-gtp-sub": "", className: "gtp-rij is-alle" + (w.thema === T.key && !w.sub ? " is-aan" : ""), onClick: () => kies2(T.route, T.key, ""), children: [
+          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "gtp-rij-icoon", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(ThemaIcon, { theme: T.key, size: 17 }) }),
+          /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { className: "gtp-rij-tekst", children: [
+            /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("b", { children: filter ? "Alle subthema's" : "Alleen het hoofdthema" }),
+            /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "gtp-context", children: T.label })
+          ] })
+        ] }),
+        T.subs.map((s2) => /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("button", { type: "button", role: "listitem", "data-gtp-keuze": "", "data-gtp-sub": s2, className: "gtp-rij" + (w.thema === T.key && w.sub === s2 ? " is-aan" : ""), onClick: () => kies2(T.route, T.key, s2), children: [
+          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "gtp-rij-tekst", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("b", { children: s2 }) }),
+          w.thema === T.key && w.sub === s2 && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: "check", size: 15 })
+        ] }, s2)),
+        !filter && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("form", { className: "gtp-eigen-sub", onSubmit: (e) => {
+          e.preventDefault();
+          const v = studioTekst(eigenSub, 60);
+          if (v) kies2(T.route, T.key, "eigen", { subEigen: v });
+        }, children: [
+          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("input", { className: "field studio-input", maxLength: 60, value: eigenSub, onChange: (e) => setEigenSub(e.target.value), placeholder: "Of typ een eigen subthema", "aria-label": "Eigen subthema" }),
+          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("button", { type: "submit", className: "studio-pil is-klein", disabled: !studioTekst(eigenSub, 60), children: "Gebruik" })
+        ] })
+      ] });
+    }
+    const lichaam = /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "gtp" + (inline ? " is-inline" : ""), "data-gtp": "kiezer", "data-gtp-niveau": niveau, children: [
+      kop2,
+      /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { className: "gtp-lijst", ref: lijst2, children: inhoud }, niveau + "|" + route + "|" + thema),
+      !inline && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "gtp-voet", children: [
+        niveau !== 1 && niveau !== "zoek" && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("button", { type: "button", className: "gtp-tekstknop", "data-gtp": "terug", onClick: () => {
+          if (T) setThema("");
+          else setRoute("");
+        }, children: [
+          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: "left", size: 14 }),
+          " ",
+          T ? "Andere thema's" : "Andere leerroute"
+        ] }),
+        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { style: { flex: 1 } }),
+        niveau !== 1 && !filter && onNieuwEigen && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("button", { type: "button", className: "gtp-tekstknop", "data-gtp": "eigen-nieuw", onClick: onNieuwEigen, children: [
+          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(GrowIcoon, { naam: "uploaden", size: 15 }),
+          " Eigen thema maken"
+        ] }),
+        "   ",
+        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("button", { type: "button", className: "btn btn-licht studio-knop", "data-gtp": "annuleer", onClick: onSluit, children: "Annuleren" })
+      ] })
+    ] });
+    if (inline) return lichaam;
+    return /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Popup, { titel: titel || (filter ? "Filter op thema" : "Kies een thema"), sub: filter ? "Leerroute, thema of subthema" : "Leerroute \u2192 thema \u2192 subthema", onSluit, breed: true, vakKlasse: "gtp-vak", children: lichaam });
+  }
+  try {
+    if (typeof window !== "undefined" && window.__GROW_TEST) window.__growThemaTest = {
+      structuur: () => growThemaStructuur(),
+      zoek: (q, o) => growThemaZoek(q, o),
+      leerroute: (d) => studioLeerroute(d),
+      patch: (d, k) => studioThemaPatch(d, k),
+      schoon: (v) => studioDataSchoon(v),
+      beeld: (d) => studioBeeldVan(d),
+      heeftBeeld: (k) => !!THEMA_ACHTERGROND[k],
+      themaBeeld: (k) => THEMA_ACHTERGROND[k] || "",
+      themaPositie: (k) => THEMA_FOTO_POSITIE[k] || "",
+      samenvatting: (d) => studioThemaSamenvatting(d),
+      neoContext: (d) => studioNeoThemaContext(d)
+    };
+  } catch {
+  }
+  function StudioThemaVeld({ d, zet: zet2, themas, onNieuwThema, onBewerkThema }) {
+    const [open, setOpen] = (0, import_react3.useState)(false);
+    const r = studioLeerroute(d);
+    return /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)(import_jsx_runtime3.Fragment, { children: [
+      /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("button", { type: "button", className: "studio-themaknop", "data-studio": "thema", "aria-haspopup": "dialog", onClick: () => setOpen(true), children: [
+        r ? /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(LeerrouteIcoon, { route: r, size: 18 }) : /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: "target", size: 18 }),
+        /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { className: "gtp-rij-tekst", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("b", { children: d.thema ? studioThemaLabel(d) + (studioSubLabel(d) ? " \u203A " + studioSubLabel(d) : "") : "Kies een thema" }),
+          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "gtp-context", children: d.thema && r ? LEERROUTE_NAAM[r] : "Optioneel: leerroute \u2192 thema \u2192 subthema" })
+        ] }),
+        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: "chevron", size: 15 })
+      ] }),
+      open && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(
+        GrowThemePicker,
+        {
+          waarde: { route: r, thema: d.thema === "eigen" ? "" : d.thema, sub: d.subthema === "eigen" ? "" : d.subthema, eigenId: d.thema === "eigen" && d.eigenThema ? d.eigenThema.id : "" },
+          eigenThemas: themas,
+          onKies: (k) => {
+            zet2(studioThemaPatch(d, k));
+            setOpen(false);
+          },
+          onKiesEigen: (t) => {
+            zet2(studioEigenThemaPatch(t));
+            setOpen(false);
+          },
+          onBewerkEigen: onBewerkThema ? ((t) => {
+            setOpen(false);
+            onBewerkThema(t);
+          }) : null,
+          onNieuwEigen: onNieuwThema ? (() => {
+            setOpen(false);
+            onNieuwThema();
+          }) : null,
+          onSluit: () => setOpen(false)
+        }
+      )
+    ] });
+  }
+  function studioThemaSamenvatting(d) {
+    if (!d || !d.thema) return "";
+    const r = studioLeerroute(d);
+    return [r && LEERROUTE_NAAM[r], studioThemaLabel(d) + (studioSubLabel(d) ? " \u203A " + studioSubLabel(d) : "")].filter(Boolean).join(" \xB7 ");
+  }
+  function studioThemaPatch(d, keuze) {
+    const p = { thema: keuze.thema, leerroute: keuze.route || (growThemaVind(keuze.thema) || {}).route || "", subthema: keuze.sub || "", subthemaEigen: keuze.sub === "eigen" ? keuze.subEigen || "" : "", themaEigen: "", eigenThema: void 0 };
+    const b = studioBeeldSchoon(d && d.beeld);
+    const oudThema = d && d.thema === "eigen" ? d.eigenThema && d.eigenThema.koppeling || "" : d && d.thema || "";
+    if (b && b.soort === "grow" && oudThema && (b.ref === oudThema || String(b.ref).startsWith(oudThema + "::"))) p.beeld = void 0;
+    return p;
   }
   function StudioBsmKoppeling({ d, zet: zet2 }) {
     const sugg = bsmKoppeling(d.thema, d.subthema);
@@ -96078,8 +96486,17 @@ ${String(stapTekst).slice(0, 900)}` : ""
   };
   async function studioVerfijnAI({ actie: actie2, d, platformNeo }) {
     const huidig = { titel: d.titel, beschrijving: d.beschrijving, stappen: (d.stappen || []).map((s2) => ({ titel: s2.titel, uitleg: s2.uitleg })), bewijsOpdracht: d.bewijsOpdracht, werkvormen: d.werkvormen, leerdoelen: d.leerdoelen };
-    const vraag2 = STUDIO_VERFIJN_AI_UITLEG[actie2] || "";
-    const r = await askNeo({ action: "studio_refine", question: vraag2, context: { rol: "docent", studio: true, verfijn: actie2, huidig, werkvormen: WERKVORMEN.map((w) => w.naam).slice(0, 80), bewijsvormen: STUDIO_BEWIJS.map((b) => b[0]) }, viaPlatform: platformNeo });
+    const route = studioLeerroute(d);
+    const vraag2 = actie2 === "thema" ? "Stem de opdracht af op het thema " + studioThemaSamenvatting(d) + ". " + (LEERROUTE_AI_REGEL[route] || "") + " Behoud de leerdoelen, het niveau, de werkvorm en de tijdsduur; herschrijf alleen wat niet meer bij het thema past." : STUDIO_VERFIJN_AI_UITLEG[actie2] || "";
+    const r = await askNeo({ action: "studio_refine", question: vraag2, context: {
+      rol: "docent",
+      studio: true,
+      verfijn: actie2,
+      huidig,
+      werkvormen: WERKVORMEN.map((w) => w.naam).slice(0, 80),
+      bewijsvormen: STUDIO_BEWIJS.map((b) => b[0]),
+      ...studioNeoThemaContext(d)
+    }, viaPlatform: platformNeo });
     const json = studioJsonUit(r && r.answer);
     if (!json) throw new Error("geen bruikbaar antwoord");
     const v = studioVoorstelNormaliseer({ ...huidig, ...json, titel: json.titel || d.titel }, d);
@@ -96195,7 +96612,9 @@ ${String(stapTekst).slice(0, 900)}` : ""
       ...b,
       titel: studioTekst(v.titel, 100),
       beschrijving: studioTekstM(v.beschrijving, 600),
-      thema: v.thema === "eigen" ? "eigen" : THEMAS.some((t) => t.key === v.thema) || isBsmThema(v.thema) ? v.thema : "",
+      thema: v.thema === "eigen" ? "eigen" : growThemaBestaat(v.thema) ? v.thema : "",
+      /* v115.0: was alleen Topsport en BSM — Persoonlijke groei en Talent vielen weg */
+      leerroute: ROUTE_KEYS.includes(v.leerroute) && (!growThemaBestaat(v.thema) || growThemaVind(v.thema).route === v.leerroute) ? v.leerroute : "",
       themaEigen: v.thema === "eigen" ? studioTekst(eigenThema && eigenThema.naam || v.themaEigen, 60) : "",
       subthema: typeof v.subthema === "string" ? studioTekst(v.subthema, 60) : "",
       subthemaEigen: studioTekst(v.subthemaEigen, 60),
@@ -96290,7 +96709,7 @@ ${String(stapTekst).slice(0, 900)}` : ""
     if (j.versie > GROW_VERSIE) return { ok: false, fout: "Dit bestand is gemaakt met een nieuwere versie van GROW." };
     const ruw = j.uitdaging && j.uitdaging.data;
     if (!ruw || typeof ruw !== "object") return { ok: false, fout: "Er staat geen uitdaging in dit bestand." };
-    const onbekendThema = ruw.thema && ruw.thema !== "eigen" && !THEMAS.some((t) => t.key === ruw.thema) && !isBsmThema(ruw.thema) ? studioTekst(ruw.thema, 60) : "";
+    const onbekendThema = ruw.thema && ruw.thema !== "eigen" && !growThemaBestaat(ruw.thema) ? studioTekst(ruw.thema, 60) : "";
     const bestandThema = Array.isArray(j.themas) ? j.themas.map(studioThemaSchoon).filter(Boolean)[0] || null : null;
     const data = studioDataSchoon(ruw.thema === "eigen" && bestandThema ? { ...ruw, eigenThema: bestandThema } : ruw);
     if (!data || !data.titel) return { ok: false, fout: "De uitdaging in dit bestand heeft geen titel." };
@@ -96363,7 +96782,7 @@ ${String(stapTekst).slice(0, 900)}` : ""
         ] }),
         keuze === "koppel" && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("select", { className: "field studio-select", value: koppel, onChange: (e) => setKoppel(e.target.value), "aria-label": "Bestaand GROW-thema", children: [
           /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("option", { value: "", children: "Kies een GROW-thema" }),
-          THEMAS.map((t) => /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("option", { value: t.key, children: t.label }, t.key))
+          growThemaStructuur().map((r) => /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("optgroup", { label: r.naam, children: r.themas.map((t) => /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("option", { value: t.key, children: t.label }, t.key)) }, r.key))
         ] })
       ] }),
       res.beeldWeg && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { className: "studio-hint", children: "De afbeelding in dit bestand voldeed niet aan de eisen (type of grootte) en is niet overgenomen." }),
@@ -96540,6 +96959,8 @@ ${String(stapTekst).slice(0, 900)}` : ""
   function StudioOntwerpKaart({ st, zet: zet2, setSt, themas, onNieuwThema, onBewerkThema, onPreview, onWizard, onBewaar, bewaard, platformNeo, ingebed, opslagTekst, bronLabel, onMelding, onToewijzen, toegewezen }) {
     const d = st.data;
     const [bewerk, setBewerk] = (0, import_react3.useState)(() => !ingebed && !studioTekst(st.data && st.data.titel) ? "titel" : null);
+    const [themaKiezer, setThemaKiezer] = (0, import_react3.useState)(false);
+    const [themaGewijzigd, setThemaGewijzigd] = (0, import_react3.useState)(false);
     const [meer, setMeer] = (0, import_react3.useState)(false);
     const [sectie, setSectie] = (0, import_react3.useState)(null);
     const [verfijn, setVerfijn] = (0, import_react3.useState)(null);
@@ -96618,7 +97039,14 @@ ${String(stapTekst).slice(0, 900)}` : ""
       if (onMelding) onMelding("Wijzigingen overgenomen. Je kunt alles nog aanpassen.");
     };
     const subLijst = d.thema && d.thema !== "eigen" ? SUBTHEMAS[d.thema] || [] : [];
-    const themaTekst = d.thema ? studioThemaLabel(d) + (studioSubLabel(d) ? " \u203A " + studioSubLabel(d) : "") : "Kies een thema";
+    const themaTekst = d.thema ? studioThemaSamenvatting(d) : "Kies een thema";
+    const kiesThemaKaart = (k) => {
+      const heeftInhoud = !!(studioTekst(d.beschrijving) || (d.stappen || []).some((s0) => studioTekst(s0 && s0.uitleg)));
+      const anders = k.thema !== d.thema;
+      zet2(studioThemaPatch(d, k));
+      setThemaKiezer(false);
+      if (anders && heeftInhoud && d.thema) setThemaGewijzigd(true);
+    };
     const tijdTekst = studioTijd(d) || "Duur";
     const SECTIES = [
       ["leerdoelen", "Leerdoelen", (d.leerdoelen || []).length + " van max. 5"],
@@ -96877,10 +97305,17 @@ ${String(stapTekst).slice(0, 900)}` : ""
             titelBezig ? "Neo zoekt een kortere titel\u2026" : "Maak titel korter"
           ] }),
           /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "okv-meta", children: [
-            metaKnop("thema", /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)(import_jsx_runtime3.Fragment, { children: [
+            /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("button", { type: "button", className: "okv-chip okv-chip-thema" + (themaKiezer ? " is-aan" : ""), "data-studio": "thema", "aria-haspopup": "dialog", "aria-label": "Thema wijzigen: " + themaTekst, title: themaTekst, onClick: () => {
+              setBewerk(null);
+              setThemaKiezer(true);
+            }, children: [
+              studioLeerroute(d) ? /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(LeerrouteIcoon, { route: studioLeerroute(d), size: 14 }) : /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: "target", size: 14 }),
+              /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { children: themaTekst })
+            ] }),
+            isBsmThema(d.thema) && metaKnop("bsm", /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)(import_jsx_runtime3.Fragment, { children: [
               /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: "target", size: 14 }),
-              themaTekst
-            ] }), "Thema wijzigen: " + themaTekst),
+              "Eindtermen"
+            ] }), "BSM-eindtermen en PTA"),
             metaKnop("niveau", /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)(import_jsx_runtime3.Fragment, { children: [
               /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(MedalBadge, { tier: d.niveau || "Silver", size: 16 }),
               d.niveau
@@ -96898,19 +97333,41 @@ ${String(stapTekst).slice(0, 900)}` : ""
               tijdTekst
             ] }), "Duur wijzigen: " + tijdTekst)
           ] }),
-          bewerk === "thema" && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "okv-bewerk", children: [
-            /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "studio-twee", children: [
-              /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(StudioThemaKiezer, { d, themas, onKiesGrow: (k) => zet2({ thema: k, subthema: "", themaEigen: "", eigenThema: void 0 }), onKiesEigen: (t) => zet2(studioEigenThemaPatch(t)), onNieuw: onNieuwThema }),
-              d.thema === "eigen" ? /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("button", { type: "button", className: "studio-pil", onClick: () => onBewerkThema(d.eigenThema), disabled: !d.eigenThema, children: [
-                /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: "edit", size: 14 }),
-                " Eigen thema en afbeelding bewerken"
-              ] }) : /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("select", { className: "field studio-select", value: d.subthema, onChange: (e) => zet2({ subthema: e.target.value }), "aria-label": "Subthema", disabled: !d.thema, children: [
-                /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("option", { value: "", children: "Subthema (optioneel)" }),
-                subLijst.map((s2) => /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("option", { value: s2, children: s2 }, s2)),
-                d.subthema && !subLijst.includes(d.subthema) && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("option", { value: d.subthema, children: d.subthema })
-              ] })
+          themaGewijzigd && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("p", { className: "okv-themamelding", role: "status", "data-studio": "thema-melding", children: [
+            /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: "vraag", size: 14 }),
+            " Nieuw thema gekozen. De opdracht is niet aangepast.",
+            /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("button", { type: "button", className: "studio-pil is-klein", "data-studio": "thema-neo", onClick: () => {
+              setThemaGewijzigd(false);
+              setVerfijn({ actie: "thema", bron: "lokaal", wijzigingen: [], notitie: "Neo kan de opdracht afstemmen op " + studioThemaSamenvatting(d) + ". Je ziet eerst een voorstel.", leeg: true });
+            }, children: [
+              /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: "spark", size: 13 }),
+              " Laat Neo de opdracht afstemmen"
             ] }),
-            isBsmThema(d.thema) && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(StudioBsmKoppeling, { d, zet: zet2 }),
+            /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("button", { type: "button", className: "studio-pil is-klein", onClick: () => setThemaGewijzigd(false), children: "Laat zo" })
+          ] }),
+          themaKiezer && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(
+            GrowThemePicker,
+            {
+              waarde: { route: studioLeerroute(d), thema: d.thema === "eigen" ? "" : d.thema, sub: d.subthema === "eigen" ? "" : d.subthema, subEigen: d.subthema === "eigen" ? d.subthemaEigen : "", eigenId: d.thema === "eigen" && d.eigenThema ? d.eigenThema.id : "" },
+              eigenThemas: themas,
+              onKies: kiesThemaKaart,
+              onKiesEigen: (t) => {
+                zet2(studioEigenThemaPatch(t));
+                setThemaKiezer(false);
+              },
+              onBewerkEigen: (t) => {
+                setThemaKiezer(false);
+                onBewerkThema && onBewerkThema(t);
+              },
+              onNieuwEigen: onNieuwThema ? () => {
+                setThemaKiezer(false);
+                onNieuwThema();
+              } : null,
+              onSluit: () => setThemaKiezer(false)
+            }
+          ),
+          bewerk === "bsm" && isBsmThema(d.thema) && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "okv-bewerk", children: [
+            /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(StudioBsmKoppeling, { d, zet: zet2 }),
             klaar
           ] }),
           bewerk === "niveau" && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "okv-bewerk", children: [
@@ -97146,7 +97603,8 @@ ${String(stapTekst).slice(0, 900)}` : ""
       /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("textarea", { className: "field studio-input", rows: 3, maxLength: 900, value: prompt, onChange: (e) => setPrompt(e.target.value), "aria-label": "Je idee voor de uitdaging", placeholder: "Bijv. Leerlingen maken in tweetallen een poster met drie tips tegen online pesten." }),
       /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { className: "studio-chips okn-ideeen", "aria-label": "Voorbeelden", children: STUDIO_NEO_IDEEEN.map((x) => /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("button", { type: "button", className: "studio-chip is-klein", onClick: () => setPrompt(x), children: x.length > 58 ? x.slice(0, 56) + "\u2026" : x }, x)) }),
       /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "okn-keuzes", children: [
-        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(StudioVeld, { label: "Thema", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(StudioThemaKiezer, { d, themas, onKiesGrow: (k) => zet2({ thema: k, subthema: "", themaEigen: "", eigenThema: void 0 }), onKiesEigen: (t) => zet2(studioEigenThemaPatch(t)), onNieuw: onNieuwThema }) }),
+        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(StudioVeld, { label: "Thema", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(StudioThemaVeld, { d, zet: zet2, themas, onNieuwThema }) }),
+        "   ",
         /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "studio-veld", children: [
           /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "studio-label", children: "Niveau" }),
           /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { className: "studio-chips", role: "radiogroup", "aria-label": "Niveau", children: NIVEAUS2.map((n) => /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("button", { type: "button", role: "radio", "aria-checked": d.niveau === n.key, className: "studio-chip is-klein" + (d.niveau === n.key ? " is-aan" : ""), onClick: () => zet2({ niveau: n.key }), children: [
@@ -97721,7 +98179,8 @@ ${String(stapTekst).slice(0, 900)}` : ""
     const [werkvormKiezer, setWerkvormKiezer] = (0, import_react3.useState)(false);
     const [sjabloonKiezer, setSjabloonKiezer] = (0, import_react3.useState)(false);
     const [bibTab, setBibTab] = (0, import_react3.useState)("alle");
-    const [bibFilter, setBibFilter] = (0, import_react3.useState)({ thema: "", niveau: "", type: "", status: "" });
+    const [bibFilter, setBibFilter] = (0, import_react3.useState)({ route: "", thema: "", sub: "", niveau: "", type: "", status: "" });
+    const [bibThemaKiezer, setBibThemaKiezer] = (0, import_react3.useState)(false);
     const [melding, setMelding] = (0, import_react3.useState)("");
     const [opslag, setOpslag] = (0, import_react3.useState)("");
     const [preview, setPreview] = (0, import_react3.useState)(false);
@@ -97738,6 +98197,7 @@ ${String(stapTekst).slice(0, 900)}` : ""
     const [presScherm, setPresScherm] = (0, import_react3.useState)(null);
     const [themas, setThemas] = (0, import_react3.useState)([]);
     const [themaModal, setThemaModal] = (0, import_react3.useState)(null);
+    const [wizKiezer, setWizKiezer] = (0, import_react3.useState)(false);
     const [kaartBron, setKaartBron] = (0, import_react3.useState)("");
     const [importRes, setImportRes] = (0, import_react3.useState)(null);
     const importInvoer = (0, import_react3.useRef)(null);
@@ -98245,7 +98705,7 @@ ${String(stapTekst).slice(0, 900)}` : ""
       const bron = bibTab === "mijn" ? eigen : bibTab === "gedeeld" ? gedeeld : alle;
       const f = bibFilter;
       const zoek = bibZoek.trim().toLowerCase();
-      const zichtbaar = bron.filter((x) => (f.status ? x.status === f.status : x.status !== "gearchiveerd") && (!f.thema || x.data.thema === f.thema) && (!f.niveau || x.data.niveau === f.niveau) && (!f.type || x.data.challengeType === f.type) && (!zoek || [x.data.titel, x.data.beschrijving, studioThemaLabel(x.data), x.maker && x.maker.naam, (x.data.werkvormen || []).join(" ")].join(" ").toLowerCase().includes(zoek))).sort((a, b) => bibSort === "titel" ? String(a.data.titel || "").localeCompare(String(b.data.titel || ""), "nl") : bibSort === "thema" ? studioThemaLabel(a.data).localeCompare(studioThemaLabel(b.data), "nl") || String(a.data.titel || "").localeCompare(String(b.data.titel || ""), "nl") : String(b.gewijzigd || "").localeCompare(String(a.gewijzigd || "")));
+      const zichtbaar = bron.filter((x) => (f.status ? x.status === f.status : x.status !== "gearchiveerd") && (!f.route || studioLeerroute(x.data) === f.route) && (!f.thema || x.data.thema === f.thema || f.thema !== "eigen" && x.data.thema === "eigen" && x.data.eigenThema && x.data.eigenThema.koppeling === f.thema) && (!f.sub || x.data.subthema === f.sub || x.data.thema === "eigen" && x.data.eigenThema && x.data.eigenThema.subKoppeling === f.sub) && (!f.niveau || x.data.niveau === f.niveau) && (!f.type || x.data.challengeType === f.type) && (!zoek || [x.data.titel, x.data.beschrijving, studioThemaLabel(x.data), x.maker && x.maker.naam, (x.data.werkvormen || []).join(" ")].join(" ").toLowerCase().includes(zoek))).sort((a, b) => bibSort === "titel" ? String(a.data.titel || "").localeCompare(String(b.data.titel || ""), "nl") : bibSort === "thema" ? studioThemaLabel(a.data).localeCompare(studioThemaLabel(b.data), "nl") || String(a.data.titel || "").localeCompare(String(b.data.titel || ""), "nl") : String(b.gewijzigd || "").localeCompare(String(a.gewijzigd || "")));
       const getoond = zichtbaar.slice(0, bibAantal);
       const actie2 = async (x, wat, anker) => {
         if (wat !== "exporteren") setBibDetail(null);
@@ -98325,7 +98785,7 @@ ${String(stapTekst).slice(0, 900)}` : ""
         }
         setBibExport({ x, actie: k === "printen" ? "print" : "pdf" });
       };
-      const actieveFilters = [["thema", f.thema && (f.thema === "eigen" ? "Eigen thema" : themaLabel(f.thema))], ["niveau", f.niveau], ["type", f.type && f.type.charAt(0).toUpperCase() + f.type.slice(1)], ["status", f.status && BIB_STATUS_LABEL[f.status]]].filter((x) => x[1]);
+      const actieveFilters = [["route", f.route && !f.thema && LEERROUTE_NAAM[f.route]], ["thema", f.thema && (f.thema === "eigen" ? "Eigen thema" : growThemaPad(f.route, f.thema, f.sub).join(" \u203A "))], ["niveau", f.niveau], ["type", f.type && f.type.charAt(0).toUpperCase() + f.type.slice(1)], ["status", f.status && BIB_STATUS_LABEL[f.status]]].filter((x) => x[1]);
       const SelectF = ({ k, opties, label }) => /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("label", { className: "bk-veld", children: [
         /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { children: label }),
         /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("select", { className: "field studio-select", value: f[k], onChange: (e) => {
@@ -98375,7 +98835,10 @@ ${String(stapTekst).slice(0, 900)}` : ""
           ] })
         ] }),
         bibFilterOpen && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "bk-filters", id: "bk-filters", "data-bk": "filters", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(SelectF, { k: "thema", label: "Thema", opties: THEMAS.map((t) => [t.key, t.label]).concat([["eigen", "Eigen thema"]]) }),
+          /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("label", { className: "bk-veld", children: [
+            /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { children: "Leerroute en thema" }),
+            /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("button", { type: "button", className: "field studio-select bk-themafilter", "data-bk": "themafilter", "aria-haspopup": "dialog", onClick: () => setBibThemaKiezer(true), children: f.thema === "eigen" ? "Eigen thema" : f.route || f.thema ? growThemaPad(f.route, f.thema, f.sub).join(" \u203A ") : "Alle leerroutes" })
+          ] }),
           /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(SelectF, { k: "niveau", label: "Niveau", opties: ["Bronze", "Silver", "Gold", "Platinum"].map((n) => [n, n]) }),
           /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(SelectF, { k: "type", label: "Type", opties: [["micro", "Micro"], ["core", "Core"], ["deep", "Deep"]] }),
           /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(SelectF, { k: "status", label: "Status", opties: [["concept", "Concept"], ["gepubliceerd", "Gepubliceerd"], ["gearchiveerd", "Gearchiveerd"]] }),
@@ -98388,12 +98851,17 @@ ${String(stapTekst).slice(0, 900)}` : ""
             ] })
           ] })
         ] }),
+        bibThemaKiezer && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(GrowThemePicker, { modus: "filter", waarde: { route: f.route, thema: f.thema === "eigen" ? "" : f.thema, sub: f.sub }, onKies: (k) => {
+          setBibFilter({ ...f, route: k.route, thema: k.thema, sub: k.sub });
+          setBibAantal(24);
+          setBibThemaKiezer(false);
+        }, onSluit: () => setBibThemaKiezer(false) }),
         actieveFilters.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "bk-chips", children: [
-          actieveFilters.map(([k, l]) => /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("button", { type: "button", className: "bk-chip", "aria-label": "Filter " + l + " weghalen", onClick: () => setBibFilter({ ...f, [k]: "" }), children: [
+          actieveFilters.map(([k, l]) => /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("button", { type: "button", className: "bk-chip", "aria-label": "Filter " + l + " weghalen", onClick: () => setBibFilter(k === "thema" || k === "route" ? { ...f, route: "", thema: "", sub: "" } : { ...f, [k]: "" }), children: [
             l,
             /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(GrowIcoon, { naam: "sluiten", size: 13 })
           ] }, k)),
-          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("button", { type: "button", className: "bk-tekstknop is-klein", onClick: () => setBibFilter({ thema: "", niveau: "", type: "", status: "" }), children: "Alles wissen" })
+          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("button", { type: "button", className: "bk-tekstknop is-klein", onClick: () => setBibFilter({ route: "", thema: "", sub: "", niveau: "", type: "", status: "" }), children: "Alles wissen" })
         ] }),
         bibTab === "gedeeld" && bibBron.bron === "cache" && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { className: "studio-hint", role: "status", "data-bk": "bron", children: gedeeld.length ? "Bijwerken lukte nu niet (geen verbinding met Microsoft 365). Je ziet de laatst opgehaalde versie." : "Meld je aan met je schoolaccount (Microsoft 365) om de uitdagingen van collega's te zien." }),
         !geladen ? /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { className: "muted", children: "Laden\u2026" }) : zichtbaar.length === 0 ? /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { className: "studio-leeg", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { children: zoek || actieveFilters.length ? "Niets gevonden met deze zoekterm of filters." : leeg }) }) : /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)(import_jsx_runtime3.Fragment, { children: [
@@ -98545,24 +99013,46 @@ ${String(stapTekst).slice(0, 900)}` : ""
         /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { className: "studio-stap-sub", children: "Geef je uitdaging een duidelijke basis. Dit helpt leerlingen begrijpen wat ze gaan doen." }),
         /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(StudioVeld, { label: "Titel van de uitdaging", verplicht: true, hint: "Kort werkt het best: 2 tot 5 woorden.", teller: (d.titel || "").length + "/100", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("input", { className: "field studio-input", maxLength: 100, value: d.titel, onChange: (e) => zet2({ titel: e.target.value }), placeholder: "Bijv. Verantwoord posten op social media" }) }),
         /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(StudioVeld, { label: "Korte beschrijving", verplicht: true, teller: (d.beschrijving || "").length + "/300", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("textarea", { className: "field studio-input", rows: 3, maxLength: 300, value: d.beschrijving, onChange: (e) => zet2({ beschrijving: e.target.value }), placeholder: "Waar gaat de uitdaging over en waarom is die de moeite waard?" }) }),
-        /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "studio-twee", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)(StudioVeld, { label: "Thema", verplicht: true, children: [
-            /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(StudioThemaKiezer, { d, themas, onKiesGrow: (k) => zet2({ thema: k, subthema: "", themaEigen: "", eigenThema: void 0 }), onKiesEigen: (t) => zet2(studioEigenThemaPatch(t)), onNieuw: () => setThemaModal({ start: null }) }),
-            d.thema === "eigen" && d.eigenThema && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("button", { type: "button", className: "studio-pil is-klein", style: { marginTop: 8, justifySelf: "start" }, onClick: () => setThemaModal({ start: themas.find((x) => x.id === d.eigenThema.id) || d.eigenThema }), children: [
-              /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: "edit", size: 13 }),
-              " Thema en afbeelding bewerken"
+        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { className: "studio-twee", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)(StudioVeld, { label: "Thema", verplicht: true, children: [
+          /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("button", { type: "button", className: "studio-themaknop", "data-studio": "thema", "aria-haspopup": "dialog", onClick: () => setWizKiezer(true), children: [
+            studioLeerroute(d) ? /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(LeerrouteIcoon, { route: studioLeerroute(d), size: 18 }) : /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: "target", size: 18 }),
+            /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { className: "gtp-rij-tekst", children: [
+              /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("b", { children: d.thema ? studioThemaLabel(d) + (studioSubLabel(d) ? " \u203A " + studioSubLabel(d) : "") : "Kies een thema" }),
+              d.thema && studioLeerroute(d) ? /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "gtp-context", children: LEERROUTE_NAAM[studioLeerroute(d)] }) : /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "gtp-context", children: "Leerroute \u2192 thema \u2192 subthema (optioneel)" })
             ] }),
-            d.thema === "eigen" && !d.eigenThema && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("input", { className: "field studio-input", style: { marginTop: 8 }, maxLength: 60, value: d.themaEigen, onChange: (e) => zet2({ themaEigen: e.target.value }), placeholder: "Naam van je eigen thema (blijft binnen je school)" })
+            /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: "chevron", size: 15 })
           ] }),
-          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(StudioVeld, { label: "Subthema", children: d.thema === "eigen" ? /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("input", { className: "field studio-input", maxLength: 60, value: d.subthemaEigen, onChange: (e) => zet2({ subthema: "eigen", subthemaEigen: e.target.value }), placeholder: "Eigen subthema (optioneel)" }) : /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)(import_jsx_runtime3.Fragment, { children: [
-            /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("select", { className: "field studio-select", value: d.subthema, onChange: (e) => zet2({ subthema: e.target.value }), children: [
-              /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("option", { value: "", children: "Kies een subthema" }),
-              subLijst.map((s2) => /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("option", { value: s2, children: s2 }, s2)),
-              /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("option", { value: "eigen", children: "Eigen subthema\u2026" })
-            ] }),
-            d.subthema === "eigen" && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("input", { className: "field studio-input", style: { marginTop: 8 }, maxLength: 60, value: d.subthemaEigen, onChange: (e) => zet2({ subthemaEigen: e.target.value }), placeholder: "Naam van je eigen subthema" })
-          ] }) })
-        ] }),
+          d.thema === "eigen" && d.eigenThema && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("button", { type: "button", className: "studio-pil is-klein", style: { marginTop: 8, justifySelf: "start" }, onClick: () => setThemaModal({ start: themas.find((x) => x.id === d.eigenThema.id) || d.eigenThema }), children: [
+            /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: "edit", size: 13 }),
+            " Thema en afbeelding bewerken"
+          ] }),
+          d.thema === "eigen" && !d.eigenThema && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("input", { className: "field studio-input", style: { marginTop: 8 }, maxLength: 60, value: d.themaEigen, onChange: (e) => zet2({ themaEigen: e.target.value }), placeholder: "Naam van je eigen thema (blijft binnen je school)" }),
+          d.thema === "eigen" && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("input", { className: "field studio-input", style: { marginTop: 8 }, maxLength: 60, value: d.subthemaEigen, onChange: (e) => zet2({ subthema: "eigen", subthemaEigen: e.target.value }), placeholder: "Eigen subthema (optioneel)", "aria-label": "Eigen subthema" }),
+          wizKiezer && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(
+            GrowThemePicker,
+            {
+              waarde: { route: studioLeerroute(d), thema: d.thema === "eigen" ? "" : d.thema, sub: d.subthema === "eigen" ? "" : d.subthema, subEigen: d.subthema === "eigen" ? d.subthemaEigen : "", eigenId: d.thema === "eigen" && d.eigenThema ? d.eigenThema.id : "" },
+              eigenThemas: themas,
+              onKies: (k) => {
+                zet2(studioThemaPatch(d, k));
+                setWizKiezer(false);
+              },
+              onKiesEigen: (t) => {
+                zet2(studioEigenThemaPatch(t));
+                setWizKiezer(false);
+              },
+              onBewerkEigen: (t) => {
+                setWizKiezer(false);
+                setThemaModal({ start: t });
+              },
+              onNieuwEigen: () => {
+                setWizKiezer(false);
+                setThemaModal({ start: null });
+              },
+              onSluit: () => setWizKiezer(false)
+            }
+          )
+        ] }) }),
         isBsmThema(d.thema) && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(StudioBsmKoppeling, { d, zet: zet2 }),
         "   ",
         /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "studio-twee", children: [
@@ -99014,6 +99504,7 @@ ${String(stapTekst).slice(0, 900)}` : ""
   }
   function StudioSjabloonKiezer({ onKies, onPraktisch, onSluit }) {
     const [thema, setThema] = (0, import_react3.useState)(THEMAS[0].key);
+    const [kiesOpen, setKiesOpen] = (0, import_react3.useState)(false);
     const [niveau, setNiveau] = (0, import_react3.useState)("Silver");
     const [lijst2, setLijst] = (0, import_react3.useState)([]);
     (0, import_react3.useEffect)(() => {
@@ -99030,9 +99521,15 @@ ${String(stapTekst).slice(0, 900)}` : ""
     }, [thema, niveau]);
     return /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)(PfPaneel, { titel: "Vanuit sjabloon", sub: "Een uitdaging uit de didactische bibliotheek als vertrekpunt", icoon: "doc", breed: 900, onSluit, children: [
       /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "studio-filters", children: [
-        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("select", { className: "field studio-select", value: thema, onChange: (e) => setThema(e.target.value), "aria-label": "Thema", children: THEMAS.map((t) => /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("option", { value: t.key, children: t.label }, t.key)) }),
+        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("button", { type: "button", className: "field studio-select bk-themafilter", "data-studio": "sjabloon-thema", "aria-expanded": kiesOpen ? "true" : "false", onClick: () => setKiesOpen((o) => !o), children: growThemaPad((growThemaVind(thema) || {}).route, thema, "").join(" \u203A ") }),
         /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("select", { className: "field studio-select", value: niveau, onChange: (e) => setNiveau(e.target.value), "aria-label": "Niveau", children: ["Bronze", "Silver", "Gold", "Platinum"].map((n) => /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("option", { value: n, children: n }, n)) })
       ] }),
+      kiesOpen && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(GrowThemePicker, { inline: true, modus: "kies", waarde: { route: (growThemaVind(thema) || {}).route, thema, sub: "" }, onKies: (k) => {
+        if (k.thema) {
+          setThema(k.thema);
+          setKiesOpen(false);
+        }
+      }, onSluit: () => setKiesOpen(false) }),
       /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { className: "studio-raster", children: lijst2.map((sj, i) => /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "studio-kaart", children: [
         /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "studio-kaart-thema", children: sj.subthema }),
         /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "studio-kaart-titel", children: sj.titel }),
