@@ -64770,6 +64770,8 @@ textarea.studio-input{resize:vertical;min-height:0}
 /* v114.1: wat focus krijgt in het beoordelingsformulier (toetsenbord) schuift niet onder de vaste kop van de pagina */
 .rubric-formulier input,.rubric-formulier textarea,.rubric-formulier button,.rubric-formulier summary{scroll-margin-top:120px}
 [data-wd="detail"]{scroll-margin-top:110px}
+/* v116.1: de bibliotheken niet onder de vaste bovenbalk laten schuiven (axe target-size: deels bedekt) */
+.wvb,.sjb{scroll-margin-top:120px}
 .wd-opdracht{display:grid;gap:8px;margin-top:12px;padding:12px 14px;border:1px solid var(--lijn-fijn);border-radius:12px;background:var(--tegel-licht)}
 .wd-tekst{margin:0;font-size:.9rem;line-height:1.55}
 .wd-stappen-kop{font-size:.84rem;font-weight:700;cursor:pointer;color:var(--inkt-zacht)}
@@ -66008,6 +66010,149 @@ button.admin-status-tekst:hover{background:rgba(28,27,25,.04)}
 @media (prefers-reduced-motion:reduce){
   .ta-wrap{animation:none; opacity:var(--ta-op)}
 }
+/* \u2550\u2550\u2550 v116.1 \u2014 GROW Experience Redesign, fase 1 (akkoord JB 15-12) \u2550\u2550\u2550
+   De ordening van het v115-prototype in de bestaande GROW-stijl: zachte witte kaarten (radius 22, lichte diepe
+   schaduw), Inter 800, oranje voor \xE9\xE9n primaire actie, de eigen omgeving onderaan, Neo en de eigen avatar. */
+.g6-nav{display:flex;align-items:center;gap:4px;min-width:0;overflow-x:auto;scrollbar-width:none}
+.g6-nav::-webkit-scrollbar{display:none}
+.g6-nav button{flex:none;display:inline-flex;align-items:center;min-height:48px;padding:10px 12px;font-size:.98rem;font-weight:500;color:var(--inkt-zacht);border-bottom:2.5px solid transparent;border-radius:0;white-space:nowrap}
+.g6-nav button:hover{color:var(--inkt)}
+.g6-nav button[aria-current="page"]{color:var(--inkt);font-weight:700;border-bottom-color:var(--accent)}
+@media (max-width:760px){.g6-nav button{font-size:.86rem;padding:10px 7px}}
+.g6-start{position:relative;z-index:1;max-width:1120px;margin:0 auto;padding:clamp(18px,3vw,28px) clamp(16px,3vw,28px) 56px}
+.g6-groet{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.g6-groet p{margin:0;font-size:.95rem;color:var(--inkt-zacht)}
+.g6-xp{display:inline-flex;align-items:center;gap:6px;font-size:.8rem;font-weight:700;color:var(--inkt-zacht);background:#fff;border-radius:999px;padding:3px 10px 3px 4px;box-shadow:inset 0 0 0 1px var(--lijn)}
+.g6-xp img{width:22px;height:22px;object-fit:contain}
+.g6-titel{font-size:clamp(1.7rem,3.2vw,2.15rem);font-weight:800;letter-spacing:-.02em;line-height:1.12;margin:6px 0 0}
+.g6-kaart{background:#fff;border-radius:22px;box-shadow:0 14px 30px -24px rgba(40,30,20,.32),0 0 0 1px rgba(28,27,25,.07)}
+.grow-hero.g6-volg{display:grid;grid-template-columns:minmax(0,.6fr) minmax(0,1fr);gap:clamp(16px,2.4vw,26px);align-items:center;min-height:0;padding:18px;margin-top:16px;border:0;overflow:visible;background:#fff;border-radius:22px;box-shadow:0 14px 30px -24px rgba(40,30,20,.32),0 0 0 1px rgba(28,27,25,.07);transform:none}
+.grow-hero.g6-volg:hover{transform:none;box-shadow:0 18px 34px -22px rgba(40,30,20,.36),0 0 0 1px var(--accent-rand)}
+.g6-volg-foto{display:block;aspect-ratio:16/10;border-radius:16px;overflow:hidden;background:var(--tegel,#EFEDE7)}
+.g6-volg-foto img{width:100%;height:100%;object-fit:cover;display:block}
+.g6-volg-foto .g6-neo{width:100%;height:100%;display:grid;place-items:center;background:var(--accent-zacht)}
+.g6-volg-tekst{display:flex;flex-direction:column;gap:10px;min-width:0;padding-right:8px}
+.g6-eyebrow{font-size:.84rem;font-weight:700;letter-spacing:0;color:var(--accent-diep)}
+.g6-volg-titel{font-size:clamp(1.3rem,2.3vw,1.65rem);font-weight:800;letter-spacing:-.02em;line-height:1.15;color:var(--inkt)}
+.g6-tags{display:flex;flex-wrap:wrap;gap:6px}
+.g6-tag{display:inline-flex;align-items:center;gap:6px;padding:4px 11px;border-radius:999px;box-shadow:inset 0 0 0 1px rgba(28,27,25,.12);font-size:.8rem;color:var(--inkt-zacht);background:#fff}
+.g6-tag svg{flex:none}
+.g6-volg-stap{font-size:1rem;line-height:1.5;color:var(--inkt)}
+.g6-knop{display:inline-flex;align-items:center;justify-content:center;gap:8px;align-self:flex-start;min-height:48px;padding:0 24px;border-radius:14px;background:var(--accent-knop);color:var(--accent-opdruk);font-weight:700;font-size:.97rem}
+.grow-hero.g6-volg:hover .g6-knop{background:var(--accent-knop-hover)}
+@media (max-width:760px){.grow-hero.g6-volg{grid-template-columns:minmax(0,1fr)}.g6-volg-tekst{padding:0 4px 4px}.g6-knop{align-self:stretch}}
+.g6-duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:18px}
+.g6-duo>:only-child{grid-column:1/-1}
+@media (max-width:760px){.g6-duo{grid-template-columns:minmax(0,1fr)}}
+.g6-blok{padding:18px 22px;display:flex;flex-direction:column;gap:8px;text-align:left;width:100%}
+button.g6-blok:hover{box-shadow:0 18px 34px -22px rgba(40,30,20,.36),0 0 0 1px var(--accent-rand)}
+.g6-lbl{font-size:.84rem;font-weight:700;letter-spacing:0;color:var(--grijs)}
+.g6-blok-titel{font-size:1.1rem;font-weight:800;letter-spacing:-.015em;line-height:1.3;color:var(--inkt)}
+.g6-klein{font-size:.85rem;color:var(--inkt-zacht);line-height:1.45}
+.g6-acties{display:flex;gap:6px}.g6-acties i{flex:1;height:7px;border-radius:4px;background:#EFEDE7}.g6-acties i.is-af{background:var(--accent)}
+.g6-link{font-size:.86rem;font-weight:700;color:var(--accent-diep)}
+.g6-neo{display:flex;gap:14px;align-items:flex-start}
+.g6-neo-fig{width:64px;flex:none;margin-top:-4px}
+.g6-chips{display:flex;flex-wrap:wrap;gap:8px}
+.g6-chip{min-height:44px;padding:0 16px;border-radius:999px;background:#fff;box-shadow:inset 0 0 0 1px rgba(28,27,25,.12);font-size:.9rem;font-weight:500;color:var(--inkt-zacht)}
+.g6-chip:hover{background:var(--bg)}
+.g6-chip.is-hoofd{background:var(--accent-zacht);color:var(--accent-op-vlak);font-weight:700;box-shadow:inset 0 0 0 1px var(--accent-rand)}
+.g6-ook{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;padding:16px 22px;margin-top:18px;width:100%;text-align:left}
+.g6-ook:hover{box-shadow:0 18px 34px -22px rgba(40,30,20,.36),0 0 0 1px var(--accent-rand)}
+.g6-ook b{flex:1 1 220px;font-size:1rem;color:var(--inkt)}
+.g6-onder{margin-top:18px;display:flex;flex-direction:column;gap:10px}
+/* Uitdagingen: de leerroutes, met de bestaande thema's en subthema's in de bouwer */
+.g6-uitd{position:relative;z-index:1;max-width:1120px;margin:0 auto;padding:clamp(18px,3vw,28px) clamp(16px,3vw,28px) 56px}
+.g6-uitd .grow-routes{margin-top:14px}
+.g6-uitd .grow-route{border-radius:22px;box-shadow:0 14px 30px -24px rgba(40,30,20,.32),0 0 0 1px rgba(28,27,25,.07);border:0}
+.g6-mijn{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;padding:16px 22px;margin-top:22px;width:100%;text-align:left}
+.g6-mijn b{flex:1 1 220px;color:var(--inkt)}
+.grow-welkom.g6-groet-kop{text-align:left;margin-bottom:0}
+.g6-blok.doel-start{align-items:flex-start;text-align:left}
+.g6-volg-tekst .grow-hero-titel{font-size:.84rem;font-weight:700;letter-spacing:0;line-height:1.4}
+.g6-volg-tekst .grow-hero-sub{display:block;-webkit-line-clamp:unset;white-space:normal;overflow:visible;font-size:clamp(1.3rem,2.3vw,1.65rem);color:var(--inkt)}
+.g6-volg-tekst .grow-hero-stap{font-size:1rem;font-weight:400;color:var(--inkt);display:block}
+.g6-volg-tekst .grow-hero-cta{margin-top:4px}
+.g6-volg-tekst.grow-hero-tekst{max-width:none;width:auto;padding:0 8px 0 0}
+.g6-acties i{display:block}
+.g6-blok .g6-acties{width:100%}
+/* telefoon: de vier ingangen op een eigen rij onder het logo, zodat de kop niet volloopt */
+@media (max-width:760px){
+  .kop-balk:has(.g6-nav){flex-wrap:wrap;row-gap:0}
+  .kop-balk:has(.g6-nav) .kop-links{display:contents}
+  .kop-balk:has(.g6-nav) .kop-midden{display:none}
+  .g6-nav{order:3;flex:1 1 100%;justify-content:space-between;gap:0;margin-top:2px}
+  .g6-nav button{flex:1 1 auto;justify-content:center;min-height:46px;padding:8px 4px;font-size:.84rem}
+}
+/* de bouwer (thema's en subthema's) in dezelfde kaartstijl */
+.g6-bouw .thema-kaart{border-radius:22px;border:0;box-shadow:0 14px 30px -24px rgba(40,30,20,.32),0 0 0 1px rgba(28,27,25,.07)}
+.g6-bouw .thema-kaart.is-actief{box-shadow:0 0 0 2px var(--accent),0 14px 30px -18px rgba(244,119,33,.45)}
+.g6-bouw .section-inhoud .card{border-radius:22px;border:0;box-shadow:0 14px 30px -24px rgba(40,30,20,.32),0 0 0 1px rgba(28,27,25,.07)}
+.g6-bouw .h1{letter-spacing:-.02em}
+/* het genereerscherm "Nieuwe uitdaging": links aanpak en wat je gaat doen, rechts \xE9\xE9n tegel met je keuze en de knop */
+main:has(.g6-gen){max-width:1180px!important}
+.g6-kruimel{margin:0;font-size:.95rem;font-weight:500;color:var(--inkt-zacht);line-height:1.4}
+.g6-gen{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,360px);gap:22px;align-items:start}
+.g6-gen-hoofd{min-width:0;display:grid;gap:18px}
+.g6-bouw .section-inhoud .card.g6-gen-kaart{padding:22px;margin:0}
+.g6-gen-kaart .aanpak{margin:0;border:0;padding:0;background:none;box-shadow:none}
+.g6-gen-kaart .aanpak-kop{margin-bottom:14px}
+.g6-gen-kaart .aanpak-titel{font-size:1.2rem;font-weight:800;letter-spacing:-.015em}
+.g6-gen-kaart .aanpak-raster{grid-template-columns:repeat(auto-fill,minmax(132px,1fr));gap:10px}
+.g6-gen-kaart .aanpak-knop{min-height:82px;border-radius:16px;font-size:.95rem;gap:8px}
+.g6-gen-kaart .aanpak-knop svg{width:24px;height:24px}
+.g6-gen-kop{margin:8px 0 0;font-size:clamp(1.3rem,2.4vw,1.6rem);font-weight:800;letter-spacing:-.02em;line-height:1.25;color:var(--inkt);text-wrap:balance}
+.g6-bouw .section-inhoud .card.g6-gen-zij{padding:0;overflow:hidden;margin:0}
+.g6-gen-foto{height:140px;background:var(--accent-zacht);position:relative}
+.g6-gen-foto img{width:100%;height:100%;object-fit:cover;display:block}
+.g6-gen-foto-leeg{position:absolute;inset:0;display:grid;place-items:center;color:var(--accent-diep)}
+.g6-gen-in{padding:16px 18px 20px}
+.g6-gen-rij{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.g6-gen-lbl{font-size:.74rem;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--grijs)}
+.g6-gen-thema{margin:3px 0 0;font-size:1.08rem;font-weight:800;letter-spacing:-.015em;line-height:1.3;color:var(--inkt)}
+.g6-gen-wijzig{flex:none;min-height:40px;padding:0 14px;border-radius:12px;background:#fff;border:0;box-shadow:inset 0 0 0 1px rgba(28,27,25,.14);font-weight:700;font-size:.88rem;color:var(--inkt);cursor:pointer}
+.g6-gen-wijzig:hover{box-shadow:inset 0 0 0 1px var(--accent-rand);background:var(--bg)}
+.g6-gen-subs{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.g6-gen-meer{font-weight:700;color:var(--accent-diep)}
+.g6-gen-subtekst{margin:3px 0 0;font-size:.92rem;font-weight:600;line-height:1.4;color:var(--inkt)}
+.g6-gen-sub-groot{min-height:44px;padding:8px 16px;font-size:.92rem}
+.g6-kies-sub{max-width:520px}
+.g6-vink-lijst{display:grid;border-radius:16px;box-shadow:inset 0 0 0 1px rgba(28,27,25,.1);overflow:hidden}
+.g6-vink{display:flex;align-items:center;gap:12px;min-height:48px;padding:10px 14px;background:#fff;border:0;border-top:1px solid var(--lijn);text-align:left;font-size:.95rem;font-weight:500;color:var(--inkt);cursor:pointer}
+.g6-vink:first-child{border-top:0}
+.g6-vink:hover:not(:disabled){background:var(--bg)}
+.g6-vink:disabled{opacity:.45;cursor:not-allowed}
+.g6-vink-box{width:22px;height:22px;flex:none;border-radius:7px;box-shadow:inset 0 0 0 1.5px rgba(28,27,25,.28);display:grid;place-items:center;color:var(--accent-opdruk);background:#fff}
+.g6-vink.is-aan{font-weight:700}
+.g6-vink.is-aan .g6-vink-box{background:var(--accent-knop);box-shadow:none}
+.g6-gen-sub{display:inline-flex;align-items:center;gap:5px;min-height:36px;padding:6px 12px;border-radius:999px;background:#fff;border:0;box-shadow:inset 0 0 0 1px rgba(28,27,25,.14);font-size:.84rem;font-weight:600;color:var(--inkt-zacht);cursor:pointer;text-align:left}
+.g6-gen-sub.is-aan{background:var(--accent-zacht);box-shadow:inset 0 0 0 1.5px var(--accent);color:var(--accent-diep)}
+.g6-gen-sub:disabled{opacity:.4;cursor:not-allowed}
+.g6-seg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;margin-top:8px;padding:4px;border-radius:16px;background:#F4F2EC}
+.g6-seg-knop{display:flex;align-items:center;justify-content:center;padding:6px 2px;border-radius:12px;background:none;border:0;cursor:pointer;font-size:.86rem;font-weight:500;color:var(--inkt-zacht);min-height:44px;text-align:center;line-height:1.2}
+.g6-seg-knop.is-aan{font-weight:700}
+.g6-seg-type .g6-seg-knop{font-size:.8rem}
+.g6-seg-knop:hover:not(:disabled):not(.is-aan){background:rgba(255,255,255,.6)}
+.g6-seg-knop.is-aan{background:#fff;color:var(--inkt);box-shadow:0 4px 12px -6px rgba(40,30,20,.3)}
+.g6-seg-knop:disabled{opacity:.4;cursor:not-allowed}
+.g6-medalje-groot{width:52px;height:52px;flex:none;display:grid;place-items:center;border-radius:16px;background:#F4F2EC}
+.g6-gen-neo{display:flex;gap:10px;align-items:center;margin-top:16px;padding-top:14px;border-top:1px solid var(--lijn)}
+.g6-gen-neo>*:first-child{flex:none;width:34px}
+.g6-gen-neo p{margin:0;font-size:.86rem;line-height:1.45;color:var(--inkt-zacht)}
+.g6-gen-klaar{margin-top:16px;padding-top:16px;border-top:1px solid var(--lijn)}
+.g6-gen-knop{width:100%;justify-content:center}
+.g6-kies{background:#fff;border-radius:22px;max-width:760px;width:100%;max-height:86vh;overflow-y:auto;padding:22px;box-shadow:0 12px 40px rgba(0,0,0,.28)}
+.g6-kies-kop{margin:0;font-size:1.3rem;font-weight:800;letter-spacing:-.02em}
+@media(max-width:860px){
+  .g6-gen{grid-template-columns:minmax(0,1fr)}
+  .g6-gen-foto{height:120px}
+}
+/* het 2scool GROW-logo groter in de bovenbalk (akkoord JB 15-12) */
+.kop-logo img{height:clamp(62px,5.4vw,80px)}
+@media(max-width:900px){ .kop-logo img{height:clamp(54px,6.8vw,62px)} }
+@media(max-width:620px){ .kop-logo img{height:50px} }
+@media(max-width:480px){ .kop-balk:has(.mb-bel) .kop-logo img{height:42px} }
+
 `;
   var RUBRIC = {
     Bronze: [
@@ -73372,6 +73517,29 @@ ${xref}
       /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("path", { d: "M8.5 3.5l-2 5M15.5 3.5l2 5", stroke: c, strokeWidth: "2.3", strokeLinecap: "round", opacity: ".5" }),
       /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("circle", { cx: "12", cy: "14.5", r: "6.6", fill: c }),
       /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("path", { d: "M12 10.8l1.15 2.35 2.55.37-1.85 1.8.44 2.55L12 16.7l-2.28 1.2.44-2.55-1.85-1.8 2.55-.37z", fill: "#fff", opacity: ".9" })
+    ] });
+  }
+  function MedaljeLijn({ tier, size = 22 }) {
+    const c = TIER_KLEUR[tier] || "#D9A441";
+    const p = { width: size, height: size, viewBox: "0 0 24 24", fill: "none", strokeLinecap: "round", strokeLinejoin: "round", "aria-hidden": "true", style: { display: "block" } };
+    if (tier === "Platinum") return /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("svg", { ...p, children: [
+      /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("path", { d: "M7.5 4h9l3.5 5-8 11L4 9z", stroke: c, strokeWidth: "1.7", fill: c, fillOpacity: ".14" }),
+      /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("path", { d: "M4 9h16M9.5 4L12 9l2.5-5M12 9v11", stroke: c, strokeWidth: "1.3", opacity: ".8" })
+    ] });
+    const ster = { Bronze: 1, Silver: 2, Gold: 3 }[tier] || 1;
+    return /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("svg", { ...p, children: [
+      /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("path", { d: "M8.2 2.8l2.6 6.4M15.8 2.8l-2.6 6.4", stroke: c, strokeWidth: "1.7" }),
+      /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("circle", { cx: "12", cy: "15", r: "6", stroke: c, strokeWidth: "1.7", fill: c, fillOpacity: ".14" }),
+      ster === 1 && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("circle", { cx: "12", cy: "15", r: "1.6", fill: c }),
+      ster === 2 && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)(import_jsx_runtime3.Fragment, { children: [
+        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("circle", { cx: "10", cy: "15", r: "1.3", fill: c }),
+        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("circle", { cx: "14", cy: "15", r: "1.3", fill: c })
+      ] }),
+      ster === 3 && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)(import_jsx_runtime3.Fragment, { children: [
+        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("circle", { cx: "9.4", cy: "15.6", r: "1.15", fill: c }),
+        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("circle", { cx: "12", cy: "13.6", r: "1.15", fill: c }),
+        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("circle", { cx: "14.6", cy: "15.6", r: "1.15", fill: c })
+      ] })
     ] });
   }
   var LOGO_GROW_WIT = "data:image/png;base64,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";
@@ -81822,9 +81990,9 @@ UNFOLD INTELLIGENCE CORE (enige AI-beslislaag \u2014 alle engine-signalen ge\xEF
     }));
     return m;
   })();
-  function Section({ eyebrow, titel, sub, children, rechts, links }) {
+  function Section({ eyebrow, titel, sub, children, rechts, links, kruimel }) {
     const kop2 = /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)(import_jsx_runtime3.Fragment, { children: [
-      /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { className: "eyebrow", children: eyebrow }),
+      kruimel ? /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { className: "g6-kruimel", "data-g6": "kruimel", children: kruimel }) : /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { className: "eyebrow", children: eyebrow }),
       /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("h2", { className: "h1", style: { margin: ".25rem 0 0", fontSize: "clamp(1.7rem,4.5vw,2.4rem)" }, children: titel }),
       sub && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { className: "muted", style: { marginTop: 8, fontSize: "1rem" }, children: sub })
     ] });
@@ -82849,7 +83017,7 @@ UNFOLD INTELLIGENCE CORE (enige AI-beslislaag \u2014 alle engine-signalen ge\xEF
       }, children: "Opnieuw proberen" })
     ] });
   }
-  function Header({ gebruiker, go, uitloggen, wachtrij, step, naarProfiel, onStudio, onTerugBegeleider, meldingen }) {
+  function Header({ gebruiker, go, uitloggen, wachtrij, step, naarProfiel, onStudio, onTerugBegeleider, meldingen, leerlingNav }) {
     const meerdereRollen = Array.isArray(gebruiker && gebruiker.rollenBeschikbaar) && gebruiker.rollenBeschikbaar.length > 1;
     const breed = gebruiker && gebruiker.rol === "beheerder";
     const kopRef = (0, import_react3.useRef)(null);
@@ -82870,7 +83038,8 @@ UNFOLD INTELLIGENCE CORE (enige AI-beslislaag \u2014 alle engine-signalen ge\xEF
     return /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("header", { ref: kopRef, style: { position: "sticky", top: 0, zIndex: 30, background: "rgba(244,243,239,.82)", backdropFilter: "blur(12px)", borderBottom: "1px solid var(--lijn)" }, children: /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "kop-balk", children: [
       /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { className: "kop-links", children: [
         /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("button", { onClick: () => go(gebruiker && gebruiker.rol === "leerling" ? "thuis" : "hero"), "aria-label": "Naar de hoofdpagina", className: "kop-logo", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Logo, { hoogte: "css" }) }),
-        gebruiker && gebruiker.rol === "leerling" && step !== "thuis" && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("button", { onClick: () => go("thuis"), "aria-label": "Terug naar je thuisscherm", className: "terug-knop", children: [
+        gebruiker && gebruiker.rol === "leerling" && leerlingNav && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("nav", { className: "g6-nav", "aria-label": "Hoofdmenu", "data-g6": "nav", children: leerlingNav.items.map(([k, label, fn]) => /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("button", { type: "button", "data-g6-nav": k, "aria-current": leerlingNav.actief === k ? "page" : void 0, onClick: fn, children: label }, k)) }),
+        gebruiker && gebruiker.rol === "leerling" && step !== "thuis" && !leerlingNav && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("button", { onClick: () => go("thuis"), "aria-label": "Terug naar je thuisscherm", className: "terug-knop", children: [
           /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: "left", size: 16 }),
           " Terug"
         ] }),
@@ -82919,7 +83088,7 @@ UNFOLD INTELLIGENCE CORE (enige AI-beslislaag \u2014 alle engine-signalen ge\xEF
              "Mijn profiel" naast; op smalle schermen alleen de avatar. */
           /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("button", { onClick: naarProfiel, className: "kop-profiel", "aria-label": "Mijn profiel", title: "Mijn profiel", children: [
             !gebruiker.foto && avatarWeergave(gebruiker.discovery && gebruiker.discovery.avatar) ? /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(LeerlingAvatar, { avatar: gebruiker.discovery.avatar, size: 32, naam: gebruiker.naam || "", titel: "" }) : /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Avatar, { foto: gebruiker.foto, naam: gebruiker.naam || "", size: 32 }),
-            /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "kop-profiel-tekst", children: "Mijn profiel" })
+            !leerlingNav && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "kop-profiel-tekst", children: "Mijn profiel" })
           ] })
         ] })
       ] })
@@ -83547,6 +83716,8 @@ UNFOLD INTELLIGENCE CORE (enige AI-beslislaag \u2014 alle engine-signalen ge\xEF
       }
     };
     const [actiefSub, setActiefSub] = (0, import_react3.useState)(null);
+    const [themaKies, setThemaKies] = (0, import_react3.useState)(false);
+    const [subKies, setSubKies] = (0, import_react3.useState)(false);
     const toggleSub = (s5) => {
       const was = subs.includes(s5);
       if (!was && subs.length >= 3) return;
@@ -83819,15 +83990,16 @@ ${kiesInstr}${variatieInstr}${praktijkInstr}${actInstr}${aanpakPromptRegel(aanpa
           sub: subs.length ? `Je subthema${subs.length > 1 ? "'s" : ""} bekijken` : thema ? themaLabel(thema) : "Even geduld"
         }
       ),
-      /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { style: { position: "relative", zIndex: 1 }, children: /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)(
+      /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { className: "g6-bouw", style: { position: "relative", zIndex: 1 }, children: /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)(
         Section,
         {
           eyebrow: `Stap ${sub + 1} van 3`,
-          titel: "Bouw je uitdaging",
-          sub: "Kies het thema \xE9n de moeilijkheidsgraad.",
+          titel: "Nieuwe uitdaging",
+          sub: sub === 2 && gStap === 1 && niveau ? null : "Kies het thema \xE9n de moeilijkheidsgraad.",
+          kruimel: sub === 2 && gStap === 1 && niveau ? `${(ROUTES[routeVanThema(thema) || bouwRoute] || {}).naam || ""} \xB7 ${themaLabel(thema)}${subs[0] ? " \u203A " + subs[0] : ""}` : null,
           rechts: sub === 0 ? /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(NeoFiguur, { width: 86 }) : null,
           children: [
-            /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Voortgangsbalk, { stap: sub, totaal: 3 }),
+            !(sub === 2 && gStap === 1 && niveau) && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Voortgangsbalk, { stap: sub, totaal: 3 }),
             hervatBericht && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("p", { className: "stop-bericht", role: "status", "data-stop": "bericht", children: [
               /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: "check", size: 15 }),
               " ",
@@ -83994,7 +84166,7 @@ ${kiesInstr}${variatieInstr}${praktijkInstr}${actInstr}${aanpakPromptRegel(aanpa
                   const mag = platinumMag(n);
                   const gekozen = niveau === n.key;
                   return /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("button", { disabled: !mag, onClick: () => setNiveau(n.key), className: "card", style: { padding: 22, textAlign: "left", display: "flex", gap: 16, alignItems: "center", opacity: mag ? 1 : 0.55, boxShadow: gekozen ? "inset 0 0 0 2px var(--accent)" : void 0 }, children: [
-                    /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(MedalBadge, { tier: n.key, size: 46 }),
+                    /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "g6-medalje-groot", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(MedaljeLijn, { tier: n.key, size: 34 }) }),
                     /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { style: { flex: 1 }, children: [
                       /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { style: { display: "flex", alignItems: "baseline", justifyContent: "space-between", gap: 8 }, children: [
                         /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { style: { fontWeight: 800, fontSize: "1.05rem" }, children: n.key }),
@@ -84020,148 +84192,239 @@ ${kiesInstr}${variatieInstr}${praktijkInstr}${actInstr}${aanpakPromptRegel(aanpa
                   setGStap(0);
                 }, className: "muted", style: { marginTop: 14, fontWeight: 600, fontSize: ".88rem", display: "block", background: "none" }, children: "\u2190 Subthema's aanpassen" })
               ] }),
-              gStap === 1 && niveau && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)(import_jsx_runtime3.Fragment, { children: [
-                /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "card", style: { padding: 20, marginTop: 4 }, children: [
-                  /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { className: "eyebrow", children: "Klaar om te genereren" }),
-                  /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { style: { display: "flex", gap: 8, flexWrap: "wrap", marginTop: 10 }, children: [
-                    /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { className: "pill", children: [
-                      /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(ThemaIcon, { theme: thema, size: 15 }),
-                      " ",
-                      themaLabel(thema)
-                    ] }),
-                    /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { className: "pill", children: [
-                      /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(MedalBadge, { tier: niveau, size: 16 }),
-                      " ",
-                      niveau,
-                      " \xB7 ",
-                      niveauInfo(niveau).xp,
-                      " XP"
-                    ] }),
-                    subs.map((s5) => /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "pill", style: { background: "#EEE", color: "var(--grijs)" }, children: s5 }, s5))
-                  ] }),
-                  (() => {
-                    const opties = aanpakOptiesVoor({ thema, subs, niveau, leeftijd, route: routeVanThema(thema) || bouwRoute });
-                    const w = opties.some((o) => o.id === aanpak) ? aanpak : null;
-                    return /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(AanpakKiezer, { opties, waarde: w, onKies: setAanpak });
-                  })(),
-                  /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("button", { onClick: () => setVerfijn((v) => !v), className: "muted", style: { fontWeight: 700, fontSize: ".84rem", marginTop: 14 }, children: verfijn ? "- Context verbergen" : "+ Context verfijnen (optioneel)" }),
-                  (() => {
-                    const toegestaan = magChallengeTypes(gebruiker);
-                    const tprofL = getLearnerLanguageProfile({ ...gebruiker, leeftijd });
-                    const tpOnd = tprofL.onderwijs;
-                    const recenteTypes = (historie || []).slice(0, 8).map((r) => r && r.data && r.data.challengeType).filter(Boolean);
-                    const aanbeveling = aanbevolenChallengeType({ thema, subs, niveau, leeftijd, onderwijs: tpOnd, recenteTypes });
-                    const isLeerling = !gebruiker || gebruiker.rol === "leerling";
-                    const projectGeblokkeerd = isLeerling && !toegestaan.includes("Project Challenge");
-                    return /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { style: { marginTop: 16 }, children: [
-                      /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { style: { display: "flex", alignItems: "baseline", justifyContent: "space-between", gap: 8, marginBottom: 8 }, children: [
-                        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "eyebrow", style: { margin: 0 }, children: "Type uitdaging \xB7 iconen" }),
-                        !isLeerling && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "muted", style: { fontSize: ".74rem" }, children: "Jij mag het type kiezen of verplichten" })
+              gStap === 1 && niveau && (() => {
+                const opties = aanpakOptiesVoor({ thema, subs, niveau, leeftijd, route: routeVanThema(thema) || bouwRoute });
+                const aanpakW = opties.some((o) => o.id === aanpak) ? aanpak : null;
+                const aanpakObj = opties.find((o) => o.id === aanpakW);
+                const toegestaan = magChallengeTypes(gebruiker);
+                const tprofL = getLearnerLanguageProfile({ ...gebruiker, leeftijd });
+                const recenteTypes = (historie || []).slice(0, 8).map((r) => r && r.data && r.data.challengeType).filter(Boolean);
+                const aanbeveling = aanbevolenChallengeType({ thema, subs, niveau, leeftijd, onderwijs: tprofL.onderwijs, recenteTypes });
+                const isLeerling = !gebruiker || gebruiker.rol === "leerling";
+                const projectGeblokkeerd = isLeerling && !toegestaan.includes("Project Challenge");
+                const duurVan = (t) => t === "auto" ? CHALLENGE_TYPE_DUUR[aanbeveling] || "" : CHALLENGE_TYPE_DUUR[t] || "";
+                const kortType = (t) => t === "auto" ? "Neo kiest" : (CHALLENGE_TYPE_DUUR[t] || t).replace(" minuten", " min").replace("meerdere dagen of weken", "Weken");
+                const nInfo = NIVEAUS2.find((n) => n.key === niveau) || {};
+                return /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)(import_jsx_runtime3.Fragment, { children: [
+                  /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "g6-gen", "data-g6": "genereer", children: [
+                    /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "g6-gen-hoofd", children: [
+                      /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "card g6-gen-kaart", children: [
+                        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(AanpakKiezer, { opties, waarde: aanpakW, onKies: setAanpak }),
+                        opties.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { className: "g6-klein", style: { margin: "12px 0 0" }, children: "Je ziet alleen manieren die passen bij dit thema, je niveau en je leeftijd." })
                       ] }),
-                      /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { style: { display: "flex", flexWrap: "wrap", gap: 10 }, children: toegestaan.map((t) => {
-                        const actief = gekozenType === t;
-                        const label = t === "auto" ? "Automatisch (AI)" : t;
-                        const duur = t === "auto" ? CHALLENGE_TYPE_DUUR[aanbeveling] || "" : CHALLENGE_TYPE_DUUR[t] || "";
-                        const tooltip = t === "auto" ? `AI kiest \u2014 nu: ${aanbeveling}${duur ? ` \xB7 ${duur}` : ""}` : `${t}${duur ? ` \xB7 ${duur}` : ""}`;
-                        const toon = tipType === t;
-                        return /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)(
-                          "button",
-                          {
-                            onClick: () => setGekozenType(t),
-                            onMouseEnter: () => setTipType(t),
-                            onMouseLeave: () => setTipType(null),
-                            onFocus: () => setTipType(t),
-                            onBlur: () => setTipType(null),
-                            onTouchStart: () => setTipType(t),
-                            title: tooltip,
-                            "aria-label": `${label} \u2014 ${tooltip}`,
-                            "aria-pressed": actief,
-                            style: {
-                              position: "relative",
-                              width: 58,
-                              height: 58,
-                              display: "flex",
-                              alignItems: "center",
-                              justifyContent: "center",
-                              borderRadius: 14,
-                              cursor: "pointer",
-                              flexShrink: 0,
-                              border: actief ? "2px solid var(--accent)" : "1px solid #DADCE0",
-                              background: actief ? "#FBEFE6" : "#fff",
-                              transition: "all .15s"
-                            },
-                            children: [
-                              /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { style: { display: "inline-flex", color: actief ? "var(--accent-diep)" : "var(--grijs)" }, children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(ChallengeTypeIcoon, { type: t, size: 26 }) }),
-                              t === "auto" && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { style: { position: "absolute", right: 5, bottom: 4, fontSize: ".54rem", fontWeight: 800, letterSpacing: ".02em", color: actief ? "var(--accent-diep)" : "var(--grijs)" }, children: "AI" }),
-                              toon && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { role: "tooltip", style: {
-                                position: "absolute",
-                                left: "50%",
-                                bottom: "calc(100% + 7px)",
-                                transform: "translateX(-50%)",
-                                background: "#1E1F22",
-                                color: "#fff",
-                                fontSize: ".72rem",
-                                fontWeight: 600,
-                                lineHeight: 1.3,
-                                whiteSpace: "nowrap",
-                                padding: "6px 9px",
-                                borderRadius: 8,
-                                boxShadow: "0 4px 14px rgba(0,0,0,.18)",
-                                zIndex: 5,
-                                pointerEvents: "none"
-                              }, children: [
-                                tooltip,
-                                /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { style: {
-                                  position: "absolute",
-                                  left: "50%",
-                                  top: "100%",
-                                  transform: "translateX(-50%)",
-                                  width: 0,
-                                  height: 0,
-                                  borderLeft: "5px solid transparent",
-                                  borderRight: "5px solid transparent",
-                                  borderTop: "5px solid #1E1F22"
-                                } })
+                      /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "card g6-gen-kaart", "data-g6": "gen-voorstel", children: [
+                        /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("p", { className: "eyebrow", children: [
+                          "Jouw uitdaging \xB7 ",
+                          aanpakObj ? aanpakObj.naam : "Neo kiest",
+                          " \xB7 ",
+                          niveau,
+                          " \xB7 ",
+                          kortType(gekozenType === "auto" ? aanbeveling : gekozenType)
+                        ] }),
+                        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("h2", { className: "g6-gen-kop", children: subs[0] || "Kies een subthema" }),
+                        thema !== "sportevent" && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(SubthemaUitlegVlak, { thema, subs, actief: actiefSub }),
+                        !isLeerling && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("button", { onClick: () => setVerfijn((v) => !v), className: "muted", style: { fontWeight: 700, fontSize: ".84rem", marginTop: 14 }, children: verfijn ? "- Context verbergen" : "+ Context verfijnen (optioneel)" }),
+                        !isLeerling && verfijn && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { style: { display: "grid", gap: 12, marginTop: 12 }, children: [
+                          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Veld, { label: "Sport", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("select", { className: "field", value: sport, onChange: (e) => setSport(e.target.value), children: [
+                            /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("option", { value: "", children: "Kies\u2026" }),
+                            SPORTEN.map((s5) => /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("option", { children: s5 }, s5))
+                          ] }) }),
+                          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Veld, { label: "Situatie (optioneel)", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("textarea", { className: "field", rows: 2, value: situatie, onChange: (e) => setSituatie(e.target.value), onFocus: () => neoSetInteract("listening"), onBlur: () => neoSetInteract(null), placeholder: "Bv. spanning voor wedstrijden.", style: { resize: "vertical" } }) })
+                        ] }),
+                        projectGeblokkeerd && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { className: "muted", style: { fontSize: ".76rem", marginTop: 12, lineHeight: 1.45 }, children: "Project- en Master Challenges wijst je mentor of docent toe." })
+                      ] })
+                    ] }),
+                    /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("aside", { className: "card g6-gen-zij", "data-g6": "gen-zij", "aria-label": "Jouw keuze", children: [
+                      /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { className: "g6-gen-foto", children: THEMA_ACHTERGROND[thema] ? /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("img", { src: THEMA_ACHTERGROND[thema], alt: "", loading: "lazy", decoding: "async", style: { objectPosition: THEMA_FOTO_POSITIE[thema] || "center 42%" } }) : /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "g6-gen-foto-leeg", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(ThemaIcon, { theme: thema, size: 34 }) }) }),
+                      /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "g6-gen-in", children: [
+                        /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "g6-gen-rij", children: [
+                          /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { style: { minWidth: 0 }, children: [
+                            /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "g6-gen-lbl", children: "Thema" }),
+                            /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { className: "g6-gen-thema", "data-g6": "gen-thema", children: themaLabel(thema) })
+                          ] }),
+                          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("button", { type: "button", className: "g6-gen-wijzig", "data-g6": "thema-wijzig", onClick: () => setThemaKies(true), "aria-haspopup": "dialog", children: "Wijzig" })
+                        ] }),
+                        /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "g6-gen-rij", style: { marginTop: 14 }, children: [
+                          /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { style: { minWidth: 0 }, children: [
+                            /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "g6-gen-lbl", children: "Subthema's" }),
+                            /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("p", { className: "g6-gen-thema", "data-g6": "gen-subs", title: subs.join(", "), children: [
+                              subs[0] || "Nog niet gekozen",
+                              subs.length > 1 && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { className: "g6-gen-meer", children: [
+                                " +",
+                                subs.length - 1
                               ] })
-                            ]
-                          },
-                          t
-                        );
-                      }) }),
-                      (() => {
-                        const t = gekozenType;
-                        const duur = t === "auto" ? CHALLENGE_TYPE_DUUR[aanbeveling] || "" : CHALLENGE_TYPE_DUUR[t] || "";
-                        return /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { className: "muted", style: { fontSize: ".82rem", marginTop: 10, lineHeight: 1.5 }, children: t === "auto" ? /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)(import_jsx_runtime3.Fragment, { children: [
-                          "Gekozen: ",
-                          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("b", { style: { color: "var(--accent-diep)" }, children: "Automatisch (AI)" }),
-                          " \u2014 AI kiest nu ",
-                          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("b", { style: { color: "var(--accent-diep)" }, children: aanbeveling }),
-                          duur ? ` \xB7 ${duur}` : ""
-                        ] }) : /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)(import_jsx_runtime3.Fragment, { children: [
-                          "Gekozen: ",
-                          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("b", { style: { color: "var(--accent-diep)" }, children: t }),
-                          duur ? ` \xB7 ${duur}` : ""
-                        ] }) });
-                      })(),
-                      projectGeblokkeerd && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { className: "muted", style: { fontSize: ".76rem", marginTop: 8, lineHeight: 1.45 }, children: "Meerdaagse Project- en Master Challenges worden door je mentor of docent toegewezen. De AI kan ze wel automatisch voorstellen wanneer dat past." })
-                    ] });
-                  })(),
-                  verfijn && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { style: { display: "grid", gap: 12, marginTop: 12 }, children: [
-                    /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Veld, { label: "Sport", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("select", { className: "field", value: sport, onChange: (e) => setSport(e.target.value), children: [
-                      /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("option", { value: "", children: "Kies\u2026" }),
-                      SPORTEN.map((s5) => /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("option", { children: s5 }, s5))
-                    ] }) }),
-                    /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Veld, { label: "Situatie (optioneel)", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("textarea", { className: "field", rows: 2, value: situatie, onChange: (e) => setSituatie(e.target.value), onFocus: () => neoSetInteract("listening"), onBlur: () => neoSetInteract(null), placeholder: "Bv. spanning voor wedstrijden.", style: { resize: "vertical" } }) })
+                            ] })
+                          ] }),
+                          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(
+                            "button",
+                            {
+                              type: "button",
+                              className: "g6-gen-wijzig",
+                              "data-g6": "sub-wijzig",
+                              "aria-haspopup": "dialog",
+                              onClick: () => {
+                                if (thema === "sportevent") {
+                                  setSub(1);
+                                  setGStap(0);
+                                } else setSubKies(true);
+                              },
+                              children: subs.length ? "Wijzig" : "Kies"
+                            }
+                          )
+                        ] }),
+                        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "g6-gen-lbl", style: { display: "block", marginTop: 16 }, children: "Niveau" }),
+                        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { className: "g6-seg", role: "radiogroup", "aria-label": "Niveau", children: NIVEAUS2.map((n) => {
+                          const mag = platinumMag(n);
+                          const aan = niveau === n.key;
+                          return /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(
+                            "button",
+                            {
+                              type: "button",
+                              role: "radio",
+                              "aria-checked": aan,
+                              disabled: !mag,
+                              "data-g6-niveau": n.key,
+                              className: "g6-seg-knop" + (aan ? " is-aan" : ""),
+                              title: mag ? `${n.key} \xB7 ${n.xp} XP` : `Vergrendeld: ${lockReden(n)}`,
+                              onClick: () => setNiveau(n.key),
+                              children: n.key
+                            },
+                            n.key
+                          );
+                        }) }),
+                        /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("p", { className: "g6-klein", style: { margin: "8px 0 0" }, children: [
+                          nInfo.focus,
+                          " \xB7 ",
+                          niveauInfo(niveau).xp,
+                          " XP"
+                        ] }),
+                        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "g6-gen-lbl", style: { display: "block", marginTop: 16 }, children: "Tijd" }),
+                        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { className: "g6-seg g6-seg-type", role: "radiogroup", "aria-label": "Tijd en type uitdaging", style: { gridTemplateColumns: `repeat(${Math.min(toegestaan.length, 4)},minmax(0,1fr))` }, children: toegestaan.map((t) => {
+                          const aan = gekozenType === t;
+                          const label = t === "auto" ? "Automatisch (AI)" : t;
+                          const duur = duurVan(t);
+                          const uitleg = t === "auto" ? `AI kiest \u2014 nu: ${aanbeveling}${duur ? ` \xB7 ${duur}` : ""}` : `${t}${duur ? ` \xB7 ${duur}` : ""}`;
+                          return /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(
+                            "button",
+                            {
+                              type: "button",
+                              role: "radio",
+                              "aria-checked": aan,
+                              "data-g6-type": t,
+                              className: "g6-seg-knop" + (aan ? " is-aan" : ""),
+                              title: uitleg,
+                              "aria-label": `${label} \u2014 ${uitleg}`,
+                              onClick: () => setGekozenType(t),
+                              children: kortType(t)
+                            },
+                            t
+                          );
+                        }) }),
+                        /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "g6-gen-neo", "data-g6": "gen-neo", children: [
+                          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(NeoFiguur, { width: 34, zweef: false }),
+                          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { children: subs.length ? "Neo kiest mee als je de aanpak overslaat." : "Kies een subthema, dan maak ik er een uitdaging van die bij je past." })
+                        ] }),
+                        /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "g6-gen-klaar", children: [
+                          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { className: "eyebrow", style: { margin: "0 0 10px" }, children: "Klaar om te genereren" }),
+                          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("button", { className: "btn btn-accent g6-gen-knop", onClick: genereer, disabled: busy || subs.length === 0, children: busy ? "Neo werkt je uitdaging uit\u2026" : /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)(import_jsx_runtime3.Fragment, { children: [
+                            /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: "spark" }),
+                            " Genereer mijn challenge"
+                          ] }) }),
+                          subs.length === 0 && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { className: "g6-klein", style: { margin: "8px 0 0" }, "data-g6": "gen-kies-sub", children: "Kies eerst minstens \xE9\xE9n subthema." }),
+                          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { className: "muted", style: { fontSize: ".72rem", marginTop: 8, textAlign: "center" }, children: "versie 53 \xB7 taal- en stijlengine" }),
+                          err && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { style: { color: "var(--accent-diep)", fontSize: ".86rem", marginTop: 8, textAlign: "center" }, children: err })
+                        ] })
+                      ] })
+                    ] })
                   ] }),
-                  /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { style: { marginTop: 16 }, children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("button", { className: "btn btn-accent", onClick: genereer, disabled: busy, children: busy ? "Neo werkt je uitdaging uit\u2026" : /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)(import_jsx_runtime3.Fragment, { children: [
-                    /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: "spark" }),
-                    " Genereer mijn challenge"
-                  ] }) }) }),
-                  /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { style: { fontSize: ".72rem", color: "#9aa0a6", marginTop: 8, textAlign: "center" }, children: "versie 53 \xB7 taal- en stijlengine" }),
-                  err && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { style: { color: "var(--accent-diep)", fontSize: ".86rem", marginTop: 12, textAlign: "center" }, children: err })
-                ] }),
-                /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("button", { onClick: () => setGStap(0), className: "muted", style: { marginTop: 14, fontWeight: 600, fontSize: ".88rem", display: "block", background: "none" }, children: "\u2190 Niveau aanpassen" })
-              ] }),
+                  themaKies && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(ModalLaag, { onSluit: () => setThemaKies(false), pad: 16, children: /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "g6-kies", role: "dialog", "aria-modal": "true", "aria-labelledby": "g6-kies-kop", "data-g6": "thema-kies", onClick: (e) => e.stopPropagation(), children: [
+                    /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "g6-gen-rij", style: { marginBottom: 12 }, children: [
+                      /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("h2", { id: "g6-kies-kop", className: "g6-kies-kop", children: "Kies een thema" }),
+                      /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("button", { type: "button", onClick: () => setThemaKies(false), "aria-label": "Sluiten", style: { background: "none", border: "none", cursor: "pointer", color: "var(--grijs)" }, children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: "x", size: 20 }) })
+                    ] }),
+                    /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { className: "muted", style: { fontSize: ".86rem", margin: "0 0 14px" }, children: "Daarna kies je de subthema's bij dat thema." }),
+                    /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { className: "thema-kaart-grid", style: { display: "grid", gap: 12 }, children: themasVoorRoute(bouwRoute).map((t) => {
+                      const vergrendeld = !!(t.minLeeftijd && leeftijd < t.minLeeftijd);
+                      return /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(
+                        ThemaKaart,
+                        {
+                          thema: t,
+                          actief: thema === t.key,
+                          vergrendeld,
+                          lockTekst: vergrendeld ? `Vanaf ${t.minLeeftijd} jaar` : "",
+                          onClick: () => {
+                            setThemaKies(false);
+                            if (t.key === thema) return;
+                            setThema(t.key);
+                            setSubs([]);
+                            setActiefSub(null);
+                            setActueelMode(null);
+                            setActueelEvents([]);
+                            setActueelErr("");
+                            if (t.key === "sportevent") {
+                              setGStap(0);
+                              setSub(1);
+                              return;
+                            }
+                            const tObj = THEMAS.find((x) => x.key === t.key) || {};
+                            const magBij = (n) => planMag(n) && !(n.themas && !n.themas.includes(t.key)) && !(n.minLeeftijd && leeftijd < n.minLeeftijd) && !(tObj.niveaus && !tObj.niveaus.includes(n.key)) && !(tObj.minLeeftijd && leeftijd < tObj.minLeeftijd);
+                            const nu = NIVEAUS2.find((n) => n.key === niveau);
+                            if (!(nu && magBij(nu))) {
+                              const eerste = NIVEAUS2.find(magBij);
+                              if (eerste) setNiveau(eerste.key);
+                              else {
+                                setNiveau(null);
+                                setGStap(0);
+                                return;
+                              }
+                            }
+                            setSubKies(true);
+                          }
+                        },
+                        t.key
+                      );
+                    }) })
+                  ] }) }),
+                  subKies && thema !== "sportevent" && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(ModalLaag, { onSluit: () => setSubKies(false), pad: 16, children: /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "g6-kies g6-kies-sub", role: "dialog", "aria-modal": "true", "aria-labelledby": "g6-sub-kop", "data-g6": "sub-kies", onClick: (e) => e.stopPropagation(), children: [
+                    /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "g6-gen-rij", style: { marginBottom: 4 }, children: [
+                      /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { style: { minWidth: 0 }, children: [
+                        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "g6-gen-lbl", children: themaLabel(thema) }),
+                        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("h2", { id: "g6-sub-kop", className: "g6-kies-kop", children: "Kies je subthema's" })
+                      ] }),
+                      /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("button", { type: "button", onClick: () => setSubKies(false), "aria-label": "Sluiten", style: { background: "none", border: "none", cursor: "pointer", color: "var(--grijs)" }, children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: "x", size: 20 }) })
+                    ] }),
+                    /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { className: "muted", style: { fontSize: ".88rem", margin: "6px 0 12px" }, children: "Vink er tot 3 aan." }),
+                    /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { className: "g6-vink-lijst", role: "group", "aria-label": "Subthema's, kies er tot 3", children: subLijst.map((sx) => {
+                      const aan = subs.includes(sx);
+                      const vol = !aan && subs.length >= 3;
+                      return /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)(
+                        "button",
+                        {
+                          type: "button",
+                          className: "g6-vink" + (aan ? " is-aan" : ""),
+                          onClick: () => toggleSub(sx),
+                          disabled: vol,
+                          "aria-pressed": aan ? "true" : "false",
+                          "data-sub-knop": sx,
+                          children: [
+                            /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "g6-vink-box", "aria-hidden": "true", children: aan && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: "check", size: 13 }) }),
+                            /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { children: sx })
+                          ]
+                        },
+                        sx
+                      );
+                    }) }),
+                    /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(SubthemaUitlegVlak, { thema, subs, actief: actiefSub }),
+                    /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "g6-gen-rij", style: { marginTop: 16 }, children: [
+                      /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { className: "g6-klein", "data-g6": "gen-sub-telling", children: [
+                        subs.length,
+                        "/3 gekozen"
+                      ] }),
+                      /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("button", { type: "button", className: "btn btn-accent", style: { width: "auto", minWidth: 140, flex: "none" }, "data-g6": "sub-klaar", disabled: subs.length === 0, onClick: () => setSubKies(false), children: "Klaar" })
+                    ] })
+                  ] }) })
+                ] });
+              })(),
               toonLijn && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(ModalLaag, { onSluit: () => setToonLijn(false), pad: 16, children: /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { onClick: (e) => e.stopPropagation(), style: { background: "#fff", borderRadius: 16, maxWidth: 520, width: "100%", maxHeight: "85vh", overflowY: "auto", padding: 22, boxShadow: "0 12px 40px rgba(0,0,0,.28)" }, children: [
                 /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { style: { display: "flex", alignItems: "center", justifyContent: "space-between", marginBottom: 12 }, children: [
                   /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { className: "eyebrow", style: { margin: 0 }, children: "Jouw ontwikkellijn" }),
@@ -93198,21 +93461,6 @@ ${String(stapTekst).slice(0, 900)}` : ""
       ) })
     ] });
   }
-  function DoelStartKaart({ doelen, records, onOpen }) {
-    const voorstel = voorgesteldeDoelen(doelen)[0];
-    const d = voorstel || startDoel(doelen.concat([]), void 0);
-    if (!d) return null;
-    const v = doelVoortgang(d, records);
-    return /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("button", { type: "button", className: "doel-start", "data-doel": "start", "data-doel-id": d.id, onClick: () => onOpen && onOpen(d.id), children: [
-      /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "pf2-icoon is-groen", "aria-hidden": "true", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: "target", size: 18 }) }),
-      /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { className: "doel-rij-tekst", children: [
-        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "doel-rij-stand", children: voorstel ? "Je mentor stelt een doel voor" : "Mijn doel" }),
-        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "doel-rij-wat", children: d.doel.wat }),
-        !voorstel && v && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "doel-rij-stand", children: v.klaarVoorTerugblik ? "Klaar om samen terug te kijken" : v.regels[0] })
-      ] }),
-      /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "pf2-pijl", "aria-hidden": "true", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: "chevron", size: 16 }) })
-    ] });
-  }
   function MentorDoelen({ leerling, klas, doelen, records, gebruiker, readOnly, onBewaarDoel, sid }) {
     const [open, setOpen] = (0, import_react3.useState)(null);
     const [nieuw, setNieuw] = (0, import_react3.useState)(false);
@@ -94342,7 +94590,7 @@ ${String(stapTekst).slice(0, 900)}` : ""
       /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "pg-a", children: tekst3 })
     ] }) }) });
   }
-  function LeerlingThuis({ doelen, onDoel, gebruiker, xp, records, onUitdagingen, onProfiel, onStartRoute, onMaakFocus, onKiesFocus, onHervat, onVerjaardag, verjaardagOpen, toewijzingen, onStartToewijzing, lijstLaden, onFilm, filmMis, filmRef }) {
+  function LeerlingThuis({ doelen, onDoel, gebruiker, xp, records, onUitdagingen, onProfiel, onStartRoute, onMaakFocus, onKiesFocus, onHervat, onVerjaardag, verjaardagOpen, toewijzingen, onStartToewijzing, lijstLaden, onFilm, filmMis, filmRef, onNaarUitdagingen, onTransfer, projecten, onOpenProject }) {
     const primair = gebruiker && gebruiker.discovery && ROUTE_KEYS.includes(gebruiker.discovery.route) ? gebruiker.discovery.route : null;
     const voortgang = calculateRouteProgress(records);
     const [routeOpen, setRouteOpen] = (0, import_react3.useState)(null);
@@ -94398,36 +94646,151 @@ ${String(stapTekst).slice(0, 900)}` : ""
         heroDoe();
       }
     }, [heroWacht, lijstLaden]);
-    const sluitRoute = () => {
-      setRouteOpen(null);
-      setFocusVraag(false);
+    const lopendTh = lopend && (lopend.thema || lopend.data && lopend.data.thema);
+    const lopendRoute = lopend ? lopend.route || lopend.data && lopend.data.route || routeVanThema(lopendTh) : primair;
+    const fotoSrc = lopendTh && (THEMA_ACHTERGROND[lopendTh] || BSM_THEMA_FOTOS && BSM_THEMA_FOTOS[lopendTh]) || (lopendRoute === "bsm" ? BSM_ROUTE_FOTO : lopendRoute && HERO_FOTOS[ROUTE_FOTO[lopendRoute]] && HERO_FOTOS[ROUTE_FOTO[lopendRoute]].src) || null;
+    const fotoPos = lopendTh && THEMA_FOTO_POSITIE[lopendTh] || "center 40%";
+    const sub = lopend && (lopend.data && lopend.data.subthema || lopend.subthema);
+    const eyebrow = lopend ? ["Je bent onderweg", [lopendRoute && ROUTES[lopendRoute] ? ROUTES[lopendRoute].naam : null, lopendTh ? themaLabel(lopendTh) : null].filter(Boolean).join(" \xB7 ") + (sub ? " \u203A " + sub : "")].filter(Boolean).join(" \xB7 ") : "Ga verder met groeien" + (primair && ROUTES[primair] ? " \xB7 jouw focus: " + ROUTES[primair].naam : "");
+    const heroTitel = lopend ? heroSub : af ? "Kies je volgende uitdaging" : "Begin met je eerste uitdaging";
+    const tags = [];
+    if (lopend) {
+      const niv = lopend.niveau || lopend.data && lopend.data.niveau;
+      if (niv) tags.push(/* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { className: "g6-tag", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(MedaljeLijn, { tier: niv, size: 16 }),
+        niv
+      ] }, "niv"));
+      const wv = lopend.data && lopend.data.aanpak && (lopend.data.aanpak.naam || lopend.data.aanpak.label);
+      if (wv) tags.push(/* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "g6-tag", children: wv }, "wv"));
+      if (lopend.data && lopend.data.tijd) tags.push(/* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "g6-tag", children: lopend.data.tijd }, "tijd"));
+      if ((doelen || []).some((d) => d && d.doel && (d.doel.koppelingen || []).some((k) => k && (k.id === lopend.id || k === lopend.id)))) tags.push(/* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "g6-tag", children: "Gekoppeld aan je doel" }, "doel"));
+    }
+    const uur = (/* @__PURE__ */ new Date()).getHours();
+    const groet = uur < 12 ? "Goedemorgen" : uur < 18 ? "Goedemiddag" : "Goedenavond";
+    const rang = rangBeeldVan(niveau);
+    const avatar = gebruiker && gebruiker.discovery && avatarWeergave(gebruiker.discovery.avatar);
+    const [neoLater, setNeoLater] = (0, import_react3.useState)(() => {
+      try {
+        return sessionStorage.getItem("tc:g6-neo-later") === "1";
+      } catch {
+        return false;
+      }
+    });
+    const [neoKeuze, setNeoKeuze] = (0, import_react3.useState)(0);
+    const laatsteAf = eigen.filter((r) => r.afgerond).sort((x, y) => String(y.afgerondOp || y.bijgewerkt || y.datum || "").localeCompare(String(x.afgerondOp || x.bijgewerkt || x.datum || "")))[0] || null;
+    const tv = laatsteAf && onTransfer ? transferVoorstel(laatsteAf, records || []) : null;
+    const tvCtx = tv ? [tv.context].concat(tv.andere || [])[neoKeuze % (1 + (tv.andere || []).length)] : null;
+    const neoLaterZet = () => {
+      setNeoLater(true);
+      try {
+        sessionStorage.setItem("tc:g6-neo-later", "1");
+      } catch {
+      }
     };
-    const R2 = routeOpen ? ROUTES[routeOpen] : null, rv = routeOpen ? voortgang[routeOpen] || { totaal: 0, afgerond: 0, xp: 0 } : null;
-    const isFocus = routeOpen && routeOpen === primair;
-    return /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)(import_jsx_runtime3.Fragment, { children: [
-      /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "in grow-home", children: [
-        /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("header", { className: "grow-welkom", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("h1", { children: voornaam ? `Hoi ${voornaam}, waar ga je vandaag voor?` : "Waar ga je vandaag voor?" }),
-          /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("p", { children: [
+    const proj = (projecten || []).find((pj) => pj && !["ingeleverd", "in_beoordeling", "goedgekeurd", "uitmuntend", "portfolio"].includes(pj.status)) || null;
+    const projFase = proj && Array.isArray(proj.fasen) ? (() => {
+      const i = proj.fasen.findIndex((f) => !f.werk);
+      return { nr: i < 0 ? proj.fasen.length : i + 1, tot: proj.fasen.length, naam: (proj.fasen[i < 0 ? proj.fasen.length - 1 : i] || {}).titel || "" };
+    })() : null;
+    const doelKaart = (() => {
+      if (!onDoel || !(doelen || []).length) return null;
+      const voorstel = voorgesteldeDoelen(doelen)[0];
+      const d = voorstel || startDoel(doelen.concat([]), void 0);
+      if (!d) return null;
+      const acties = d.doel && d.doel.acties || [];
+      const gedaan = acties.filter((x) => x && x.gedaan).length;
+      const v = doelVoortgang(d, records);
+      return /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("button", { type: "button", className: "g6-kaart g6-blok doel-start", "data-doel": "start", "data-doel-id": d.id, onClick: () => onDoel(d.id), children: [
+        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "g6-lbl", children: voorstel ? "Je mentor stelt een doel voor" : "Mijn doel" }),
+        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "g6-blok-titel", children: d.doel.wat }),
+        !voorstel && acties.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "g6-acties", "aria-hidden": "true", children: acties.map((x, i) => /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("i", { className: x && x.gedaan ? "is-af" : void 0 }, i)) }),
+        !voorstel && v && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { className: "g6-klein", children: [
+          v.klaarVoorTerugblik ? "Klaar om samen terug te kijken" : v.regels[0],
+          d.doel.terugkijkOp ? " \xB7 terugkijken op " + (/* @__PURE__ */ new Date(d.doel.terugkijkOp + "T12:00:00")).toLocaleDateString("nl-NL", { day: "numeric", month: "long" }) : ""
+        ] }),
+        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "g6-link", children: voorstel ? "Bekijk het voorstel" : "Bekijk je doelen" })
+      ] });
+    })();
+    const neoKaart = neoLater ? null : /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("section", { className: "g6-kaart g6-blok", "aria-label": "Neo", "data-g6": "neo", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "g6-neo", children: [
+      /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "g6-neo-fig", "aria-hidden": "true", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(NeoFiguur, { width: 64, zweef: false }) }),
+      /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { style: { display: "flex", flexDirection: "column", gap: 10, minWidth: 0 }, children: [
+        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "g6-lbl", children: "Neo" }),
+        tvCtx ? /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)(import_jsx_runtime3.Fragment, { children: [
+          /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("p", { style: { margin: 0, fontSize: "1rem", lineHeight: 1.5 }, children: [
+            "Je rondde \u201C",
+            laatsteAf.data && laatsteAf.data.titel || themaLabel(laatsteAf.thema),
+            "\u201D af. Wil je dat ook proberen ",
+            tvCtx.kort,
+            "?"
+          ] }),
+          /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "g6-chips", children: [
+            /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("button", { type: "button", className: "g6-chip is-hoofd", "data-g6": "neo-ja", onClick: () => onTransfer(laatsteAf, tvCtx), children: "Ja, probeer het" }),
+            (tv.andere || []).length > 0 && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("button", { type: "button", className: "g6-chip", "data-g6": "neo-anders", onClick: () => setNeoKeuze((n) => n + 1), children: "Iets anders" }),
+            /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("button", { type: "button", className: "g6-chip", "data-g6": "neo-later", onClick: neoLaterZet, children: "Later" })
+          ] })
+        ] }) : /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)(import_jsx_runtime3.Fragment, { children: [
+          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { style: { margin: 0, fontSize: "1rem", lineHeight: 1.5 }, children: af ? `Je hebt ${af} uitdaging${af === 1 ? "" : "en"} afgerond. Waar wil je nu aan werken?` : "Waar wil je aan werken? Kies een leerroute en ik help je op weg." }),
+          /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "g6-chips", children: [
+            onNaarUitdagingen && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("button", { type: "button", className: "g6-chip is-hoofd", "data-g6": "neo-kies", onClick: onNaarUitdagingen, children: "Kies een uitdaging" }),
+            /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("button", { type: "button", className: "g6-chip", "data-g6": "neo-later", onClick: neoLaterZet, children: "Later" })
+          ] })
+        ] })
+      ] })
+    ] }) });
+    return /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(import_jsx_runtime3.Fragment, { children: /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "in grow-home g6-start", children: [
+      /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("header", { className: "grow-welkom g6-groet-kop", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "g6-groet", children: [
+          avatar ? /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(LeerlingAvatar, { avatar: gebruiker.discovery.avatar, size: 36, naam: gebruiker.naam || "", titel: "" }) : /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Avatar, { foto: gebruiker && gebruiker.foto, naam: gebruiker && gebruiker.naam || "", size: 36 }),
+          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { children: voornaam ? `${groet}, ${voornaam}` : groet }),
+          /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { className: "g6-xp", children: [
+            rang && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("img", { src: rang.beeld, alt: "" }),
             niveau,
             " \xB7 ",
             xp || 0,
             " XP"
           ] })
         ] }),
-        /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("button", { className: "grow-hero", onClick: heroActie, "aria-busy": lijstLaden ? true : void 0, "data-lijst": lijstLaden ? "laden" : "binnen", "aria-label": `${heroCta}: ${heroSub}${hervatStap ? ", " + hervatStap : ""}`, children: [
-          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "grow-hero-neo", "aria-hidden": "true", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(NeoFiguur, { width: 148 }) }),
-          /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { className: "grow-hero-tekst", children: [
-            /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "grow-hero-titel", children: lopend ? "Je bent onderweg" : "Ga verder met groeien" }),
-            /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "grow-hero-sub", children: heroSub }),
-            hervatStap && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "grow-hero-stap", children: hervatStap }),
-            /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { className: "grow-hero-cta", children: [
-              heroCta,
-              " ",
-              /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: "chevron", size: 16 })
-            ] })
-          ] })
+        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("h1", { className: "g6-titel", children: "Dit is je volgende stap" })
+      ] }),
+      /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("button", { className: "grow-hero g6-volg", onClick: heroActie, "aria-busy": lijstLaden ? true : void 0, "data-lijst": lijstLaden ? "laden" : "binnen", "aria-label": `${heroCta}: ${heroSub}${hervatStap ? ", " + hervatStap : ""}`, children: [
+        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "g6-volg-foto", "aria-hidden": "true", children: fotoSrc ? /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("img", { src: fotoSrc, alt: "", style: { objectPosition: fotoPos }, draggable: "false" }) : /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "g6-neo", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(NeoFiguur, { width: 120, zweef: false }) }) }),
+        /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { className: "g6-volg-tekst grow-hero-tekst", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "g6-eyebrow grow-hero-titel", children: eyebrow }),
+          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "g6-volg-titel grow-hero-sub", children: heroTitel }),
+          tags.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "g6-tags", children: tags }),
+          hervatStap && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "g6-volg-stap grow-hero-stap", children: (() => {
+            const m = /^(Stap \d+ van \d+)(?: · (.*))?$/.exec(hervatStap);
+            return m ? /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)(import_jsx_runtime3.Fragment, { children: [
+              /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("b", { children: [
+                m[1],
+                "."
+              ] }),
+              m[2] ? " " + m[2] : ""
+            ] }) : hervatStap;
+          })() }),
+          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "g6-knop grow-hero-cta", children: eigen.length ? "Ga verder" : "Start je eerste uitdaging" })
+        ] })
+      ] }),
+      (doelKaart || neoKaart) && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "g6-duo", children: [
+        doelKaart,
+        neoKaart
+      ] }),
+      proj && onOpenProject && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("button", { type: "button", className: "g6-kaart g6-ook", "data-g6": "ook-bezig", onClick: () => onOpenProject(proj), children: [
+        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "g6-lbl", children: "Ook bezig" }),
+        /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("b", { children: [
+          "Project: ",
+          proj.titel || "je project"
         ] }),
+        projFase && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { className: "g6-klein", children: [
+          "Fase ",
+          projFase.nr,
+          " van ",
+          projFase.tot,
+          projFase.naam ? " \xB7 " + projFase.naam : ""
+        ] }),
+        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: "chevron", size: 18 })
+      ] }),
+      /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "g6-onder", children: [
         onStartToewijzing && (toewijzingen || []).length > 0 && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("section", { "aria-labelledby": "grow-tw-kop", className: "tw-leerling", "data-tw": "leerling-lijst", children: [
           /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("h2", { id: "grow-tw-kop", className: "grow-sectiekop", children: "Van je docent" }),
           (toewijzingen || []).slice(0, 6).map((tw) => {
@@ -94445,7 +94808,6 @@ ${String(stapTekst).slice(0, 900)}` : ""
             ] }, tw.id);
           })
         ] }),
-        onDoel && (doelen || []).length > 0 && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(DoelStartKaart, { doelen, records, onOpen: onDoel }),
         onVerjaardag && verjaardagOpen && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("button", { className: "grow-profielrij bday-rij", onClick: onVerjaardag, children: [
           /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { style: { display: "flex", alignItems: "center", gap: 12, minWidth: 0 }, children: [
             /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "meer-icoon", style: { display: "inline-flex", color: "var(--accent-diep)" }, children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: "cake", size: 19 }) }),
@@ -94455,7 +94817,27 @@ ${String(stapTekst).slice(0, 900)}` : ""
             ] })
           ] }),
           /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "grow-pijl", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: "chevron", size: 18 }) })
-        ] }),
+        ] })
+      ] })
+    ] }) });
+  }
+  function LeerlingUitdagingen({ gebruiker, records, onStartRoute, onMaakFocus, onFilm, filmMis, filmRef, onMijn }) {
+    const primair = gebruiker && gebruiker.discovery && ROUTE_KEYS.includes(gebruiker.discovery.route) ? gebruiker.discovery.route : null;
+    const voortgang = calculateRouteProgress(records);
+    const [routeOpen, setRouteOpen] = (0, import_react3.useState)(null);
+    const [focusVraag, setFocusVraag] = (0, import_react3.useState)(false);
+    const eigen = (records || []).filter((r) => r && r.type !== "event" && r.type !== "bonus");
+    const lopendN = eigen.filter((r) => !r.afgerond).length, afN = eigen.filter((r) => r.afgerond).length;
+    const sluitRoute = () => {
+      setRouteOpen(null);
+      setFocusVraag(false);
+    };
+    const R2 = routeOpen ? ROUTES[routeOpen] : null, rv = routeOpen ? voortgang[routeOpen] || { totaal: 0, afgerond: 0, xp: 0 } : null;
+    const isFocus = routeOpen && routeOpen === primair;
+    return /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)(import_jsx_runtime3.Fragment, { children: [
+      /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "in g6-uitd", "data-g6": "uitdagingen", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { className: "kruim", style: { margin: 0, fontSize: ".9rem", color: "var(--grijs)" }, children: "Uitdagingen" }),
+        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("h1", { className: "g6-titel", children: "Nieuwe uitdaging" }),
         onStartRoute && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("section", { "aria-labelledby": "grow-routes-kop", children: [
           /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "grow-sectierij", children: [
             /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("h2", { id: "grow-routes-kop", className: "grow-sectiekop", children: "Waar wil je aan werken?" }),
@@ -94489,6 +94871,15 @@ ${String(stapTekst).slice(0, 900)}` : ""
               k
             );
           }) })
+        ] }),
+        onMijn && eigen.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("button", { type: "button", className: "g6-kaart g6-mijn", "data-g6": "mijn-uitdagingen", onClick: onMijn, children: [
+          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "g6-lbl", children: "Mijn uitdagingen" }),
+          /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("b", { children: [
+            lopendN ? `${lopendN} bezig` : "",
+            lopendN && afN ? " \xB7 " : "",
+            afN ? `${afN} afgerond` : ""
+          ] }),
+          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: "chevron", size: 18 })
         ] })
       ] }),
       routeOpen && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(
@@ -108362,6 +108753,18 @@ KRITIEK \u2014 GEEN AANNAMES: vul een onderdeel UITSLUITEND wanneer de antwoorde
       setGebruiker((g) => ({ ...g, discovery: np }));
       return np;
     };
+    const startTransfer = (bron, ctx) => {
+      const d = bron && bron.data || {};
+      setBuilderHervat({
+        thema: bron.thema || d.thema || null,
+        subs: d.subthema ? [d.subthema] : [],
+        n: Date.now(),
+        bericht: `Transfer: je gebruikt wat je leerde bij "${d.titel || "je uitdaging"}" nu ${ctx.kort}. Kies of houd je subthema en je niveau.`,
+        transfer: { verwijzing: transferVerwijzing(bron, ctx), situatie: ctx.situatie }
+      });
+      setActiveChallengeRoute(bron.route || d.route || null);
+      go("builder");
+    };
     const startRouteUitdaging = (route) => {
       if (route === "bsm" && !heeftBsmProfiel()) {
         setBsmNa({ soort: "start" });
@@ -108754,7 +109157,7 @@ KRITIEK \u2014 GEEN AANNAMES: vul een onderdeel UITSLUITEND wanneer de antwoorde
       };
     }, [gebruiker]);
     (0, import_react3.useEffect)(() => {
-      if (step === "thuis" || step === "profiel") setActiveChallengeRoute(null);
+      if (step === "thuis" || step === "profiel" || step === "uitdagingen") setActiveChallengeRoute(null);
     }, [step]);
     (0, import_react3.useEffect)(() => {
       if (step !== "portfolio") return;
@@ -109403,6 +109806,17 @@ KRITIEK \u2014 GEEN AANNAMES: vul een onderdeel UITSLUITEND wanneer de antwoorde
           uitloggen,
           onTerugBegeleider: terugBegeleider,
           meldingen: leerlingMeldingen,
+          leerlingNav: gebruiker && gebruiker.rol === "leerling" ? {
+            /* v116.1: Start · Uitdagingen · Mijn profiel · Mijn groeireis */
+            actief: step === "thuis" ? "start" : step === "uitdagingen" ? "uitdagingen" : step === "profiel" ? "profiel" : step === "portfolio" && magEigenGroeireisZien(gebruiker) ? "groeireis" : null,
+            items: [["start", "Start", () => go("thuis")], ["uitdagingen", "Uitdagingen", () => go("uitdagingen")], ["profiel", "Mijn profiel", () => {
+              setProfielTab(null);
+              go("profiel");
+            }]].concat(magEigenGroeireisZien(gebruiker) ? [["groeireis", "Mijn groeireis", () => {
+              setPortfolioCtx(null);
+              go("portfolio");
+            }]] : [])
+          } : null,
           onStudio: (wat) => {
             setStudioVraag((v) => ({ wat, n: (v && v.n || 0) + 1 }));
             go("mentor", { ...MENTOR_NAV_LEEG, tab: "studio" });
@@ -109561,7 +109975,7 @@ KRITIEK \u2014 GEEN AANNAMES: vul een onderdeel UITSLUITEND wanneer de antwoorde
         ] });
       })(),
       (() => {
-        const scene = step === "thuis" || step === "home" ? "start" : step === "route" ? "paden" : step === "builder" ? "uitdagingen" : step === "profiel" ? "profiel" : null;
+        const scene = step === "thuis" || step === "home" || step === "uitdagingen" ? "start" : step === "route" ? "paden" : step === "builder" ? "uitdagingen" : step === "profiel" ? "profiel" : null;
         if (!scene) return null;
         const d = gebruiker && gebruiker.discovery || {};
         const aan = d.bewegendeAchtergrond !== false;
@@ -109584,7 +109998,7 @@ KRITIEK \u2014 GEEN AANNAMES: vul een onderdeel UITSLUITEND wanneer de antwoorde
         "main",
         {
           className: compactBegeleider || ["mentor", "school", "platformadmin", "developer", "portfolio"].includes(step) && !(step === "portfolio" && magEigenGroeireisZien(gebruiker)) ? "werkomgeving" : void 0,
-          style: step === "hero" || step === "route" || step === "intake" || step === "bsmintake" || step === "thuis" || step === "promo" ? {} : step === "abonnementen" || step === "school" || step === "platformadmin" || step === "developer" ? { maxWidth: 1060, margin: "0 auto", padding: "0 18px 96px" } : step === "portfolio" && magEigenGroeireisZien(gebruiker) ? { maxWidth: 1040, margin: "0 auto", padding: "0 18px 96px" } : step === "mentor" || step === "portfolio" ? { maxWidth: 1400, margin: "0 auto", padding: "0 clamp(18px,2.5vw,40px) 96px" } : step === "uitdaging" ? { maxWidth: 1120, margin: "0 auto", padding: "0 18px 96px" } : step === "profiel" ? { maxWidth: 960, margin: "0 auto", padding: "0 18px 96px" } : { maxWidth: 760, margin: "0 auto", padding: "0 18px 96px" },
+          style: step === "hero" || step === "route" || step === "intake" || step === "bsmintake" || step === "thuis" || step === "uitdagingen" || step === "promo" ? {} : step === "abonnementen" || step === "school" || step === "platformadmin" || step === "developer" ? { maxWidth: 1060, margin: "0 auto", padding: "0 18px 96px" } : step === "portfolio" && magEigenGroeireisZien(gebruiker) ? { maxWidth: 1040, margin: "0 auto", padding: "0 18px 96px" } : step === "mentor" || step === "portfolio" ? { maxWidth: 1400, margin: "0 auto", padding: "0 clamp(18px,2.5vw,40px) 96px" } : step === "uitdaging" ? { maxWidth: 1120, margin: "0 auto", padding: "0 18px 96px" } : step === "profiel" ? { maxWidth: 960, margin: "0 auto", padding: "0 18px 96px" } : { maxWidth: 760, margin: "0 auto", padding: "0 18px 96px" },
           children: [
             step === "hero" && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Hero, { onStart: () => go(gebruiker ? "builder" : "auth"), onAbonnementen: () => go("abonnementen") }),
             step === "auth" && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Auth, { onIn: (u) => {
@@ -109775,18 +110189,7 @@ KRITIEK \u2014 GEEN AANNAMES: vul een onderdeel UITSLUITEND wanneer de antwoorde
                 neoCoach: gebruiker && gebruiker.rol === "leerling" ? neoCoachContext({ discovery: gebruiker.discovery, records: eigenAlle }) : null,
                 voorvertoning: kijkId === actief.id,
                 onAnders: andersKiezen,
-                onTransfer: gebruiker && gebruiker.rol === "leerling" ? (bron, ctx) => {
-                  const d = bron && bron.data || {};
-                  setBuilderHervat({
-                    thema: bron.thema || d.thema || null,
-                    subs: d.subthema ? [d.subthema] : [],
-                    n: Date.now(),
-                    bericht: `Transfer: je gebruikt wat je leerde bij "${d.titel || "je uitdaging"}" nu ${ctx.kort}. Kies of houd je subthema en je niveau.`,
-                    transfer: { verwijzing: transferVerwijzing(bron, ctx), situatie: ctx.situatie }
-                  });
-                  setActiveChallengeRoute(bron.route || d.route || null);
-                  go("builder");
-                } : null,
+                onTransfer: gebruiker && gebruiker.rol === "leerling" ? startTransfer : null,
                 onStop: magStoppenZonderBewaren(actief, gebruiker) ? stopUitdaging : null,
                 onInleveren: async (r) => {
                   zetActief(r);
@@ -110053,7 +110456,31 @@ KRITIEK \u2014 GEEN AANNAMES: vul een onderdeel UITSLUITEND wanneer de antwoorde
                 toewijzingen,
                 onStartToewijzing: startToewijzing,
                 onVerjaardag: () => setVerjaardag("moment"),
-                verjaardagOpen: verjaardagVandaag(gebruiker.geboortedatum) && !verjaardagsbeloning(eigenAlle, gebruiker, (/* @__PURE__ */ new Date()).getFullYear())
+                verjaardagOpen: verjaardagVandaag(gebruiker.geboortedatum) && !verjaardagsbeloning(eigenAlle, gebruiker, (/* @__PURE__ */ new Date()).getFullYear()),
+                onNaarUitdagingen: () => go("uitdagingen"),
+                onTransfer: gebruiker.rol === "leerling" ? startTransfer : null,
+                projecten: projecten.filter((p) => p.leerling && p.leerling.naam === gebruiker.naam),
+                onOpenProject: (p) => {
+                  setActiefProject(p);
+                  go("project");
+                }
+              }
+            ),
+            step === "uitdagingen" && gebruiker && /* v116.1: de leerroutes, met de bestaande thema's en subthema's in de bouwer */
+            /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(
+              LeerlingUitdagingen,
+              {
+                gebruiker,
+                records: eigenRecords,
+                onStartRoute: startRouteUitdaging,
+                onMaakFocus: maakFocus,
+                onFilm: () => setPromoVraag(true),
+                filmMis: promoMis,
+                filmRef: promoLinkRef,
+                onMijn: () => {
+                  setProfielTab("werken");
+                  go("profiel");
+                }
               }
             ),
             step === "profiel" && gebruiker && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(
