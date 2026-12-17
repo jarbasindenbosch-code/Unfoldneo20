@@ -64790,6 +64790,64 @@ textarea.studio-input{resize:vertical;min-height:0}
 [data-wd="detail"]{scroll-margin-top:110px}
 /* v116.1: de bibliotheken niet onder de vaste bovenbalk laten schuiven (axe target-size: deels bedekt) */
 .wvb,.sjb{scroll-margin-top:120px}
+/* v116.5 (JB 17-12): de didactische bibliotheek in de nieuwe stijl \u2014 Inter, witte kaarten met fijne rand, oranje accenten, nieuwe iconen */
+.bibstap{gap:16px;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+.bibstap-intro{font-size:.95rem!important;color:#5E5B55}
+.bibstap-balk{gap:10px}
+.bibstap-knop{border:0!important;border-radius:18px!important;padding:12px 14px!important;background:#fff!important;box-shadow:0 10px 24px -20px rgba(40,30,20,.35),0 0 0 1px rgba(28,27,25,.08)}
+.bibstap-knop:hover{box-shadow:0 0 0 1.5px var(--accent-rand)}
+.bibstap-item.is-huidig .bibstap-knop{background:var(--accent-zacht)!important;box-shadow:0 0 0 1.5px var(--accent-rand)!important}
+.bibstap-nummer{width:30px!important;height:30px!important;border-radius:10px!important;background:#F3F1EC!important;color:#5E5B55!important;font-size:.88rem!important}
+.bibstap-item.is-huidig .bibstap-nummer{background:var(--accent-knop)!important;color:#fff!important}
+.bibstap-item.is-klaar .bibstap-nummer{background:#E4EDE4!important;color:#3F6B45!important}
+.bibstap-titel{font-size:1rem!important;font-weight:700!important;color:#1C1B19}
+.bibstap-uitleg{font-size:.86rem!important;color:#6B6A66!important}
+.bibstap-inhoud{border:0!important;border-radius:22px!important;padding:22px 24px!important;background:#fff!important;box-shadow:0 14px 30px -24px rgba(40,30,20,.32),0 0 0 1px rgba(28,27,25,.07)!important}
+.bibstap-nav{background:rgba(244,243,239,.94)!important;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);padding:10px 4px!important}
+.bibstap-nav .admin-btn-sec{border-radius:999px;padding:8px 16px;background:#fff;box-shadow:inset 0 0 0 1px rgba(28,27,25,.14);border:0;font-weight:600}
+.bibstap-volgende{border-radius:14px!important;font-weight:700!important;padding:.7rem 1.3rem!important;width:auto!important;flex:0 0 auto!important;display:inline-flex;align-items:center;gap:8px}
+.bibstap-teller{font-size:.88rem!important}
+.wvb-titel{font-size:1.35rem!important;font-weight:700!important}
+.wvb-sub{font-size:.95rem!important;color:#6B6A66!important}
+.wvb-zoek{border-radius:999px!important;border:0!important;background:#F6F4F0!important;min-height:44px!important;padding:0 14px!important;color:#6B6A66}
+.wvb-zoek:focus-within{background:#fff!important;box-shadow:0 0 0 1.5px var(--accent-rand),0 0 0 4px var(--accent-zacht)!important}
+.wvb-zoek input{font-size:.95rem!important}
+.wvb-select select{border:0!important;background-color:#fff!important;box-shadow:inset 0 0 0 1px rgba(28,27,25,.14);font-size:.9rem!important;min-height:38px!important}
+.wvb-chip{border:0!important;background:#fff!important;box-shadow:inset 0 0 0 1px rgba(28,27,25,.14);font-size:.9rem!important;min-height:38px!important;font-weight:600}
+.wvb-chip.is-aan{background:var(--accent-zacht)!important;color:var(--accent-diep)!important;box-shadow:inset 0 0 0 1.5px var(--accent-rand)!important}
+.wvb-telling{font-size:.88rem!important;color:#6B6A66}
+.wvb-raster{grid-template-columns:repeat(auto-fill,minmax(280px,1fr))!important;gap:12px!important}
+.sjb-raster.wvb-raster,.sjb-raster{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+@media(max-width:1099px){ .sjb-raster.wvb-raster,.sjb-raster{grid-template-columns:repeat(2,minmax(0,1fr))!important} }
+@media(max-width:700px){ .sjb-raster.wvb-raster,.sjb-raster{grid-template-columns:minmax(0,1fr)!important} }
+.wvb-kaart{border:0!important;border-radius:18px!important;padding:14px 14px 14px 16px!important;background:#fff!important;box-shadow:inset 0 0 0 1px rgba(28,27,25,.1);gap:14px!important;min-height:92px!important}
+.wvb-kaart:hover{box-shadow:inset 0 0 0 1.5px var(--accent-rand)!important;background:#FFFCF9!important}
+.wvb-kaart.is-aan{background:var(--accent-zacht)!important;box-shadow:inset 0 0 0 1.5px var(--accent-rand)!important}
+.wvb-icoon{width:42px!important;height:42px!important;border-radius:13px!important;border:0!important;background:var(--accent-zacht)!important;color:var(--accent-diep)!important}
+.wvb-kaart-naam{font-size:1rem!important;font-weight:700!important;color:#1C1B19}
+.wvb-kaart-uitleg{font-size:.9rem!important;color:#5E5B55!important;line-height:1.45!important}
+.wvb-kaart-meta{font-size:.82rem!important;color:#6B6A66!important;opacity:1!important;display:inline-flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:4px}
+.wvb-kaart-pijl{color:#8A877F!important}
+.wvb-detail{border:0!important;border-radius:20px!important;box-shadow:inset 0 0 0 1.5px var(--accent-rand);background:#FFFCF9!important;padding:18px 20px 14px!important}
+.wvb-detail-titel{font-size:1.2rem!important;font-weight:700!important}
+.wvb-detail-meta{font-size:.88rem!important;color:#6B6A66!important}
+.wvb-detail-secties h5{font-size:.74rem!important;font-weight:700!important;letter-spacing:.08em!important;color:#6B6A66!important}
+.wvb-detail-secties p{font-size:.95rem!important}
+.wvb-detail-noot{font-size:.84rem!important}
+.bwb{display:grid;gap:14px}
+.bwb-cats{display:flex;flex-wrap:wrap;gap:8px}
+.bwb-chip{gap:7px!important}
+.bwb-chip svg{color:var(--accent-diep)}
+.bwb-paneel{border-radius:20px;background:#FFFCF9;box-shadow:inset 0 0 0 1px rgba(28,27,25,.08);padding:18px 20px;display:grid;gap:10px}
+.bwb-kop{display:flex;align-items:center;gap:12px}
+.bwb-kop h4{margin:0;font-size:1.15rem;font-weight:700;color:#1C1B19}
+.bwb-lbl{font-size:.74rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#6B6A66;margin-top:4px}
+.bwb-voorbeelden{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px}
+.bwb-voorbeelden li{display:flex;gap:10px;align-items:flex-start;padding:12px 14px;border-radius:16px;background:#fff;box-shadow:inset 0 0 0 1px rgba(28,27,25,.08);font-size:.95rem;line-height:1.45;color:#1C1B19}
+.bwb-nr{flex:0 0 auto;width:24px;height:24px;border-radius:999px;background:var(--accent-zacht);color:var(--accent-diep);display:grid;place-items:center;font-weight:700;font-size:.8rem}
+.bwb-kenmerken{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.bwb-kenmerken li{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:999px;background:#E4EDE4;color:#3F6B45;font-size:.9rem;font-weight:600}
+@media(max-width:700px){ .bibstap-balk{grid-template-columns:minmax(0,1fr)!important} .bibstap-inhoud{padding:16px!important} }
 .wd-opdracht{display:grid;gap:8px;margin-top:12px;padding:12px 14px;border:1px solid var(--lijn-fijn);border-radius:12px;background:var(--tegel-licht)}
 .wd-tekst{margin:0;font-size:.9rem;line-height:1.55}
 .wd-stappen-kop{font-size:.84rem;font-weight:700;cursor:pointer;color:var(--inkt-zacht)}
@@ -65336,6 +65394,62 @@ button.pres-optie:disabled{opacity:.6;cursor:progress}
 .bk-prim{margin-right:6px}
 .bk-detail-ico{display:inline-flex;flex-direction:column;align-items:center;gap:4px;min-width:72px;padding:8px 6px;border:0;border-radius:10px;background:none;font:inherit;font-size:.74rem;font-weight:600;color:#4A4844;cursor:pointer}
 .bk-detail-ico:hover{background:#F4F3EF;color:var(--accent-diep)}
+/* \u2550\u2550\u2550 v116.5 (JB 17-12): GROW Studio in de nieuwe stijl \u2550\u2550\u2550
+   Bibliotheek: Alle \xB7 Mijn \xB7 Gedeeld als pil rechts in de werkbalk; grotere kaarten (\xB1340 px) met beeld, labels als pillen en 'Presenteer' als zachte oranje knop.
+   Maker: dezelfde stappen en velden, rustiger: stappenbalk als pillen, ronde kaarten, zachte invoervelden, grotere keuzetegels. Alleen opmaak; geen functie gewijzigd. */
+.studio.bib .bk-werkbalk{gap:12px;margin:4px 0 18px}
+.studio.bib .bk-werkbalk .lv-schakel{order:3;margin:0 0 0 auto!important;display:inline-flex;gap:2px;padding:4px!important;border:1px solid rgba(28,27,25,.08)!important;border-bottom:1px solid rgba(28,27,25,.08)!important;border-radius:999px!important;background:#fff!important;box-shadow:0 6px 18px -14px rgba(40,30,20,.3)}
+.studio.bib .bk-werkbalk .lv-schakel-knop{padding:0 18px!important;min-height:38px;border-radius:999px!important;font-size:.95rem;font-weight:600;color:#55534E;background:transparent;display:inline-flex;align-items:center;gap:6px}
+.studio.bib .bk-werkbalk .lv-schakel-knop::after{display:none!important}
+.studio.bib .bk-werkbalk .lv-schakel-knop.is-aan{background:var(--accent-zacht)!important;color:var(--accent-diep)!important;font-weight:700;box-shadow:none}
+.studio.bib .bk-werkbalk .bk-tel{font-size:.76rem;font-weight:600;opacity:1;color:#5F5E5A}
+.studio.bib .bk-werkbalk .lv-schakel-knop.is-aan .bk-tel{color:var(--accent-diep)}
+.studio.bib .bk-zoek{height:46px;border-radius:999px;padding:0 18px;background:#fff}
+.studio.bib .bk-filterknop{height:46px;border-radius:999px;padding:0 18px}
+.studio.bib .bk-raster{grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:20px}
+@media(min-width:1200px){ .studio.bib .bk-raster{grid-template-columns:repeat(auto-fill,minmax(320px,360px))} }
+.studio.bib .bk{border-radius:20px;border:1px solid rgba(28,27,25,.08);box-shadow:0 14px 30px -26px rgba(40,30,20,.35)}
+.studio.bib .bk-vlak{border-radius:20px}
+.studio.bib .bk-beeld{aspect-ratio:16/6.4}
+.studio.bib .bk-lijf{gap:8px;padding:16px 18px 10px}
+.studio.bib .bk-thema{font-size:.76rem;letter-spacing:.07em}
+.studio.bib .bk-titel{font-size:1.08rem;line-height:1.3}
+.studio.bib .bk-meta{gap:6px}
+.studio.bib .bk-meta li{padding:4px 11px;border-radius:999px;border:1px solid rgba(28,27,25,.12);font-size:.84rem;color:#3A3835;background:#fff}
+.studio.bib .bk-eigenaar{font-size:.86rem}
+.studio.bib .bk-balk{border-top:0;padding:4px 12px 14px 14px;gap:4px}
+.studio.bib .bk-ico-presenteer{width:auto!important;height:44px;padding:0 16px;gap:8px;display:inline-flex!important;align-items:center;border-radius:14px;background:var(--accent-zacht);border:1px solid var(--accent-rand);color:var(--accent-diep);font-weight:700;font-size:.95rem;margin-right:auto}
+.studio.bib .bk-ico-presenteer:hover{background:var(--accent-zacht);color:var(--accent-diep);filter:brightness(.98)}
+.studio.bib .bk-ico-presenteer .bk-ico-tekst{display:inline!important}
+.studio.bib .bk-open{margin-left:0;height:44px;padding:0 10px}
+@media(max-width:560px){ .studio.bib .bk-werkbalk .lv-schakel{order:0;margin:0!important;width:100%} .studio.bib .bk-werkbalk .lv-schakel-knop{flex:1;justify-content:center} }
+/* maker */
+.studio .studio-voortgang{padding:8px!important;gap:6px;border-radius:999px;border:1px solid rgba(28,27,25,.08);background:#fff;box-shadow:0 8px 22px -20px rgba(40,30,20,.35)}
+.studio .studio-voortgang-knop{flex-direction:row;justify-content:center;gap:10px;min-height:44px;border-radius:999px;padding:6px 10px}
+.studio .studio-voortgang-knop:hover{background:var(--tegel-licht)}
+.studio .studio-voortgang-stap.is-actief .studio-voortgang-knop{background:var(--accent-zacht)}
+.studio .studio-voortgang-nr{width:28px;height:28px;flex:0 0 auto;font-size:.82rem}
+.studio .studio-voortgang-naam{font-size:.88rem;text-align:left}
+.studio .studio-werk-hoofd{border-radius:22px;border:1px solid rgba(28,27,25,.08);padding:26px 28px;box-shadow:0 14px 34px -30px rgba(40,30,20,.35)}
+.studio .studio-stap-titel{font-size:1.35rem;font-weight:700;letter-spacing:-.015em;margin:0 0 4px}
+.studio .studio-stap-sub{font-size:.95rem;color:var(--inkt-zacht);margin:0 0 18px}
+.studio .studio-label{font-size:.92rem;font-weight:650}
+.studio .studio-input{border-radius:14px;background:#FAF9F6;border:1px solid rgba(28,27,25,.1);min-height:48px;font-size:1rem;padding:.75rem 1rem}
+.studio .studio-input:focus{background:#fff}
+.studio .studio-themaknop{border-radius:16px!important;min-height:56px}
+.studio .studio-tegels{gap:10px}
+.studio .studio-tegel{border-radius:18px;border:1.5px solid rgba(28,27,25,.1);padding:14px 6px 12px;min-height:104px;transition:border-color .15s ease,background .15s ease}
+.studio .studio-tegel:hover{border-color:var(--accent-rand);background:#FFFCF9}
+.studio .studio-tegel.is-aan{border-color:var(--accent);background:var(--accent-zacht)}
+.studio .studio-tegel-titel{font-size:.95rem;font-weight:700}
+.studio .studio-zijkaart{border-radius:22px;border:1px solid rgba(28,27,25,.08);padding:12px 12px 16px;box-shadow:0 14px 34px -30px rgba(40,30,20,.35)}
+.studio .studio-zijkaart-beeld{border-radius:16px;overflow:hidden}
+.studio .studio-zijkaart-titel{font-size:1.12rem}
+.studio .studio-voet{border-radius:999px;padding:8px 8px 8px 10px;border:1px solid rgba(28,27,25,.08);box-shadow:0 10px 26px -22px rgba(40,30,20,.35);position:sticky;bottom:12px;z-index:5;background:rgba(255,255,255,.96)}
+.studio .studio-voet .studio-knop{border-radius:999px;min-height:46px;padding:0 22px}
+.studio .studio-voet .studio-pil{border-radius:999px;min-height:44px}
+.studio .studio-pil{border-radius:999px}
+@media(max-width:760px){ .studio .studio-voortgang{border-radius:18px} .studio .studio-voortgang-knop{flex-direction:column;gap:4px} .studio .studio-voortgang-naam{text-align:center;font-size:.76rem} .studio .studio-voet{border-radius:18px} }
 @media (max-width:560px){.bk-werkbalk .lv-schakel{width:100%;overflow-x:auto}.bk-detail-ico{min-width:64px}}
 .studio.bib>*{min-width:0}.bk-werkbalk{min-width:0;max-width:100%}.bk-werkbalk .lv-schakel{min-width:0;max-width:100%}
 .exp-maak{width:100%;justify-content:center}
@@ -65359,6 +65473,22 @@ button.pres-optie:disabled{opacity:.6;cursor:progress}
 .xp-kaart-volgend.is-max{flex-direction:column;align-items:flex-end;gap:0}
 .xp-kaart-balk{height:8px;border-radius:999px;background:#ECEAE4;margin-top:14px;overflow:hidden}
 .xp-kaart-balk>span{display:block;height:100%;border-radius:999px;background:var(--salie);transition:width .5s cubic-bezier(.22,.61,.36,1)}
+/* v116.5 (JB 17-12): rangkaart in de nieuwe stijl \u2014 groen #3F6B45, icoon in een afgerond vlak (zoals 'Jouw groei'), lijn 1,75 */
+.xp-kaart{border-radius:22px!important;border:0!important;box-shadow:0 14px 30px -24px rgba(40,30,20,.32),0 0 0 1px rgba(28,27,25,.08)}
+.xp-kaart-icoon{width:48px!important;height:48px!important;border-radius:14px!important;background:#3F6B45!important;color:#fff!important;border:0!important}
+.xp-kaart-icoon svg{stroke-width:1.75!important}
+.xp-kaart-klein-icoon{width:34px!important;height:34px!important;border-radius:11px!important;border:0!important;background:#F3F1EC!important;color:#3F6B45!important}
+.xp-kaart-klein-icoon svg{stroke-width:1.75}
+.xp-kaart-balk{height:6px!important;background:#EFEDE7!important}
+.xp-kaart-balk>span{background:#3F6B45!important}
+.xp-kaart-alles{color:#3F6B45!important;font-size:.86rem!important}
+.xp-kaart-rang{font-weight:700!important;letter-spacing:-.01em}
+.xp-kaart-label{font-size:.74rem!important;letter-spacing:.08em!important;color:#6B6A66!important}
+.xp-kaart-grenzen{font-size:.8rem!important;color:#6B6A66!important}
+.xp-niveau.is-huidig{border-color:#3F6B45!important}
+.xp-niveau-icoon{border-radius:10px!important;width:32px!important;height:32px!important}
+.xp-niveau.is-behaald .xp-niveau-icoon,.xp-niveau.is-huidig .xp-niveau-icoon{background:#3F6B45!important;color:#fff!important}
+.xp-niveau.is-huidig .xp-niveau-status,.xp-niveau.is-behaald .xp-niveau-status{color:#3F6B45!important}
 .xp-kaart-voet{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:6px;flex-wrap:wrap}
 .xp-kaart-grenzen{display:flex;justify-content:space-between;flex:1;min-width:0;font-size:.72rem;color:var(--grijs);gap:8px}
 .xp-kaart-alles{display:inline-flex;align-items:center;gap:3px;background:none;border:none;padding:4px 0;cursor:pointer;
@@ -66176,6 +66306,8 @@ main:has(.g6-gr),main:has(.g6-pr){max-width:1180px!important}
 /* v116.4 (JB 16-12): de achtergrond achter de naam loopt over de volle schermbreedte (Mijn profiel en Mijn groeireis); de naampil blijft op de inhoudslijn */
 .pf3 .g6-gr-band.pf2-kop,.g6-band{width:auto;max-width:none;margin-inline:calc(50% - 50vw);padding-inline:calc(50vw - 50% + 20px);border-radius:0;box-shadow:none;border-bottom:1px solid var(--lijn);margin-top:0}
 html:has(.g6-band,.g6-gr-band){overflow-x:clip}
+/* v116.5 (JB 17-12): geen vervaging onderaan de groeireisband \u2014 de achtergrond is net zo helder als bij Mijn profiel */
+.pf3 .g6-gr-band.pf2-kop::after,.pf3 .g6-gr-band.pf2-kop::before{display:none!important}
 .pf3.g6-gr:has(> .g6-gr-band){padding-top:0}
 .g6-gr-pil{position:relative;z-index:1;display:flex;align-items:center;gap:12px;padding:6px 20px 6px 6px;border-radius:999px;background:rgba(255,255,255,.92);box-shadow:0 14px 30px -24px rgba(40,30,20,.32)}
 .g6-gr-pil-tekst{display:flex;flex-direction:column;line-height:1.3}
@@ -66233,6 +66365,31 @@ html:has(.g6-band,.g6-gr-band){overflow-x:clip}
 .g6-pr .section-kop .h1,.g6-pr h2.h1{font-size:clamp(1.7rem,3vw,2.1rem);letter-spacing:-.02em}
 .g6-pr-foto{position:relative;padding:0;border:0;background:none;border-radius:50%;cursor:pointer}
 .g6-pr-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,330px);gap:24px;align-items:start}
+/* v116.5 (JB 17-12): Resultaten iets breder ('Mijn vaardigheden' op \xE9\xE9n regel); medailles als compacte rij onder de achtergrond */
+.g6-pr-grid{grid-template-columns:minmax(0,1fr) minmax(0,384px)}
+.g6-pr-meer button{white-space:nowrap}
+.g6-pr-meer button span{white-space:normal;text-align:right;min-width:0}
+.g6-pr-links{display:grid;gap:16px;min-width:0}
+.g6-pr-medailles{padding:14px 18px 16px!important}
+.g6-pr-medailles .niveau-rij-wrap{margin-top:0}
+.g6-pr-medailles .niveau-rij-kop{text-align:left;margin:0 0 10px;color:var(--inkt);font-size:.95rem;font-weight:700;letter-spacing:-.01em;text-transform:none}
+/* JB 17-12: alleen het medaille-icoon met het aantal, geen tegel en geen niveaunaam (die staat in de aria-label en de tooltip) */
+.g6-pr-medailles .niveau-rij{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 18px;padding:0 6px}
+.g6-pr-medailles .niveau-item{flex-direction:row;align-items:center;gap:10px;padding:6px 8px;border-radius:12px;background:none!important;border:0!important;box-shadow:none!important}
+.g6-pr-medailles .niveau-item:hover{transform:none;background:var(--accent-zacht)!important}
+.g6-pr-medailles .niveau-aantal{margin-top:0;font-size:1.35rem;line-height:1}
+.g6-pr-medailles .niveau-label{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;border:0}
+.g6-pr-medailles .niveau-item{position:relative}
+.g6-pr-blok[data-g6="pr-achtergrond"]{position:relative;padding-bottom:14px}
+.g6-pr-blok[data-g6="pr-achtergrond"] [data-g6="omg-alle"]{position:absolute;top:20px;right:22px;margin:0!important;min-height:38px;padding:0 14px}
+.g6-pr-blok[data-g6="pr-achtergrond"] .g6-pr-h2,.g6-pr-blok[data-g6="pr-achtergrond"] > .g6-klein{padding-right:210px}
+.g6-pr-blok[data-g6="pr-achtergrond"] .g6-omg-beeld{height:58px}
+.g6-pr-blok[data-g6="pr-achtergrond"] .g6-omg-naam{padding:8px 12px 10px}
+.g6-pr-blok[data-g6="pr-achtergrond"] .g6-omg-naam b{font-size:.9rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.g6-pr-blok[data-g6="pr-achtergrond"] .g6-omg-raster{gap:10px}
+.g6-pr-blok[data-g6="pr-achtergrond"] .g6-opslag:empty{display:none}
+@media(max-width:560px){ .g6-pr-blok[data-g6="pr-achtergrond"] [data-g6="omg-alle"]{position:static;margin-top:12px!important} .g6-pr-blok[data-g6="pr-achtergrond"] .g6-pr-h2,.g6-pr-blok[data-g6="pr-achtergrond"] > .g6-klein{padding-right:0} }
+/* (JB 17-12) medailles: alleen icoon + aantal, zie hieronder */
 .g6-pr-blok{padding:22px}
 .g6-pr-h2{margin:0 0 8px;font-size:1.25rem;font-weight:800;letter-spacing:-.02em;color:var(--inkt)}
 .g6-omg-raster{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
@@ -66283,6 +66440,139 @@ main:has(.g6-uitd-grid){max-width:1180px!important}
 .g6-uitd-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,320px);gap:22px;align-items:start}
 .g6-uitd-hoofd{min-width:0}
 .g6-uitd-grid:not(:has(.g6-uitd-zij)){grid-template-columns:minmax(0,1fr)}
+/* v116.5 (JB 17-12): de openingskaart in de brede indeling (foto links, opdracht rechts, de drie blokken naast elkaar, twee knoppen
+   naast elkaar) met de tegel 'Jouw uitdaging' ernaast. Op de openingskaart wordt het raster breder en schuift het naar links,
+   zodat er naast de kaart ruimte is voor de tegel. Alleen plaatsing; de inhoud is gelijk. */
+@media(min-width:1100px){
+ .g6-uitd-grid:has(.doe[data-doe="kaart"]){--g6-bw:min(calc(100vw - 48px),calc(100% + 340px));width:var(--g6-bw);max-width:none;margin-left:max(calc((100% - var(--g6-bw)) / 2 - 150px),calc(24px - (100vw - 100%) / 2))}
+ .g6-uitd-grid .doe{grid-template-columns:minmax(0,clamp(260px,33%,360px)) minmax(0,1fr);column-gap:24px;row-gap:14px;align-items:center}
+ .g6-uitd-grid .doe > .doe-strook{grid-column:1;grid-row:1}
+ .g6-uitd-grid .doe > .doe-kop{grid-column:2;grid-row:1;gap:12px}
+ .g6-uitd-grid .doe > :not(.doe-strook):not(.doe-kop){grid-column:1/-1}
+ .g6-uitd-grid .doe-strook .studio-beeld.is-doe-strook{height:clamp(160px,21vh,210px);border-radius:16px}
+ .g6-uitd-grid .doe-zin{font-size:clamp(1.15rem,1.4vw,1.4rem)}
+ .g6-uitd-grid .doe-midden{grid-template-columns:minmax(0,1fr) minmax(0,1.6fr) minmax(0,1fr);gap:12px}
+ .g6-uitd-grid .doe-blok{padding:12px 16px;gap:8px}
+ .g6-uitd-grid .doe-stappen{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+ .g6-uitd-grid .doe-meer{grid-column:1/-1}
+ .g6-uitd-grid .doe-rij{min-height:44px;padding:8px 14px;font-size:.95rem}
+}
+@media(min-width:1100px) and (max-height:900px){
+ .g6-uitd-grid .doe-strook .studio-beeld.is-doe-strook{height:140px}
+ .g6-uitd-grid .doe{row-gap:10px}
+ .g6-uitd-grid .doe-stap-uitleg{font-size:.86rem}
+ .g6-uitd-grid .doe-rij{min-height:40px;font-size:.92rem}
+ .g6-uitd-grid .uitd-kaart:has(.doe[data-doe="kaart"]){padding-top:18px!important;padding-bottom:16px!important}
+}
+/* v116.5 (JB 17-12): project in de nieuwe stijl */
+.g6-pj-kop{display:grid;grid-template-columns:minmax(0,1fr);gap:20px;align-items:center;background:#fff;border-radius:22px;padding:16px;box-shadow:0 14px 30px -24px rgba(40,30,20,.32),0 0 0 1px rgba(28,27,25,.07);margin-bottom:16px}
+.g6-pj-kop.heeft-foto{grid-template-columns:minmax(0,300px) minmax(0,1fr)}
+.g6-pj-foto{display:block;height:170px;border-radius:16px;overflow:hidden;background:#EFEDE7}
+.g6-pj-foto img{width:100%;height:100%;object-fit:cover;display:block}
+.g6-pj-foto .studio-beeld{width:100%;height:100%;display:block}
+.g6-pj-kop-tekst{display:flex;flex-direction:column;gap:8px;min-width:0;padding:4px 6px}
+.g6-pj-lbl{font-size:.74rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#6B6A66}
+.g6-pj-situatie{margin:0;font-size:1.06rem;line-height:1.5;color:#1C1B19;font-weight:500}
+.g6-pj-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.g6-pj-chips > span{display:inline-flex;align-items:center;gap:6px;padding:4px 11px;border-radius:999px;background:#fff;box-shadow:inset 0 0 0 1px rgba(28,27,25,.12);font-size:.86rem;color:#1C1B19}
+.g6-pj-chips > span svg{color:#6B6A66}
+.g6-pj-chips .pill{background:#fff!important;box-shadow:inset 0 0 0 1px rgba(28,27,25,.12);font-size:.86rem}
+.g6-pj-voortgang{margin:4px 2px 18px}
+.g6-pj-voortgang-tekst{display:flex;justify-content:space-between;font-size:.86rem;font-weight:600;color:#5E5B55;margin-bottom:6px}
+.g6-pj-balk{height:5px;border-radius:99px;background:#E6E3DC;overflow:hidden}
+.g6-pj-balk > span{display:block;height:100%;background:var(--accent);border-radius:99px;transition:width .35s ease}
+.g6-pj-raster{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:16px;align-items:start}
+.g6-pj-raster.is-ingeleverd{grid-template-columns:minmax(0,1fr)}
+.g6-pj-fasen,.g6-pj-fase,.g6-pj-inlever,.g6-pj-onder > .card{background:#fff;border-radius:22px;box-shadow:0 14px 30px -24px rgba(40,30,20,.32),0 0 0 1px rgba(28,27,25,.07);border:0}
+.g6-pj-links{display:flex;flex-direction:column;gap:12px;position:sticky;top:16px;min-width:0}
+.g6-pj-fasen{padding:16px;display:flex;flex-direction:column;gap:10px}
+.g6-pj-inleverknop{width:100%;border-radius:14px;display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:700;padding:13px 18px}
+.g6-pj-inleverknop:disabled{opacity:.45}
+.g6-pj-hint{margin:0;text-align:center;font-size:.92rem;color:#6B6A66}
+.g6-pj-fl{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.g6-pj-fl-knop{all:unset;box-sizing:border-box;width:100%;display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:16px;cursor:pointer;box-shadow:inset 0 0 0 1px rgba(28,27,25,.1);background:#fff;transition:background .15s}
+.g6-pj-fl-knop:disabled{cursor:default}
+.g6-pj-fl-knop:hover:not(:disabled){background:#FAF8F5}
+.g6-pj-fl-knop.is-nu{background:var(--accent-zacht);box-shadow:inset 0 0 0 1.5px var(--accent-rand)}
+.g6-pj-fl-knop:focus-visible{outline:2.5px solid var(--accent-diep);outline-offset:2px}
+.g6-pj-fl-nr{flex:0 0 auto;width:32px;height:32px;border-radius:10px;display:grid;place-items:center;font-weight:700;font-size:.9rem;background:#F3F1EC;color:#5E5B55}
+.g6-pj-fl-knop.is-nu .g6-pj-fl-nr{background:var(--accent-knop);color:var(--accent-opdruk)}
+.g6-pj-fl-knop.is-klaar .g6-pj-fl-nr{background:#E4EDE4;color:#3F6B45}
+.g6-pj-fl-tekst{flex:1;min-width:0;display:flex;flex-direction:column}
+.g6-pj-fl-naam{font-weight:700;font-size:.98rem;color:#1C1B19}
+.g6-pj-fl-meta{font-size:.82rem;color:#6B6A66}
+.g6-pj-fl-pijl{color:#8A877F}
+.g6-pj-fase{padding:22px 24px;display:flex;flex-direction:column;gap:12px;min-width:0}
+.g6-pj-fase-kop{display:flex;align-items:center;gap:12px}
+.g6-pj-fase-kop h3{margin:0;font-size:1.3rem;font-weight:700;letter-spacing:-.01em;color:#1C1B19}
+.g6-pj-fase-nr{width:34px;height:34px;border-radius:11px;background:var(--accent-knop);color:var(--accent-opdruk);display:grid;place-items:center;font-weight:700}
+.g6-pj-fase-meta{display:flex;flex-wrap:wrap;gap:8px}
+.g6-pj-fase-meta span{display:inline-flex;align-items:center;gap:6px;padding:4px 11px;border-radius:999px;box-shadow:inset 0 0 0 1px rgba(28,27,25,.12);font-size:.85rem;color:#1C1B19}
+.g6-pj-fase-meta svg{color:#6B6A66}
+.g6-pj-doel{margin:2px 0 0;font-size:1.02rem;line-height:1.5;color:#1C1B19}
+.g6-pj-stappen{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.g6-pj-stappen li{display:flex;gap:10px;align-items:flex-start;font-size:.96rem;line-height:1.45}
+.g6-pj-stapnr{flex:0 0 auto;width:24px;height:24px;border-radius:999px;background:var(--accent-zacht);color:var(--accent-diep);display:grid;place-items:center;font-weight:700;font-size:.8rem}
+.g6-pj-eind{display:flex;gap:10px;align-items:flex-start;margin:0;padding:12px 14px;border-radius:14px;background:var(--accent-zacht);color:#1C1B19;font-size:.95rem;line-height:1.45}
+.g6-pj-eind svg{color:var(--accent-diep);margin-top:2px;flex:0 0 auto}
+.g6-pj-veldlbl{display:block;margin-top:4px;font-weight:700;font-size:.95rem;color:#1C1B19}
+.g6-pj-veld{width:100%;padding:12px 14px;border-radius:14px;border:1.5px solid rgba(28,27,25,.14);font-family:inherit;font-size:.97rem;line-height:1.5;resize:vertical;background:#fff}
+.g6-pj-veld:focus{outline:none;border-color:var(--accent-rand);box-shadow:0 0 0 3px var(--accent-zacht)}
+.g6-pj-knoppen{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:10px;margin-top:4px}
+.g6-pj-knoppen .btn{border-radius:14px;display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:700}
+.g6-pj-knoppen .btn:disabled,.g6-pj-inlever .btn:disabled{opacity:.45}
+.g6-pj-onder{margin-top:16px;display:grid;gap:16px}
+.g6-pj-inlever{display:flex;align-items:center;gap:14px;padding:16px 18px}
+.g6-pj-inlever p{margin:0;flex:1;font-size:.96rem;color:#5E5B55}
+.g6-pj-inlever-ico{flex:0 0 auto;width:44px;height:44px;border-radius:14px;display:grid;place-items:center;background:var(--accent-zacht);color:var(--accent-diep)}
+.g6-pj-inlever .btn{border-radius:14px;display:inline-flex;align-items:center;gap:8px;font-weight:700;padding:12px 22px;width:auto;flex:0 0 auto}
+.g6-pj-inlever p{min-width:0}
+@media(max-width:860px){ .g6-pj-kop.heeft-foto,.g6-pj-raster{grid-template-columns:minmax(0,1fr)} .g6-pj-foto{height:140px} .g6-pj-links{position:static} .g6-pj-inlever{flex-wrap:wrap} .g6-pj-inlever .btn{width:100%;justify-content:center} .g6-pj-knoppen{grid-template-columns:minmax(0,1fr)} }
+/* v116.5 (JB 17-12): Mijn thema's als lint en het themapaneel in de nieuwe stijl */
+.g6-tl{position:relative;min-width:0;max-width:100%}
+.pf5-themas,.g6-gr-paneel,:has(> .g6-gr-zij) > *{min-width:0}
+.g6-tl .g6-tl-baan{max-width:100%}
+/* v116.5 (JB 17-12): het lint loopt door tot de rechterrand van de tegel 'Mijn doelen' (330 px + 24 px tussenruimte) */
+@media(min-width:961px){ .g6-gr-grid:has(> * > .g6-gr-zij) .g6-tl,.g6-gr-grid:has(> .g6-gr-zij) .g6-tl{margin-right:-354px;max-width:none} }
+.g6-tl .g6-tl-baan{display:flex!important;grid-template-columns:none!important;grid-auto-rows:auto!important;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 4px;padding:4px 4px 14px;scrollbar-width:thin}
+.g6-tl .pf4-themategel{flex:0 0 clamp(200px,22vw,232px);scroll-snap-align:start;display:flex!important;flex-direction:column;align-items:stretch;gap:0;padding:0!important;border-radius:20px!important;overflow:hidden;background:#fff;border:0!important;box-shadow:0 14px 30px -24px rgba(40,30,20,.32),0 0 0 1px rgba(28,27,25,.08)!important;text-align:left;position:relative;min-height:0}
+.g6-tl .pf4-themategel:hover{box-shadow:0 16px 32px -22px rgba(40,30,20,.4),0 0 0 1px var(--accent-rand)!important}
+.g6-tl .pf4-themategel .pf2-thema-foto{display:block;width:100%!important;height:118px!important;border-radius:0!important;margin:0}
+.g6-tl .pf4-themategel .pf2-thema-foto img{width:100%;height:100%;object-fit:cover;display:block}
+.g6-tl .pf4-themategel > .pf2-icoon{width:100%!important;height:118px!important;border-radius:0!important;display:grid;place-items:center}
+.g6-tl .pf2-tt-tekst{display:flex;flex-direction:column;gap:4px;padding:12px 14px 14px;min-width:0}
+.g6-tl .pf2-kaart-titel{font-weight:700;font-size:1rem;line-height:1.3;color:#1C1B19;white-space:normal!important;overflow:hidden!important;text-overflow:clip!important;display:-webkit-box!important;-webkit-line-clamp:2!important;-webkit-box-orient:vertical;max-height:none}
+.g6-tl .pf2-kaart-sub{font-size:.86rem;color:#6B6A66;white-space:normal}
+.g6-tl .pf4-tt-voet{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:2px}
+.g6-tl .pf2-tt-pijl{position:absolute;top:10px;right:10px;width:30px;height:30px;border-radius:999px;background:rgba(255,255,255,.92);display:grid;place-items:center;color:var(--accent-diep);box-shadow:0 4px 10px -6px rgba(0,0,0,.4)}
+.g6-tl-pijl{position:absolute;top:calc(50% - 26px);z-index:2;width:40px;height:40px;border-radius:999px;border:0;background:#fff;color:var(--accent-diep);display:grid;place-items:center;cursor:pointer;box-shadow:0 8px 18px -10px rgba(40,30,20,.45),0 0 0 1px rgba(28,27,25,.08)}
+.g6-tl-pijl.is-links{left:-14px}
+.g6-tl-pijl.is-rechts{right:-14px}
+.g6-tl-pijl:focus-visible{outline:2.5px solid var(--accent-diep);outline-offset:2px}
+@media(max-width:620px){ .g6-tl-pijl{display:none} .g6-tl .pf4-themategel{flex-basis:72vw} }
+.pf2-paneel.heeft-foto{padding:0;border-radius:22px;overflow:auto}
+.pf2-paneel.heeft-foto .pf2-paneel-kop{position:relative;display:flex;align-items:flex-end;min-height:150px;padding:16px 20px;margin:0;color:#fff;background:#2B2A27}
+.pf2-paneel-foto{position:absolute;inset:0;display:block}
+.pf2-paneel-foto img{width:100%;height:100%;object-fit:cover;display:block}
+.pf2-paneel-foto::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 30%,rgba(0,0,0,.62) 100%)}
+.pf2-paneel.heeft-foto .pf2-paneel-wie{position:relative;z-index:1}
+.pf2-paneel.heeft-foto .pf2-paneel-titel{color:#fff;font-size:1.35rem;font-weight:700;letter-spacing:-.01em;margin:0}
+.pf2-paneel.heeft-foto .pf2-paneel-sub{color:rgba(255,255,255,.88);margin:2px 0 0;font-size:.92rem}
+.pf2-paneel.heeft-foto .pf2-sluit{position:absolute;top:12px;right:12px;z-index:1;background:rgba(255,255,255,.92);border-radius:999px;width:36px;height:36px;display:grid;place-items:center;color:#1C1B19;border:0}
+.pf2-paneel.heeft-foto .pf2-paneel-inhoud{padding:16px 20px 20px}
+.g6-tp-labels{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.g6-tp-labels .pf2-label{background:#fff;color:#1C1B19;box-shadow:inset 0 0 0 1px rgba(28,27,25,.12);border-radius:999px;font-size:.84rem;padding:4px 11px}
+.g6-tp-lijst{display:grid;gap:8px}
+.g6-tp-rij{display:flex!important;align-items:center;gap:12px;padding:12px 14px!important;border-radius:16px!important;background:#fff!important;border:0!important;box-shadow:inset 0 0 0 1px rgba(28,27,25,.1);font:inherit}
+.g6-tp-rij:hover:not(:disabled){background:#FAF8F5!important;box-shadow:inset 0 0 0 1px var(--accent-rand)}
+.g6-tp-med{flex:0 0 auto;width:36px;height:36px;border-radius:12px;background:#F3F1EC;display:grid;place-items:center}
+.g6-tp-tekst{flex:1;min-width:0;display:flex;flex-direction:column}
+.g6-tp-titel{font-weight:700;font-size:.97rem;color:#1C1B19}
+.g6-tp-niveau{font-size:.84rem;color:#6B6A66}
+.g6-tp-status{flex:0 0 auto;display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border-radius:999px;font-size:.8rem;font-weight:600;background:#F3F1EC;color:#5E5B55}
+.g6-tp-status.is-na{background:#E4EDE4;color:#3F6B45}
+.g6-tp-pijl{color:#8A877F}
+@media(max-width:620px){ .g6-tp-rij{flex-wrap:wrap} .g6-tp-status{order:3;margin-left:48px} }
 .g6-uitd-grid .uitd-kaart{border-radius:22px;box-shadow:0 14px 30px -24px rgba(40,30,20,.32),0 0 0 1px var(--lijn);border:0}
 .g6-uitd-zij{padding:0;overflow:hidden}
 .g6-uitd-foto{display:block;height:120px;background:#EFEDE7}
@@ -66413,8 +66703,30 @@ main:has(.g6-sb){max-width:1180px!important}
 .g6-rolpil button[aria-pressed="true"]{background:#FDEEE2;color:#8E400A;font-weight:700}
 @media print{ .g6-rolpil{display:none} }
 /* v116.4 (JB 16-12): reflectie op \xE9\xE9n pagina, en de inlever-/afrondpagina als losse tegels in de nieuwe stijl (vereenvoudigd) */
-.g6-refl-vraag{padding:16px 0;border-top:1px solid var(--lijn-fijn,rgba(28,27,25,.1))}
-.g6-refl-vraag:first-of-type{border-top:0;padding-top:6px}
+.g6-refl-vraag{padding:6px 0 0}
+/* v116.5 (JB 17-12): reflectie als \xE9\xE9n kaart met nummers, \xE9\xE9n vraag tegelijk, antwoorden als 2\xD72-tegels */
+.g6-refl-nav{display:flex;align-items:center;gap:8px;margin:14px 0 14px}
+.g6-refl-tab{all:unset;box-sizing:border-box;cursor:pointer;width:36px;height:36px;border-radius:999px;display:grid;place-items:center;font-weight:700;font-size:.92rem;color:#5E5B55;background:#fff;box-shadow:inset 0 0 0 1.5px rgba(28,27,25,.14);transition:all .15s}
+.g6-refl-tab:hover{box-shadow:inset 0 0 0 1.5px var(--accent-rand)}
+.g6-refl-tab.is-klaar{background:var(--accent-zacht);color:var(--accent-diep);box-shadow:none}
+.g6-refl-tab.is-nu{background:var(--accent-knop);color:var(--accent-opdruk);box-shadow:none}
+.g6-refl-tab:focus-visible{outline:2.5px solid var(--accent-diep);outline-offset:2px}
+.g6-refl-teller{margin-left:auto;font-size:.88rem;color:#5E5B55;font-weight:600}
+.g6-refl-doel{display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--accent-diep);background:var(--accent-zacht);padding:3px 10px;border-radius:999px;margin-bottom:10px}
+.g6-refl-v{font-weight:700;font-size:1.12rem!important;line-height:1.4;margin:0 0 6px;color:#1C1B19;letter-spacing:-.005em}
+.g6-refl-nr{color:#8A877F;font-weight:700;margin-right:2px}
+.g6-refl-toel{margin:0 0 6px;font-size:.92rem;line-height:1.45}
+.g6-refl-opties{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:14px}
+.g6-refl-opties .rubric-optie{display:flex;align-items:center;gap:12px;min-height:62px;padding:14px 16px;border-radius:16px;font-size:.97rem!important;line-height:1.4;border:1.5px solid rgba(28,27,25,.12);background:#fff}
+.g6-refl-opties .rubric-optie:hover{border-color:var(--accent-rand);background:#FFFBF7}
+.g6-refl-optnr{flex:0 0 auto;width:26px;height:26px;border-radius:999px;display:grid;place-items:center;font-weight:700;font-size:.85rem;background:#F3F1EC;color:#5E5B55}
+.g6-refl-opties .rubric-optie[aria-checked="true"] .g6-refl-optnr{background:currentColor}
+.g6-refl-opties .rubric-optie[aria-checked="true"] .g6-refl-optnr svg{color:#fff}
+.g6-refl-opttekst{flex:1;min-width:0}
+.g6-refl-klaar > span{display:inline-flex;align-items:center;gap:8px}
+.g6-refl-verder{display:inline-flex;align-items:center;gap:8px;border-radius:14px;padding:10px 18px;font-weight:700}
+.g6-refl-klaar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;margin:14px 0 0;padding:10px 10px 10px 16px;border-radius:14px;background:var(--accent-zacht);color:var(--accent-diep);font-weight:700;font-size:.95rem}
+@media(max-width:620px){ .g6-refl-opties{grid-template-columns:minmax(0,1fr)} .g6-refl-opties .rubric-optie{min-height:0} .g6-refl-v{font-size:1.04rem!important} }
 .g6-uitd-grid .uitd-kaart:has(.afrond-kaart){background:none!important;box-shadow:none!important;border:0!important;padding:0!important;position:relative;z-index:2;overflow:visible!important;border-radius:0!important}
 .g6-uitd-grid .afrond-kaart.is-rustig{gap:14px}
 .g6-uitd-grid .afrond-hero{margin:0!important;padding:2px 0 4px!important;overflow:visible;border-radius:0;min-height:0!important}
@@ -66507,6 +66819,13 @@ main:has(.g6-sb){max-width:1180px!important}
 .g6-af-refl-pop .afrond-reflectie{margin:0}
 .g6-af-refl-pop .afr-modal-knoppen{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:14px}
 .g6-af .afrond-duo.is-enkel{grid-template-columns:minmax(0,1fr)}
+.bewijs-paneel-uitleg{margin:-2px 0 10px;font-size:.9rem;color:#5E5B55}
+.g6-kiezer-kop{display:inline-flex;align-items:center;gap:12px;flex:1}
+.bewijs-kiezer-terug.g6-terug{flex:0 0 auto;display:inline-flex;align-items:center;gap:4px;padding:6px 12px 6px 8px;border-radius:999px;background:#fff;box-shadow:inset 0 0 0 1px rgba(28,27,25,.14);font-weight:700;font-size:.9rem;color:var(--accent-diep);cursor:pointer}
+.bewijs-kiezer-terug.g6-terug:hover{background:var(--accent-zacht);color:var(--accent-diep)}
+.g6-kiezer-kop .bewijs-kiezer-titel{font-weight:700;font-size:1.02rem}
+.g6-bewijs-rij.is-klein .g6-bewijs-tegel{aspect-ratio:auto;min-height:64px;flex-direction:row;gap:10px;justify-content:flex-start;padding:10px 14px}
+.g6-bewijs-rij.is-klein .g6-bewijs-ico{width:38px;height:38px;border-radius:12px}
 .g6-bewijs-vraag{margin:2px 0 12px;font-size:.92rem;color:var(--grijs)}
 .g6-bewijs-rij{display:grid;grid-template-columns:repeat(auto-fit,minmax(104px,1fr));gap:10px}
 .g6-bewijs-tegel{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;aspect-ratio:1.15;border-radius:18px;background:#FBF8F4;box-shadow:inset 0 0 0 1px var(--lijn-fijn,rgba(28,27,25,.08));text-align:center;padding:10px}
@@ -66565,6 +66884,14 @@ main:has(.g6-sb){max-width:1180px!important}
 .g6-gen-duo .g6-gen-rij{margin-top:0!important;align-items:flex-end}
 .g6-gen-duo .g6-gen-thema{font-size:1rem}
 .g6-gen-duo .g6-gen-wijzig{min-height:36px;padding:0 12px}
+/* v116.5 (JB 17-12): thema- en subthemategel passen zich aan de lengte van de tekst aan \u2014 naast elkaar als het past, anders onder elkaar; de tekst schuift nooit achter de knop */
+.g6-gen-duo{display:flex!important;flex-wrap:wrap;gap:12px 16px}
+.g6-gen-duo .g6-gen-rij{flex:1 1 max-content;min-width:0;max-width:100%}
+.g6-gen-duo .g6-gen-rij > div{flex:1 1 auto;min-width:0}
+.g6-gen-duo .g6-gen-thema{overflow-wrap:break-word}
+.g6-gen-duo .g6-gen-wijzig{flex:0 0 auto}
+.g6-gen-duo{row-gap:6px}
+@media(max-height:820px){ .g6-gen-in .g6-gen-lbl-blok{margin-top:10px} .g6-gen-in .g6-gen-neo{margin-top:8px} .g6-gen-in .g6-gen-klaar{margin-top:8px} }
 .g6-gen-lbl-blok{display:block;margin-top:14px}
 .g6-gen-zij .g6-seg{margin-top:6px}
 .g6-gen-zij .g6-seg-knop{min-height:40px}
@@ -66577,6 +66904,7 @@ main:has(.g6-sb){max-width:1180px!important}
 @media(max-width:480px){ .g6-gen-duo{grid-template-columns:minmax(0,1fr)} }
 /* themakeuze: de carrousel krijgt de volle breedte */
 main:has(.g6-car-themas){max-width:1180px!important}
+main:has(.g6-pj-raster){max-width:1180px!important}
 .g6-bouw:has(.g6-car-themas) .section-kop,.g6-bouw:has(.g6-car-themas) .section-inhoud>.voortgangsbalk{max-width:none}
 /* v116.4 (JB 11:09): de thema's als lint naast elkaar; de middelste groot, naar buiten toe kleiner en minder verzadigd */
 .g6-car-themas .g6-car-kaart{width:min(360px,34%);transform-origin:50% 50%;top:50%}
@@ -72004,6 +72332,121 @@ ${xref}
     }
     return out.join(" ");
   }
+  function g6PadPdf(d) {
+    const t = String(d).match(/[MLHVCSQTAZmlhvcsqtaz]|-?(?:\d+\.?\d*|\.\d+)(?:e-?\d+)?/g) || [];
+    let i = 0, cmd = "", x = 0, y = 0, sx = 0, sy = 0, pcx = null, pcy = null;
+    const out = [];
+    const n = () => parseFloat(t[i++]);
+    const f = (v) => (+v).toFixed(2);
+    const boog = (x1, y1, rx, ry, phi, fa, fs, x2, y2) => {
+      if (!rx || !ry) {
+        out.push(f(x2) + " " + f(y2) + " l");
+        return;
+      }
+      rx = Math.abs(rx);
+      ry = Math.abs(ry);
+      const ph = phi * Math.PI / 180, c = Math.cos(ph), sn = Math.sin(ph);
+      const dx = (x1 - x2) / 2, dy = (y1 - y2) / 2, x1p = c * dx + sn * dy, y1p = -sn * dx + c * dy;
+      let L3 = x1p * x1p / (rx * rx) + y1p * y1p / (ry * ry);
+      if (L3 > 1) {
+        rx *= Math.sqrt(L3);
+        ry *= Math.sqrt(L3);
+      }
+      const num = rx * rx * ry * ry - rx * rx * y1p * y1p - ry * ry * x1p * x1p, den = rx * rx * y1p * y1p + ry * ry * x1p * x1p;
+      let co = Math.sqrt(Math.max(0, num / den));
+      if (fa === fs) co = -co;
+      const cxp = co * rx * y1p / ry, cyp = -co * ry * x1p / rx, cx = c * cxp - sn * cyp + (x1 + x2) / 2, cy = sn * cxp + c * cyp + (y1 + y2) / 2;
+      const hoek = (ux, uy, vx, vy) => {
+        const a = Math.atan2(ux * vy - uy * vx, ux * vx + uy * vy);
+        return a;
+      };
+      let t1 = hoek(1, 0, (x1p - cxp) / rx, (y1p - cyp) / ry), dt = hoek((x1p - cxp) / rx, (y1p - cyp) / ry, (-x1p - cxp) / rx, (-y1p - cyp) / ry);
+      if (!fs && dt > 0) dt -= 2 * Math.PI;
+      else if (fs && dt < 0) dt += 2 * Math.PI;
+      const seg = Math.max(1, Math.ceil(Math.abs(dt) / (Math.PI / 2))), d2 = dt / seg, k = 4 / 3 * Math.tan(d2 / 4);
+      const pt2 = (a) => [cx + rx * Math.cos(a) * c - ry * Math.sin(a) * sn, cy + rx * Math.cos(a) * sn + ry * Math.sin(a) * c];
+      const dr = (a) => [-rx * Math.sin(a) * c - ry * Math.cos(a) * sn, -rx * Math.sin(a) * sn + ry * Math.cos(a) * c];
+      for (let j = 0; j < seg; j++) {
+        const a1 = t1 + j * d2, a2 = a1 + d2, p1 = pt2(a1), p2 = pt2(a2), q1 = dr(a1), q2 = dr(a2);
+        out.push([p1[0] + k * q1[0], p1[1] + k * q1[1], p2[0] - k * q2[0], p2[1] - k * q2[1], p2[0], p2[1]].map(f).join(" ") + " c");
+      }
+    };
+    while (i < t.length) {
+      if (/[A-Za-z]/.test(t[i])) cmd = t[i++];
+      const rel = cmd === cmd.toLowerCase() && cmd !== "z", C2 = cmd.toUpperCase(), bx = rel ? x : 0, by = rel ? y : 0;
+      switch (C2) {
+        case "M":
+          x = bx + n();
+          y = by + n();
+          sx = x;
+          sy = y;
+          out.push(f(x) + " " + f(y) + " m");
+          cmd = rel ? "l" : "L";
+          pcx = null;
+          break;
+        case "L":
+          x = bx + n();
+          y = by + n();
+          out.push(f(x) + " " + f(y) + " l");
+          pcx = null;
+          break;
+        case "H":
+          x = bx + n();
+          out.push(f(x) + " " + f(y) + " l");
+          pcx = null;
+          break;
+        case "V":
+          y = by + n();
+          out.push(f(x) + " " + f(y) + " l");
+          pcx = null;
+          break;
+        case "C": {
+          const a = bx + n(), b = by + n(), c = bx + n(), e = by + n();
+          x = bx + n();
+          y = by + n();
+          out.push([a, b, c, e, x, y].map(f).join(" ") + " c");
+          pcx = c;
+          pcy = e;
+          break;
+        }
+        case "S": {
+          const a = pcx != null ? 2 * x - pcx : x, b = pcy != null ? 2 * y - pcy : y;
+          const c = bx + n(), e = by + n();
+          x = bx + n();
+          y = by + n();
+          out.push([a, b, c, e, x, y].map(f).join(" ") + " c");
+          pcx = c;
+          pcy = e;
+          break;
+        }
+        case "Q": {
+          const qx = bx + n(), qy = by + n(), ex = bx + n(), ey = by + n();
+          out.push([x + 2 / 3 * (qx - x), y + 2 / 3 * (qy - y), ex + 2 / 3 * (qx - ex), ey + 2 / 3 * (qy - ey), ex, ey].map(f).join(" ") + " c");
+          x = ex;
+          y = ey;
+          pcx = null;
+          break;
+        }
+        case "A": {
+          const rx = n(), ry = n(), ph = n(), fa = n(), fs = n(), ex = bx + n(), ey = by + n();
+          boog(x, y, rx, ry, ph, fa, fs, ex, ey);
+          x = ex;
+          y = ey;
+          pcx = null;
+          break;
+        }
+        case "Z":
+          out.push("h");
+          x = sx;
+          y = sy;
+          pcx = null;
+          break;
+        default:
+          i++;
+      }
+    }
+    return out.join(" ");
+  }
   function pdfEllips(cx, cy, rx, ry) {
     const k = 0.5523;
     const f = (v) => (+v).toFixed(2);
@@ -72153,6 +72596,47 @@ ${xref}
     });
     y -= 34;
     const PAD = 16, BIN = W3 - PAD * 2;
+    const THB = !PRINT && stijl.variant !== "print" && Array.isArray(stijl.themaBeelden) ? stijl.themaBeelden.filter((b) => b && b.bin && b.naam) : [];
+    const ico = (naam, x, top, size, kleur) => {
+      const d = typeof G6_IC !== "undefined" && G6_IC[naam];
+      if (!d) return;
+      const sc = size / 24;
+      ops += `q ${_hex(kleur)} RG 1.75 w 1 J 1 j ${sc.toFixed(4)} 0 0 ${(-sc).toFixed(4)} ${x.toFixed(2)} ${top.toFixed(2)} cm ${g6PadPdf(d)} S Q
+`;
+    };
+    const icoTegel = (naam, x, top, size) => {
+      if (PRINT) vul2(pdfRondRect(x, top - size, size, size, size * 0.3), "#FFFFFF", KL.lijn);
+      else vul2(pdfRondRect(x, top - size, size, size, size * 0.3), KL.zacht);
+      const is = size * 0.62;
+      ico(naam, x + (size - is) / 2, top - (size - is) / 2, is, PRINT ? KL.inkt : KL.accentDiep);
+    };
+    const MEDK = typeof TIER_KLEUR !== "undefined" ? TIER_KLEUR : { Bronze: "#B08653", Silver: "#A7ADB5", Gold: "#D9A441", Platinum: "#5AA6C4" };
+    const medaille = (cx, cy, r, niv, tekst3) => {
+      const k = MEDK[niv] || "#B08653";
+      const lint = PRINT ? "#FFFFFF" : "#E9E5DE";
+      ops += `q ${_hex(lint)} rg ${PRINT ? _hex(KL.lijn) + " RG 0.6 w " : ""}${(cx - r * 0.62).toFixed(2)} ${(cy + r * 0.55).toFixed(2)} m ${(cx - r * 0.18).toFixed(2)} ${(cy + r * 0.55).toFixed(2)} l ${(cx - r * 0.05).toFixed(2)} ${(cy + r * 1.55).toFixed(2)} l ${(cx - r * 0.75).toFixed(2)} ${(cy + r * 1.55).toFixed(2)} l h ${PRINT ? "B" : "f"} Q
+`;
+      ops += `q ${_hex(lint)} rg ${PRINT ? _hex(KL.lijn) + " RG 0.6 w " : ""}${(cx + r * 0.18).toFixed(2)} ${(cy + r * 0.55).toFixed(2)} m ${(cx + r * 0.62).toFixed(2)} ${(cy + r * 0.55).toFixed(2)} l ${(cx + r * 0.75).toFixed(2)} ${(cy + r * 1.55).toFixed(2)} l ${(cx + r * 0.05).toFixed(2)} ${(cy + r * 1.55).toFixed(2)} l h ${PRINT ? "B" : "f"} Q
+`;
+      if (PRINT) ops += `q 1 1 1 rg ${_hex(KL.inkt)} RG 1.1 w ${pdfEllips(cx, cy, r, r)} B Q
+`;
+      else {
+        ops += `q ${_hex(k)} rg ${pdfEllips(cx, cy, r, r)} f Q
+`;
+        ops += `q 1 1 1 RG 0.8 w /${gsVoor(0.55)} gs ${pdfEllips(cx, cy, r * 0.74, r * 0.74)} S Q
+`;
+      }
+      if (tekst3 != null && tekst3 !== "") {
+        const tt = pdfTekst(String(tekst3)), fs = r > 10 ? Math.min(11, r * 0.85) : Math.max(6, r * 0.95);
+        T(tt, cx - pdfBreedte(tt, fs, true) / 2, cy - fs * 0.36, fs, { vet: true, kleur: PRINT ? KL.inkt : "#FFFFFF" });
+      }
+    };
+    const kort2 = (tekst3, size, vet, max2) => {
+      let t = pdfTekst(String(tekst3 || ""));
+      if (pdfBreedte(t, size, vet) <= max2) return t;
+      while (t.length > 2 && pdfBreedte(t + "\u2026", size, vet) > max2) t = t.slice(0, -1);
+      return t.replace(/\s+$/, "") + "\u2026";
+    };
     const links = [];
     const rijkRegels = (tekst3, size, max2, basisVet) => {
       const woorden2 = [];
@@ -72290,6 +72774,20 @@ ${xref}
         const uit = item.uitleg ? pdfAfbreken(item.uitleg, 9.5, false, BIN - 58) : [];
         return { h: Math.max(26, titel.length * 13 + uit.length * 12.5) + 20, titel, uit };
       }
+      if (blok.type === "tegels") return { h: 66 };
+      if (blok.type === "medailles") return { h: 62 };
+      if (blok.type === "badges") return { h: 50 };
+      if (blok.type === "tijd") return { h: 21 };
+      if (blok.type === "thema") {
+        const tw = THB.length ? 96 : 40, bw = BIN - 24 - tw - 12;
+        const titel = pdfAfbreken(item.label, 11.5, true, bw);
+        const w = item.waarde ? pdfAfbreken(item.waarde, 9.3, false, bw) : [];
+        return { h: Math.max(THB.length ? 86 : 60, 14 + titel.length * 14 + 22 + w.length * 12.4 + 12) + 8, titel, regels: w, tw };
+      }
+      if (blok.type === "info" && item.icoon) {
+        const w = pdfAfbreken(item.waarde, 10, false, BIN - 24 - 36);
+        return { h: Math.max(44, 14 + w.length * 13 + 14), regels: w };
+      }
       if (blok.type === "info") {
         const w = pdfAfbreken(item.waarde, 10, false, BIN - 24);
         return { h: 14 + w.length * 13 + 14, regels: w };
@@ -72358,6 +72856,104 @@ ${xref}
         m.regels.forEach((r) => {
           tekenRijk(r, x + 96, ty2, 10, KL.inkt);
           ty2 -= 13.4;
+        });
+        return;
+      }
+      if (blok.type === "tegels") {
+        const n = Math.max(1, item.length), gap = 10, tw = (BIN - gap * (n - 1)) / n;
+        item.forEach((tg, ti) => {
+          const tx = x + ti * (tw + gap), top = yy - 2;
+          vul2(pdfRondRect(tx, top - 58, tw, 58, 12), PRINT ? "#FFFFFF" : KL.tegel, PRINT ? KL.lijn : null);
+          icoTegel(tg.icoon, tx + 10, top - 10, 24);
+          let ws = 16;
+          const wt = pdfTekst(String(tg.waarde));
+          while (ws > 10 && pdfBreedte(wt, ws, true) > tw - 50) ws -= 1;
+          T(kort2(wt, ws, true, tw - 50), tx + 42, top - 28, ws, { vet: true });
+          T(kort2(tg.label, 8.3, false, tw - 20), tx + 10, top - 49, 8.3, { kleur: KL.grijs });
+        });
+        return;
+      }
+      if (blok.type === "medailles") {
+        const n = Math.max(1, item.length), gap = 10, tw = (BIN - gap * (n - 1)) / n;
+        item.forEach((md, mi) => {
+          const tx = x + mi * (tw + gap), top = yy - 2;
+          vul2(pdfRondRect(tx, top - 54, tw, 54, 12), PRINT ? "#FFFFFF" : KL.tegel, PRINT ? KL.lijn : null);
+          medaille(tx + 26, top - 30, 12, md.key, md.aantal);
+          T(String(md.aantal), tx + 48, top - 26, 15, { vet: true });
+          T(md.key, tx + 48, top - 40, 8.3, { kleur: KL.grijs });
+        });
+        return;
+      }
+      if (blok.type === "badges") {
+        const n = 3, gap = 10, tw = (BIN - gap * (n - 1)) / n;
+        item.forEach((bd, bi) => {
+          const tx = x + bi * (tw + gap), top = yy - 2;
+          vul2(pdfRondRect(tx, top - 42, tw, 42, 12), PRINT ? "#FFFFFF" : KL.tegel, PRINT ? KL.lijn : null);
+          if (PRINT) vul2(pdfEllips(tx + 21, top - 21, 12, 12), "#FFFFFF", KL.inkt);
+          else vul2(pdfEllips(tx + 21, top - 21, 12, 12), KL.zacht);
+          ico(bd.icoon || "ster", tx + 13, top - 13, 16, PRINT ? KL.inkt : KL.accentDiep);
+          T(kort2(bd.naam, 9.3, true, tw - 48), tx + 40, top - 18, 9.3, { vet: true });
+          if (bd.sub) T(kort2(bd.sub, 8, false, tw - 48), tx + 40, top - 30, 8, { kleur: KL.grijs });
+        });
+        return;
+      }
+      if (blok.type === "tijd") {
+        const top = yy;
+        medaille(x + 7, top - 10, 5.2, item.niveau, "");
+        T(kort2(item.datum || "", 8.5, false, 62), x + 20, top - 13, 8.5, { kleur: KL.grijs });
+        const rechts = item.niveau ? pdfTekst(item.niveau) : "";
+        const rw = rechts ? pdfBreedte(rechts, 8, true) + 14 : 0;
+        T(kort2(item.titel, 9.6, true, BIN - 96 - rw - 8), x + 88, top - 13, 9.6, { vet: true });
+        if (rechts) {
+          vul2(pdfRondRect(x + BIN - rw, top - 17, rw, 13, 6.5), PRINT ? "#FFFFFF" : KL.tegel, PRINT ? KL.lijn : null);
+          T(rechts, x + BIN - rw + 7, top - 13.6, 8, { vet: true, kleur: KL.grijs });
+        }
+        ops += `q ${_hex(KL.lijn)} RG 0.5 w ${(x + 20).toFixed(2)} ${(top - m.h + 1).toFixed(2)} m ${(x + BIN).toFixed(2)} ${(top - m.h + 1).toFixed(2)} l S Q
+`;
+        return;
+      }
+      if (blok.type === "thema") {
+        const top = yy - 2, h2 = m.h - 8;
+        vul2(pdfRondRect(x, top - h2, BIN, h2, 14), PRINT ? "#FFFFFF" : KL.tegel, PRINT ? KL.lijn : null);
+        const bb = THB.find((b) => b.thema === item.thema);
+        if (THB.length && bb) {
+          const bw = m.tw, bh = h2 - 16;
+          ops += `q ${pdfRondRect(x + 8, top - 8 - bh, bw, bh, 10)} W n ${bw.toFixed(2)} 0 0 ${bh.toFixed(2)} ${(x + 8).toFixed(2)} ${(top - 8 - bh).toFixed(2)} cm /${bb.naam} Do Q
+`;
+        } else icoTegel(item.icoon || "lagen", x + 12, top - 12, m.tw > 40 ? 40 : 28);
+        const tx = x + 12 + m.tw + 12;
+        let ty2 = top - 17;
+        m.titel.forEach((r) => {
+          T(r, tx, ty2, 11.5, { vet: true });
+          ty2 -= 14;
+        });
+        let cx = tx;
+        if (item.status) {
+          const st = pdfTekst(item.status), sw = pdfBreedte(st, 8, true) + 16;
+          vul2(pdfRondRect(cx, ty2 - 10, sw, 15, 7.5), PRINT ? "#FFFFFF" : item.goed ? "#E4EDE4" : KL.zacht, PRINT ? KL.inkt : null);
+          T(st, cx + 8, ty2 - 5.6, 8, { vet: true, kleur: PRINT ? KL.inkt : item.goed ? "#3F6B45" : KL.accentDiep });
+          cx += sw + 10;
+        }
+        (item.medailles || []).forEach((md) => {
+          medaille(cx + 6, ty2 - 2.6, 6, md.key, "");
+          T("\xD7" + md.aantal, cx + 15, ty2 - 5.6, 8.3, { vet: true, kleur: KL.grijs });
+          cx += 15 + pdfBreedte("\xD7" + md.aantal, 8.3, true) + 9;
+        });
+        ty2 -= 24;
+        m.regels.forEach((r) => {
+          T(r, tx, ty2, 9.3, { kleur: "#3A362F" });
+          ty2 -= 12.4;
+        });
+        return;
+      }
+      if (blok.type === "info" && item.icoon) {
+        vul2(pdfRondRect(x, yy - m.h + 4, BIN, m.h - 4, 10), PRINT ? "#FFFFFF" : KL.tegel, PRINT ? KL.lijn : null);
+        icoTegel(item.icoon, x + 10, yy - 10, 26);
+        T(String(item.label || "").toUpperCase(), x + 46, yy - 15, 7.5, { vet: true, kleur: KL.grijs, tc: 0.6 });
+        let ty2 = yy - 28;
+        m.regels.forEach((r) => {
+          T(r, x + 46, ty2, 10);
+          ty2 -= 13;
         });
         return;
       }
@@ -72465,7 +73061,7 @@ ${xref}
       96,
       +(96 * (PDF_LOGO_PXH / PDF_LOGO_PXW)).toFixed(1),
       pdfTekst("2scool GROW \u2014 onderdeel van Unfold Education \xB7 DISCOVER \xB7 LEARN \xB7 PERFORM"),
-      { extGState, achtergrondEerst: true, links, titel: [M && M.titel, M && M.meta ? String(M.meta).split(" \xB7 ")[0] : ""].filter(Boolean).join(" \u2014 "), beelden: OMSLAG ? [{ naam: "Omslag", bin: OMSLAG.bin, w: OMSLAG.w, h: OMSLAG.h }] : [] }
+      { extGState, achtergrondEerst: true, links, titel: [M && M.titel, M && M.meta ? String(M.meta).split(" \xB7 ")[0] : ""].filter(Boolean).join(" \u2014 "), beelden: (OMSLAG ? [{ naam: "Omslag", bin: OMSLAG.bin, w: OMSLAG.w, h: OMSLAG.h }] : []).concat(THB.map((b) => ({ naam: b.naam, bin: b.bin, w: b.w, h: b.h }))) }
     );
   }
   var PDF_LOGO_DATAURL = "data:image/jpeg;base64," + PDF_LOGO_JPG_B64;
@@ -73102,24 +73698,23 @@ ${xref}
     if (ll) sec("Mijn groeireis in het kort", [{ type: "p", items: [k.afgerond ? "Je hebt " + mvL(k.afgerond, "uitdaging", "uitdagingen") + " afgerond" + (k.themaCount ? " binnen " + mvL(k.themaCount, "thema", "thema's") : "") + ". Hieronder zie je wat je hebt laten zien en waar je nog in groeit." : "Je hebt nog geen uitdaging afgerond. Zodra je dat doet, komt hier te staan wat je hebt laten zien."] }]);
     else if (samenvatting && samenvatting.totaal) sec("Samenvatting van de groeireis" + (samenvatting.bron === "ai" ? " (AI-samenvatting, geen docentoordeel)" : ""), [{ type: "p", items: [samenvatting.totaal] }]);
     if (ll && Array.isArray(pf.besteWerk) && pf.besteWerk.length) sec("Mijn beste werk", [{ type: "info", items: pf.besteWerk.map((r) => ({
+      icoon: "ster",
       label: r.data && r.data.titel || themaLabel(r.thema),
       waarde: [themaLabel(r.thema), besteWerkSub(r), r.niveau, r.afgerondOp ? "afgerond " + datumNL(r.afgerondOp) : ""].filter(Boolean).join(" \xB7 ")
     })) }]);
-    if (toon("kerncijfers")) sec("Kerncijfers", [{ type: "info", items: [
-      { label: "Uitdagingen", waarde: [k.afgerond + " afgerond", k.themaCount ? k.themaCount + " " + (k.themaCount === 1 ? "thema" : "thema's") : "", k.subthemaCount ? k.subthemaCount + " " + (k.subthemaCount === 1 ? "subthema" : "subthema's") : ""].filter(Boolean).join(" \xB7 ") },
-      { label: "Groei", waarde: `${weergave === "ouder" ? "" : groeiNiveauVan(k.xp).huidig.naam + " \xB7 " + xpGetal(k.xp) + " XP \xB7 "}${k.prestatiesVerdiend} groei-prestaties \xB7 langste reeks ${k.streakBest} dagen` },
-      /* v113.7: medailles per uitdaging, in tekst (ook zonder kleur te lezen) */
-      ...(() => {
-        const tel = {};
-        [].concat(...(pf.perThema || []).map((t) => t.challenges || [])).forEach((c) => {
-          const n = c && c.niveau;
-          if (n) tel[n] = (tel[n] || 0) + 1;
-        });
-        const delen = NIVEAUS2.map((n) => tel[n.key] ? `${tel[n.key]} ${n.key}` : "").filter(Boolean);
-        return delen.length ? [{ label: "Medailles per uitdaging", waarde: delen.join(" \xB7 ") }] : [];
-      })(),
-      /* v113.25: geen "gemiddelde beheersing" meer (vooral Bloom-niveau en zelfscores); wel hoeveel er door een docent is beoordeeld */
-      ...!ll ? (() => {
+    if (toon("kerncijfers")) {
+      const tel = {};
+      [].concat(...(pf.perThema || []).map((t) => t.challenges || [])).forEach((c) => {
+        const n = c && c.niveau;
+        if (n) tel[n] = (tel[n] || 0) + 1;
+      });
+      const tegels = [
+        { icoon: "check", waarde: String(k.afgerond), label: k.afgerond === 1 ? "uitdaging afgerond" : "uitdagingen afgerond" },
+        { icoon: "lagen", waarde: String(k.themaCount || 0), label: (k.themaCount === 1 ? "thema" : "thema's") + (k.subthemaCount ? " \xB7 " + k.subthemaCount + " " + (k.subthemaCount === 1 ? "subthema" : "subthema's") : "") },
+        weergave === "ouder" ? { icoon: "ster", waarde: String(k.prestatiesVerdiend), label: "groei-prestaties" } : { icoon: "ster", waarde: groeiNiveauVan(k.xp).huidig.naam, label: "rang \xB7 " + xpGetal(k.xp) + " XP" },
+        { icoon: "vlam", waarde: String(k.streakBest), label: "langste reeks (dagen)" }
+      ];
+      const beoordeling = !ll ? (() => {
         const alle = [].concat(...(pf.perThema || []).map((t) => t.challenges || []));
         const d = alle.filter((r) => {
           const o = docentOordeelVan(r);
@@ -73129,17 +73724,19 @@ ${xref}
           const o = docentOordeelVan(r);
           return !(o && o.echt) && zelfScoreVan(r) != null;
         }).length;
-        return [{ label: "Beoordeling", waarde: d + " door een docent beoordeeld" + (z ? " \xB7 " + z + " alleen zelfbeoordeling" : "") }];
-      })() : []
-    ] }]);
+        return { icoon: "beheer", label: "Beoordeling", waarde: d + " door een docent beoordeeld" + (z ? " \xB7 " + z + " alleen zelfbeoordeling" : "") };
+      })() : null;
+      sec("Kerncijfers", [{ type: "tegels", items: [tegels] }, beoordeling ? { type: "info", items: [beoordeling] } : null]);
+      if (NIVEAUS2.some((n) => tel[n.key])) sec("Medailles per uitdaging", [{ type: "medailles", items: [NIVEAUS2.map((n) => ({ key: n.key, aantal: tel[n.key] || 0 }))] }]);
+    }
     if (ll) {
       const ins = pfInzichten(pf, pf.perThema || [], null, "leerling");
       sec("Jouw ontwikkeling", [{ type: "info", items: [
         /* v113.25: altijd dezelfde koppen als op het scherm, ook als er (nog) niets is vastgesteld */
-        { label: "Hier ben je goed in", waarde: ins.sterkKort ? ins.sterkKort + (ins.sterkWaar ? ". Dat zag je docent in " + ins.sterkWaar + "." : "") : ins.beoordeeld > 0 ? "Je bent goed op weg. Zodra je iets hebt laten zien, staat het hier." : k.afgerond ? "Je docent kijkt je werk nog na. Daarna zie je hier waar je sterk in bent." : "Rond je eerste uitdaging af. Dan zie je hier waar je sterk in bent." },
-        ins.ontwKort ? { label: "Dit kun je oefenen", waarde: ins.ontwKort + (ins.stapThema ? ". Hier oefen je nog mee in " + ins.stapThema.themaLabel + "." : "") } : null,
-        ins.stapKort ? { label: "Jouw volgende stap", waarde: ins.stapKort } : null,
-        pf.patronen.leerstrategieen.length ? { label: "Leerstrategie\xEBn die je gebruikte", waarde: pf.patronen.leerstrategieen.join(", ") } : null
+        { icoon: "ster", label: "Hier ben je goed in", waarde: ins.sterkKort ? ins.sterkKort + (ins.sterkWaar ? ". Dat zag je docent in " + ins.sterkWaar + "." : "") : ins.beoordeeld > 0 ? "Je bent goed op weg. Zodra je iets hebt laten zien, staat het hier." : k.afgerond ? "Je docent kijkt je werk nog na. Daarna zie je hier waar je sterk in bent." : "Rond je eerste uitdaging af. Dan zie je hier waar je sterk in bent." },
+        ins.ontwKort ? { icoon: "doel", label: "Dit kun je oefenen", waarde: ins.ontwKort + (ins.stapThema ? ". Hier oefen je nog mee in " + ins.stapThema.themaLabel + "." : "") } : null,
+        ins.stapKort ? { icoon: "rechts", label: "Jouw volgende stap", waarde: ins.stapKort } : null,
+        pf.patronen.leerstrategieen.length ? { icoon: "denken", label: "Leerstrategie\xEBn die je gebruikte", waarde: pf.patronen.leerstrategieen.join(", ") } : null
       ].filter(Boolean) }]);
     } else if (toon("patronen")) {
       const ins = pfInzichten(pf, pf.perThema || [], null, weergave === "ouder" ? "ouder" : "mentor");
@@ -73147,31 +73744,36 @@ ${xref}
       const intr = [...new Set([].concat(intake.interesses || [], intake.hobby || []).map((x) => typeof x === "string" ? x : x && (x.label || x.naam) || "").filter(Boolean))];
       const magOordeel = toon("themas") || toon("mentorfeedback");
       sec("Sterke punten & ontwikkeling", [
-        { type: "info", items: [{ label: "Wat goed gaat (docent)", waarde: !magOordeel ? "Niet gedeeld door de leerling." : ins.sterkKort ? ins.sterkKort + ". " + (ins.sterkBron || "") : ins.sterkTekst }] },
-        weergave !== "ouder" ? { type: "info", items: [{ label: "Wat aandacht vraagt (docent)", waarde: !magOordeel ? "Niet gedeeld door de leerling." : ins.ontwKort ? ins.ontwKort + ". " + (ins.ontwBron || "") : ins.ontwLeeg || ins.ontwTekst }] } : null,
-        pf.patronen.leerstrategieen.length ? { type: "info", items: [{ label: "Leerstrategie\xEBn (geregistreerd)", waarde: pf.patronen.leerstrategieen.join(", ") }] } : null,
-        intr.length ? { type: "info", items: [{ label: "Interesses (aangegeven door de leerling)", waarde: intr.slice(0, 8).join(", ") }] } : null,
-        intake.motivatie ? { type: "info", items: [{ label: "Motivatie (aangegeven door de leerling)", waarde: intake.motivatie }] } : null,
+        { type: "info", items: [{ icoon: "ster", label: "Wat goed gaat (docent)", waarde: !magOordeel ? "Niet gedeeld door de leerling." : ins.sterkKort ? ins.sterkKort + ". " + (ins.sterkBron || "") : ins.sterkTekst }] },
+        weergave !== "ouder" ? { type: "info", items: [{ icoon: "doel", label: "Wat aandacht vraagt (docent)", waarde: !magOordeel ? "Niet gedeeld door de leerling." : ins.ontwKort ? ins.ontwKort + ". " + (ins.ontwBron || "") : ins.ontwLeeg || ins.ontwTekst }] } : null,
+        pf.patronen.leerstrategieen.length ? { type: "info", items: [{ icoon: "denken", label: "Leerstrategie\xEBn (geregistreerd)", waarde: pf.patronen.leerstrategieen.join(", ") }] } : null,
+        intr.length ? { type: "info", items: [{ icoon: "hart", label: "Interesses (aangegeven door de leerling)", waarde: intr.slice(0, 8).join(", ") }] } : null,
+        intake.motivatie ? { type: "info", items: [{ icoon: "vlam", label: "Motivatie (aangegeven door de leerling)", waarde: intake.motivatie }] } : null,
         { type: "p", items: [ins.uitleg || "Wat goed gaat en wat aandacht vraagt komt alleen uit docentbeoordelingen."] }
       ]);
     }
-    if (toon("themas")) sec(ll ? "Mijn thema's" : "Ontwikkeling per thema", [{ type: "info", items: (pf.perThema || []).map((t) => {
+    if (toon("themas")) sec(ll ? "Mijn thema's" : "Ontwikkeling per thema", [{ type: "thema", items: (pf.perThema || []).map((t) => {
       const st = vaardigheidStand(t);
       const sv = samenvatting && samenvatting.perThema && samenvatting.perThema[t.thema];
       const nv = Object.keys(t.niveaus).filter((n) => t.niveaus[n]).map((n) => `${n}: ${t.niveaus[n]}`).join(" \xB7 ");
+      const med = NIVEAUS2.filter((n) => t.niveaus && t.niveaus[n.key]).map((n) => ({ key: n.key, aantal: t.niveaus[n.key] }));
       if (ll) {
         const woord = st.n > 0 ? PF_STATUS_LEERLING[st.status] : "";
-        return { label: t.themaLabel + (woord ? " \xB7 " + woord : ""), waarde: [mvL(t.aantal, "uitdaging", "uitdagingen") + " afgerond, " + (st.n ? st.n + " nagekeken door je docent." : "nog niet nagekeken door je docent."), t.competenties.length ? "Geoefend: " + t.competenties.slice(0, 6).join(", ") + "." : "", nv ? "Niveaus: " + nv : ""].filter(Boolean).join(" ") };
+        return { thema: t.thema, icoon: "lagen", label: t.themaLabel, status: woord || "", goed: st.status === "aangetoond", medailles: med, waarde: [mvL(t.aantal, "uitdaging", "uitdagingen") + " afgerond, " + (st.n ? st.n + " nagekeken door je docent." : "nog niet nagekeken door je docent."), t.competenties.length ? "Geoefend: " + t.competenties.slice(0, 6).join(", ") + "." : ""].filter(Boolean).join(" ") };
       }
-      return { label: t.themaLabel + " \xB7 " + st.status, waarde: [st.uitleg + (st.pct != null ? " Gemiddelde docentscore " + st.pct + "%." : ""), sv && !/te weinig/.test(sv) ? sv : "", t.competenties.length ? "Geoefend in de opdracht: " + t.competenties.slice(0, 6).join(", ") + "." : "", nv ? "Niveaus: " + nv : ""].filter(Boolean).join(" ") };
+      return { thema: t.thema, icoon: "lagen", label: t.themaLabel, status: st.status, goed: st.status === "aangetoond", medailles: med, waarde: [st.uitleg + (st.pct != null ? " Gemiddelde docentscore " + st.pct + "%." : ""), sv && !/te weinig/.test(sv) ? sv : "", t.competenties.length ? "Geoefend in de opdracht: " + t.competenties.slice(0, 6).join(", ") + "." : ""].filter(Boolean).join(" ") };
     }) }]);
-    if (toon("prestaties") && pf.prestaties.verdiend.length) sec("Verdiende groei-prestaties", [{ type: "lijst", items: pf.prestaties.verdiend.map((p) => `${p.naam} (${p.rar.label}) \u2014 ${p.beschrijving}`) }]);
-    if (toon("mentorfeedback") && pf.mentorfeedback.length) sec(ll ? "Feedback van je docent" : "Mentorfeedback", [{ type: "info", items: pf.mentorfeedback.slice(-6).reverse().map((m) => ({ label: `${themaLabel(m.thema)}${m.door ? " \xB7 " + m.door : ""}${!ll && m.rubricScore != null ? " \xB7 " + m.rubricScore + "%" : ""}${!ll && Array.isArray(m.rubricNiveaus) && m.rubricNiveaus.length ? " \xB7 " + m.rubricNiveaus.map((x) => x.criterium + ": " + x.niveau).join(", ") : ""}`, waarde: m.feedback || (m.rubricScore != null || (m.rubricNiveaus || []).length ? "Beoordeeld, zonder geschreven toelichting." : "\u2014") })) }]);
-    if (toon("tijdlijn")) sec("Groeireis (tijdlijn)", [{ type: "lijst", items: pf.tijdlijn.filter((x) => x.type === "challenge").slice(-16).map((x) => `${x.datum ? datumNL(x.datum) + " \xB7 " : ""}${x.titel} (${x.niveau || "-"})${x.route && ROUTES[x.route] ? " \xB7 " + ROUTES[x.route].naam : ""}${!ll ? (() => {
+    if (toon("prestaties") && pf.prestaties.verdiend.length) sec("Verdiende groei-prestaties", [{ type: "badges", items: (() => {
+      const b = pf.prestaties.verdiend.map((p) => ({ icoon: "ster", naam: p.naam, sub: p.rar && p.rar.label || "" })), rijen = [];
+      for (let i = 0; i < b.length; i += 3) rijen.push(b.slice(i, i + 3));
+      return rijen;
+    })() }]);
+    if (toon("mentorfeedback") && pf.mentorfeedback.length) sec(ll ? "Feedback van je docent" : "Mentorfeedback", [{ type: "info", items: pf.mentorfeedback.slice(-6).reverse().map((m) => ({ icoon: "feedback", label: `${themaLabel(m.thema)}${m.door ? " \xB7 " + m.door : ""}${!ll && m.rubricScore != null ? " \xB7 " + m.rubricScore + "%" : ""}${!ll && Array.isArray(m.rubricNiveaus) && m.rubricNiveaus.length ? " \xB7 " + m.rubricNiveaus.map((x) => x.criterium + ": " + x.niveau).join(", ") : ""}`, waarde: m.feedback || (m.rubricScore != null || (m.rubricNiveaus || []).length ? "Beoordeeld, zonder geschreven toelichting." : "\u2014") })) }]);
+    if (toon("tijdlijn")) sec("Groeireis (tijdlijn)", [{ type: "tijd", items: pf.tijdlijn.filter((x) => x.type === "challenge").slice(-16).map((x) => ({ datum: x.datum ? datumNL(x.datum) : "", niveau: x.niveau || "", titel: `${x.titel}${x.route && ROUTES[x.route] ? " \xB7 " + ROUTES[x.route].naam : ""}${!ll ? (() => {
       const r = [].concat(...(pf.perThema || []).map((t) => t.challenges || [])).find((c) => c && c.id === x.id);
       const o = r && docentOordeelVan(r);
       return o && o.echt ? " \xB7 docent: " + (o.niveau || "") + (o.score != null ? " " + o.score + "%" : "") : r && zelfScoreVan(r) != null ? " \xB7 alleen zelfbeoordeling" : " \xB7 niet beoordeeld";
-    })() : ""}`) }]);
+    })() : ""}` })) }]);
     const pills = [`${k.afgerond} afgerond`];
     if (toon("kerncijfers") && weergave !== "ouder") pills.push(`${k.xp} XP`);
     if (k.themaCount) pills.push(`${k.themaCount} ${k.themaCount === 1 ? "thema" : "thema's"}`);
@@ -73183,7 +73785,35 @@ ${xref}
       secties
     };
   }
+  async function themaBeeldenVoorPdf(pf) {
+    if (typeof document === "undefined") return [];
+    const uit = [];
+    const lijst2 = pf && pf.perThema || [];
+    for (let i = 0; i < lijst2.length && i < 24; i++) {
+      const t = lijst2[i];
+      const src = typeof THEMA_ACHTERGROND !== "undefined" && THEMA_ACHTERGROND[t.thema];
+      if (!src) continue;
+      try {
+        const im = await laadBeeld(src, 4e3);
+        const w = 288, h = 216, bw = im.naturalWidth || w, bh = im.naturalHeight || h;
+        const sc = Math.max(w / bw, h / bh), sw = w / sc, sh = h / sc;
+        const c = document.createElement("canvas");
+        c.width = w;
+        c.height = h;
+        const ctx = c.getContext("2d");
+        if (!ctx) continue;
+        ctx.drawImage(im, (bw - sw) / 2, (bh - sh) / 2, sw, sh, 0, 0, w, h);
+        const b64 = c.toDataURL("image/jpeg", 0.8).split(",")[1] || "";
+        if (!b64 || typeof atob === "undefined") continue;
+        uit.push({ thema: t.thema, naam: "Th" + i, bin: atob(b64), w, h });
+      } catch (e) {
+      }
+    }
+    return uit;
+  }
   function downloadPortfolioPdf(pf, weergave, deel2, samenvatting, stijl) {
+    if (stijl && stijl.variant !== "print" && stijl.variant !== "inkt" && !stijl.themaBeelden)
+      return themaBeeldenVoorPdf(pf).catch(() => []).then((tb) => downloadPortfolioPdf(pf, weergave, deel2, samenvatting, { ...stijl, themaBeelden: tb }));
     try {
       const fn = `groeiportfolio-${String(pf.leerling.naam || "leerling").replace(/\s+/g, "-").toLowerCase()}${stijl && stijl.variant === "print" ? "-print" : ""}.pdf`;
       if (leverSjabloonPdf(bouwSjabloonPdf(portfolioPrintModel(pf, weergave, deel2, samenvatting), "pf-" + (pf.leerling.naam || ""), stijl), fn, { thema: null, titel: "Groeiportfolio" })) return;
@@ -73206,7 +73836,18 @@ ${xref}
     portfolioPrintModel(pf, weergave, deel2, samenvatting).secties.forEach((s5) => {
       H(s5.kop);
       s5.blokken.forEach((bl) => bl.items.forEach((it) => {
-        if (bl.type === "info") {
+        if (bl.type === "tegels") {
+          P(it.map((x) => x.waarde + " " + x.label).join(" \xB7 "));
+        } else if (bl.type === "medailles") {
+          P(it.map((x) => x.aantal + " " + x.key).join(" \xB7 "));
+        } else if (bl.type === "badges") {
+          it.forEach((x) => LI(x.naam + (x.sub ? " (" + x.sub + ")" : "")));
+        } else if (bl.type === "tijd") {
+          LI([it.datum, it.titel, it.niveau].filter(Boolean).join(" \xB7 "));
+        } else if (bl.type === "thema") {
+          S2(it.label + (it.status ? " \xB7 " + it.status : ""));
+          P([it.waarde, (it.medailles || []).map((x) => x.aantal + " " + x.key).join(" \xB7 ")].filter(Boolean).join(" "));
+        } else if (bl.type === "info") {
           S2(it.label);
           P(it.waarde);
         } else if (bl.type === "lijst") LI(it);
@@ -75756,7 +76397,7 @@ Antwoord met ALLEEN de JSON.`;
     ] }) });
   }
   function GroeiIcoon({ naam, size = 22 }) {
-    const p = { width: size, height: size, viewBox: "0 0 24 24", fill: "none", stroke: "currentColor", strokeWidth: 1.8, strokeLinecap: "round", strokeLinejoin: "round", "aria-hidden": "true", style: { display: "block" } };
+    const p = { width: size, height: size, viewBox: "0 0 24 24", fill: "none", stroke: "currentColor", strokeWidth: 1.75, strokeLinecap: "round", strokeLinejoin: "round", "aria-hidden": "true", style: { display: "block" } };
     switch (naam) {
       case "Seed":
         return /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("svg", { ...p, children: [
@@ -80407,7 +81048,9 @@ UNFOLD INTELLIGENCE CORE (enige AI-beslislaag \u2014 alle engine-signalen ge\xEF
                    Op de tegel: de bestaande thema-afbeelding, de naam en een kleine voortgangsindicator uit wat er al is
                    (één stip per afgeronde uitdaging, gevuld als hij is nagekeken). Geen nieuwe badges of punten. De hele tegel opent
                    het bestaande themapaneel; de competenties die op de rij stonden, staan daar. */
-                /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { className: "pf2-themategels pf4-themategels", "data-pf4": "themategels", children: themas.map((t) => {
+                /* v116.5 (JB 17-12): de thema's als horizontaal lint met foto, naam en voortgang; pijlen of swipen om te schuiven.
+                   Zo blijft alles op één pagina. Een klik opent het thema in een pop-up (zelfde inhoud). */
+                /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(ThemaLint, { children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { className: "pf2-themategels pf4-themategels g6-tl-baan", "data-pf4": "themategels", children: themas.map((t) => {
                   const st = vaardigheidStand(t);
                   const label = PF_STATUS_LEERLING[st.status];
                   const af = Number(t.aantal) || 0;
@@ -80438,12 +81081,12 @@ UNFOLD INTELLIGENCE CORE (enige AI-beslislaag \u2014 alle engine-signalen ge\xEF
                             st.n > 0 && label ? /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "vaardig-status pf2-status is-" + st.toon + (st.status === "aangetoond" ? " is-aangetoond" : ""), "data-pf4": "thema-status", children: label }) : null
                           ] })
                         ] }),
-                        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "pf2-tt-pijl", "aria-hidden": "true", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: "chevron", size: 14 }) })
+                        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "pf2-tt-pijl", "aria-hidden": "true", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(G6Ic, { n: "pijl", size: 16 }) })
                       ]
                     },
                     t.thema
                   );
-                }) })
+                }) }) })
               )
             ] })
           ] }),
@@ -80534,22 +81177,26 @@ UNFOLD INTELLIGENCE CORE (enige AI-beslislaag \u2014 alle engine-signalen ge\xEF
           ] }) : null
         ] }, j)) })
       ] }, i)) }) }),
-      paneel && paneel.soort === "thema" && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)(PfPaneel, { titel: paneel.thema.themaLabel, sub: mv2(paneel.thema.aantal, "uitdaging", "uitdagingen") + " afgerond", icoon: "target", onSluit: sluit, children: [
-        (paneel.thema.competenties || []).length > 0 && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { className: "pf2-labels", "data-pf4": "thema-competenties", style: { marginBottom: 12 }, children: paneel.thema.competenties.map((c) => /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "pf2-label", children: c }, c)) }),
-        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { style: { display: "grid", gap: 6 }, children: (paneel.thema.challenges || []).slice().reverse().map((r) => /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("button", { type: "button", className: "vaardig-werk", onClick: () => {
-          sluit();
-          onOpen && onOpen(r);
-        }, disabled: !onOpen, children: [
-          /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { children: [
-            /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "niveau-medaille", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(MedalBadge, { tier: r.niveau, size: 15 }) }),
-            r.data && r.data.titel || "Uitdaging",
-            /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { className: "muted", children: [
-              " \xB7 ",
-              r.niveau
-            ] })
-          ] }),
-          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "muted", children: r.alpe && r.alpe.mentorfeedback ? "nagekeken" : "nog niet nagekeken" })
-        ] }, r.id)) })
+      paneel && paneel.soort === "thema" && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)(PfPaneel, { titel: paneel.thema.themaLabel, sub: mv2(paneel.thema.aantal, "uitdaging", "uitdagingen") + " afgerond", icoon: "target", foto: THEMA_ACHTERGROND[paneel.thema.thema], breed: 720, onSluit: sluit, children: [
+        (paneel.thema.competenties || []).length > 0 && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { className: "pf2-labels g6-tp-labels", "data-pf4": "thema-competenties", children: paneel.thema.competenties.map((c) => /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "pf2-label", children: c }, c)) }),
+        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { className: "g6-tp-lijst", children: (paneel.thema.challenges || []).slice().reverse().map((r) => {
+          const na = !!(r.alpe && r.alpe.mentorfeedback);
+          return /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("button", { type: "button", className: "vaardig-werk g6-tp-rij", onClick: () => {
+            sluit();
+            onOpen && onOpen(r);
+          }, disabled: !onOpen, children: [
+            /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "g6-tp-med", "aria-hidden": "true", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(MedalBadge, { tier: r.niveau, size: 20 }) }),
+            /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { className: "g6-tp-tekst", children: [
+              /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "g6-tp-titel", children: r.data && r.data.titel || "Uitdaging" }),
+              /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "g6-tp-niveau", children: r.niveau })
+            ] }),
+            /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { className: "g6-tp-status" + (na ? " is-na" : ""), children: [
+              na ? /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(G6Ic, { n: "check", size: 14 }) : null,
+              na ? "nagekeken" : "nog niet nagekeken"
+            ] }),
+            onOpen && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "g6-tp-pijl", "aria-hidden": "true", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(G6Ic, { n: "pijl", size: 16 }) })
+          ] }, r.id);
+        }) })
       ] }),
       paneel && paneel.soort === "delen" && onDeel && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(PfPaneel, { titel: "Wat deel je met mentor en ouders?", sub: "Je eigen overzicht toont altijd alles", icoon: "lock", onSluit: sluit, children: /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { style: { display: "grid", gap: 10 }, "data-pf4": "deel-keuzes", children: [
         /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { className: "muted", style: { margin: 0, fontSize: ".84rem" }, children: "Jij bepaalt wat zichtbaar is in het mentor- en ouderoverzicht." }),
@@ -80822,10 +81469,40 @@ UNFOLD INTELLIGENCE CORE (enige AI-beslislaag \u2014 alle engine-signalen ge\xEF
       ] })
     ] });
   }
-  function PfPaneel({ titel, sub, icoon, toon = "oranje", breed, onSluit, children }) {
-    return /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(ModalLaag, { onSluit, label: titel, children: /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "pf2-paneel", style: breed ? { width: "min(" + breed + "px,calc(100vw - 32px))" } : void 0, children: [
+  function ThemaLint({ children }) {
+    const ref = (0, import_react3.useRef)(null);
+    const [rand, setRand] = (0, import_react3.useState)({ l: false, r: false });
+    const meet = () => {
+      const b = ref.current && ref.current.querySelector(".g6-tl-baan");
+      if (!b) return;
+      setRand({ l: b.scrollLeft > 4, r: b.scrollLeft + b.clientWidth < b.scrollWidth - 4 });
+    };
+    (0, import_react3.useEffect)(() => {
+      meet();
+      const b = ref.current && ref.current.querySelector(".g6-tl-baan");
+      if (!b) return;
+      b.addEventListener("scroll", meet, { passive: true });
+      window.addEventListener("resize", meet);
+      return () => {
+        b.removeEventListener("scroll", meet);
+        window.removeEventListener("resize", meet);
+      };
+    }, []);
+    const schuif = (r) => {
+      const b = ref.current && ref.current.querySelector(".g6-tl-baan");
+      if (b) b.scrollBy({ left: r * Math.max(240, b.clientWidth * 0.8), behavior: "smooth" });
+    };
+    return /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "g6-tl", ref, "data-g6": "thema-lint", children: [
+      rand.l && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("button", { type: "button", className: "g6-tl-pijl is-links", "aria-label": "Vorige thema's", onClick: () => schuif(-1), children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(G6Ic, { n: "terug", size: 20 }) }),
+      children,
+      rand.r && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("button", { type: "button", className: "g6-tl-pijl is-rechts", "aria-label": "Volgende thema's", onClick: () => schuif(1), children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(G6Ic, { n: "pijl", size: 20 }) })
+    ] });
+  }
+  function PfPaneel({ titel, sub, icoon, toon = "oranje", breed, foto, onSluit, children }) {
+    return /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(ModalLaag, { onSluit, label: titel, children: /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "pf2-paneel" + (foto ? " heeft-foto" : ""), style: breed ? { width: "min(" + breed + "px,calc(100vw - 32px))" } : void 0, children: [
       /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "pf2-paneel-kop", children: [
-        icoon && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "pf2-icoon is-groot" + (toon === "groen" ? " is-groen" : toon === "blauw" ? " is-blauw" : ""), "aria-hidden": "true", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: icoon, size: 20 }) }),
+        foto && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "pf2-paneel-foto", "aria-hidden": "true", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("img", { src: foto, alt: "" }) }),
+        !foto && icoon && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "pf2-icoon is-groot" + (toon === "groen" ? " is-groen" : toon === "blauw" ? " is-blauw" : ""), "aria-hidden": "true", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: icoon, size: 20 }) }),
         /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "pf2-paneel-wie", children: [
           /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("h3", { className: "pf2-paneel-titel", children: titel }),
           sub && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { className: "pf2-paneel-sub", children: sub })
@@ -85568,47 +86245,33 @@ ${kiesInstr}${variatieInstr}${praktijkInstr}${actInstr}${aanpakPromptRegel(aanpa
     ] });
   }
   function FaseTijdlijn({ fasen, actief, onKies }) {
-    return /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { style: { display: "grid", gap: 8 }, children: fasen.map((f, i) => {
-      const s5 = statusInfo(f.status);
+    return /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("ol", { className: "g6-pj-fl", children: fasen.map((f, i) => {
       const isNu = i === actief;
       const klaar = ["ingeleverd", "goedgekeurd", "uitmuntend", "portfolio"].includes(f.status) || !!f.werk;
-      return /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("button", { onClick: () => onKies && onKies(i), style: {
-        display: "flex",
-        alignItems: "center",
-        gap: 12,
-        textAlign: "left",
-        cursor: onKies ? "pointer" : "default",
-        padding: "12px 14px",
-        borderRadius: 12,
-        border: isNu ? "1.5px solid var(--accent)" : "1px solid #E6E8EA",
-        background: isNu ? "#FBEFE6" : "#fff",
-        width: "100%"
-      }, children: [
-        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { style: { flexShrink: 0, width: 30, height: 30, borderRadius: 9, background: klaar ? "#E7F3EB" : s5.bg, color: klaar ? "#2E7D43" : s5.kleur, display: "flex", alignItems: "center", justifyContent: "center", fontWeight: 800, fontSize: ".8rem" }, children: klaar ? /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: "check", size: 16 }) : i + 1 }),
-        /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { style: { flex: 1 }, children: [
-          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { style: { display: "block", fontWeight: 700, fontSize: ".95rem" }, children: f.naam }),
-          /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { className: "muted", style: { fontSize: ".76rem" }, children: [
-            f.tijd,
-            " \xB7 +",
-            f.xp,
-            " XP"
-          ] })
-        ] }),
-        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: "chevron", size: 15 })
-      ] }, i);
+      return /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("li", { children: /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)(
+        "button",
+        {
+          type: "button",
+          onClick: () => onKies && onKies(i),
+          disabled: !onKies,
+          "aria-current": isNu ? "step" : void 0,
+          className: "g6-pj-fl-knop" + (isNu ? " is-nu" : "") + (klaar ? " is-klaar" : ""),
+          children: [
+            /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "g6-pj-fl-nr", "aria-hidden": "true", children: klaar ? /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(G6Ic, { n: "check", size: 16 }) : i + 1 }),
+            /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { className: "g6-pj-fl-tekst", children: [
+              /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "g6-pj-fl-naam", children: f.naam }),
+              /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { className: "g6-pj-fl-meta", children: [
+                f.tijd,
+                " \xB7 +",
+                f.xp,
+                " XP"
+              ] })
+            ] }),
+            onKies && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "g6-pj-fl-pijl", "aria-hidden": "true", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(G6Ic, { n: "pijl", size: 16 }) })
+          ]
+        }
+      ) }, i);
     }) });
-  }
-  function ProjectVoortgangsbalk({ pct }) {
-    return /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { children: [
-      /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { style: { display: "flex", justifyContent: "space-between", fontSize: ".78rem", color: "var(--grijs)", marginBottom: 6, fontWeight: 700 }, children: [
-        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { children: "Voortgang" }),
-        /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { children: [
-          pct,
-          "%"
-        ] })
-      ] }),
-      /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { style: { height: 8, borderRadius: 99, background: "#EDEDED", overflow: "hidden" }, children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { style: { height: "100%", width: pct + "%", background: "var(--accent)", borderRadius: 99, transition: "width .35s ease" } }) })
-    ] });
   }
   function ProjectView({ project, onBewaar, onInleveren, onNieuw, reedsBeoordeeld }) {
     const [p, setP] = (0, import_react3.useState)(project);
@@ -85649,129 +86312,146 @@ ${kiesInstr}${variatieInstr}${praktijkInstr}${actInstr}${aanpakPromptRegel(aanpa
       setBezig(false);
       await onInleveren(next);
     };
-    return /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)(Section, { eyebrow: `${p.themaLabel || p.thema || "Project"} \xB7 ${p.niveau || ""}`, titel: p.titel, sub: `${p.challengeType} \xB7 meerdere fasen`, children: [
-      /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { style: { display: "flex", gap: 8, flexWrap: "wrap", marginBottom: 16 }, children: [
-        /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { className: "pill", style: { background: "#EDF0E9", color: "#4C5943", display: "inline-flex", alignItems: "center", gap: 6 }, children: [
-          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: "layers", size: 13 }),
-          " ",
-          p.fasen.length,
-          " fasen"
-        ] }),
-        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(StatusBadge, { status: p.status }),
-        /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { className: "pill", style: { background: "#ECEFF4", color: "#4A5568" }, children: [
-          "+",
-          p.xp,
-          " XP mogelijk"
-        ] })
-      ] }),
-      /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { className: "card", style: { padding: 20, marginBottom: 16 }, children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(ProjectVoortgangsbalk, { pct }) }),
-      p.situatie && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "card", style: { padding: 18, marginBottom: 16 }, children: [
-        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { className: "eyebrow", style: { marginBottom: 6 }, children: "Waar gaat dit project over?" }),
-        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { style: { margin: 0, lineHeight: 1.6, fontSize: ".98rem" }, children: p.situatie })
-      ] }),
-      /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { style: { display: "grid", gridTemplateColumns: "1fr", gap: 16 }, children: [
-        /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "card", style: { padding: 18 }, children: [
-          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { className: "eyebrow", style: { marginBottom: 10 }, children: "De fasen" }),
-          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(FaseTijdlijn, { fasen: p.fasen, actief: faseI, onKies: ingeleverd ? null : kiesFase })
-        ] }),
-        !ingeleverd && fase && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "card", style: { padding: 22 }, children: [
-          /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { style: { display: "flex", alignItems: "center", gap: 10, marginBottom: 6 }, children: [
-            /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { style: { width: 30, height: 30, borderRadius: 9, background: "var(--accent-knop)", color: "var(--accent-opdruk)", display: "flex", alignItems: "center", justifyContent: "center", fontWeight: 800 }, children: faseI + 1 }),
-            /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("h3", { style: { margin: 0, fontSize: "1.2rem", fontWeight: 800 }, children: fase.naam })
-          ] }),
-          /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("p", { className: "muted", style: { marginTop: 0, fontSize: ".85rem" }, children: [
-            fase.tijd,
-            " \xB7 werkvorm: ",
-            fase.werkvorm,
-            " \xB7 +",
-            fase.xp,
-            " XP"
-          ] }),
-          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { style: { lineHeight: 1.6, fontSize: ".98rem" }, children: fase.doel }),
-          Array.isArray(fase.instructies) && fase.instructies.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("ol", { style: { margin: "12px 0 6px", paddingLeft: 18, lineHeight: 1.6 }, children: fase.instructies.map((it, k) => /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("li", { style: { marginBottom: 6 }, children: it }, k)) }),
-          /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { style: { marginTop: 10, padding: "10px 14px", borderRadius: 10, background: "#F5F6F8", fontSize: ".85rem", display: "flex", gap: 8, alignItems: "flex-start" }, children: [
-            /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: "target", size: 16 }),
+    return /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Section, { eyebrow: `${p.themaLabel || p.thema || "Project"} \xB7 ${p.niveau || ""}`, titel: p.titel, sub: `${p.challengeType} \xB7 meerdere fasen`, children: (() => {
+      const beeld = themaBeeldVoorUitdaging({ thema: p.thema }, { titel: p.titel, situatie: p.situatie });
+      const klaarAantal = p.fasen.filter((f) => !!f.werk).length;
+      return /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)(import_jsx_runtime3.Fragment, { children: [
+        /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "g6-pj-voortgang", "data-g6": "pj-voortgang", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "g6-pj-voortgang-tekst", children: [
             /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { children: [
-              /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("b", { children: "Eindproduct van deze fase:" }),
+              klaarAantal,
+              " van ",
+              p.fasen.length,
+              " fasen klaar"
+            ] }),
+            /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { children: [
+              pct,
+              "%"
+            ] })
+          ] }),
+          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { className: "g6-pj-balk", role: "progressbar", "aria-valuemin": 0, "aria-valuemax": 100, "aria-valuenow": pct, "aria-label": "Voortgang project", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { style: { width: pct + "%" } }) })
+        ] }),
+        /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "g6-pj-kop heeft-foto", "data-g6": "pj-kop", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "g6-pj-foto", "aria-hidden": "true", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(StudioBeeld, { beeld, className: "is-pj", alt: "", sleutel: p.id || p.titel || "" }) }),
+          /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "g6-pj-kop-tekst", children: [
+            p.situatie && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)(import_jsx_runtime3.Fragment, { children: [
+              /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "g6-pj-lbl", children: "Waar gaat dit project over?" }),
+              /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { className: "g6-pj-situatie", children: p.situatie })
+            ] }),
+            /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "g6-pj-chips", children: [
+              /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { children: [
+                /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(G6Ic, { n: "project", size: 15 }),
+                p.fasen.length,
+                " fasen"
+              ] }),
+              /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(StatusBadge, { status: p.status }),
+              /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { children: [
+                /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(G6Ic, { n: "ster", size: 15 }),
+                "+",
+                p.xp,
+                " XP mogelijk"
+              ] })
+            ] })
+          ] })
+        ] }),
+        /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "g6-pj-raster" + (ingeleverd ? " is-ingeleverd" : ""), children: [
+          /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "g6-pj-links", children: [
+            /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "g6-pj-fasen", "data-g6": "pj-fasen", children: [
+              /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "g6-pj-lbl", children: "De fasen" }),
+              /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(FaseTijdlijn, { fasen: p.fasen, actief: faseI, onKies: ingeleverd ? null : kiesFase })
+            ] }),
+            !ingeleverd && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("button", { className: "btn btn-accent g6-pj-inleverknop", "data-g6": "pj-inlever", disabled: !alleKlaar || bezig, onClick: leverIn, children: [
+              bezig ? "Even geduld\u2026 de AI kijkt mee" : "Project inleveren",
               " ",
-              fase.eindproduct
+              /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: "upload", size: 15 })
             ] })
           ] }),
-          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("label", { style: { display: "block", marginTop: 16, fontWeight: 700, fontSize: ".9rem" }, children: "Jouw werk voor deze fase" }),
-          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(
-            "textarea",
-            {
-              value: werk,
-              onChange: (e) => setWerk(e.target.value),
-              onFocus: () => neoSetInteract("listening"),
-              onBlur: () => neoSetInteract(null),
-              placeholder: "Schrijf hier je uitwerking, of noteer waar je je bestand/foto/video hebt opgeslagen\u2026",
-              rows: 5,
-              style: { width: "100%", marginTop: 6, padding: "12px 14px", borderRadius: 10, border: "1px solid #DADCE0", fontFamily: "inherit", fontSize: ".95rem", resize: "vertical" }
-            }
-          ),
-          fase.reflectievraag && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)(import_jsx_runtime3.Fragment, { children: [
-            /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("label", { style: { display: "block", marginTop: 14, fontWeight: 700, fontSize: ".9rem" }, children: fase.reflectievraag }),
-            /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(
-              "textarea",
-              {
-                value: refl,
-                onChange: (e) => setRefl(e.target.value),
-                rows: 2,
-                style: { width: "100%", marginTop: 6, padding: "12px 14px", borderRadius: 10, border: "1px solid #DADCE0", fontFamily: "inherit", fontSize: ".95rem", resize: "vertical" }
-              }
-            )
-          ] }),
-          /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { style: { display: "flex", gap: 10, marginTop: 16, flexWrap: "wrap" }, children: [
-            /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("button", { className: "btn btn-licht", onClick: () => bewaarFase(false), children: [
-              /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: "bewaar", size: 15 }),
-              " Tussentijds opslaan"
+          !ingeleverd && fase && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "g6-pj-fase", "data-g6": "pj-fase", children: [
+            /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "g6-pj-fase-kop", children: [
+              /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "g6-pj-fase-nr", children: faseI + 1 }),
+              /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("h3", { children: fase.naam })
             ] }),
-            /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("button", { className: "btn btn-accent", disabled: !werk.trim(), onClick: () => bewaarFase(true), style: { opacity: werk.trim() ? 1 : 0.5 }, children: [
-              "Fase afronden ",
-              /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: "check", size: 15 })
+            /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "g6-pj-fase-meta", children: [
+              fase.tijd && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { children: [
+                /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(G6Ic, { n: "timer", size: 15 }),
+                fase.tijd
+              ] }),
+              fase.werkvorm && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { children: [
+                /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(G6Ic, { n: "verras", size: 15 }),
+                fase.werkvorm
+              ] }),
+              /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { children: [
+                /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(G6Ic, { n: "ster", size: 15 }),
+                "+",
+                fase.xp,
+                " XP"
+              ] })
+            ] }),
+            fase.doel && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { className: "g6-pj-doel", children: fase.doel }),
+            Array.isArray(fase.instructies) && fase.instructies.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("ol", { className: "g6-pj-stappen", children: fase.instructies.map((it, k) => /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("li", { children: [
+              /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "g6-pj-stapnr", children: k + 1 }),
+              /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { children: it })
+            ] }, k)) }),
+            fase.eindproduct && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("p", { className: "g6-pj-eind", children: [
+              /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(G6Ic, { n: "doel", size: 17 }),
+              /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { children: [
+                /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("b", { children: "Dit lever je in:" }),
+                " ",
+                fase.eindproduct
+              ] })
+            ] }),
+            /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("label", { className: "g6-pj-veldlbl", htmlFor: "pj-werk-" + faseI, children: "Jouw werk voor deze fase" }),
+            /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("textarea", { id: "pj-werk-" + faseI, className: "g6-pj-veld", value: werk, onChange: (e) => setWerk(e.target.value), onFocus: () => neoSetInteract("listening"), onBlur: () => neoSetInteract(null), placeholder: "Schrijf hier je uitwerking, of noteer waar je je bestand/foto/video hebt opgeslagen\u2026", rows: 5 }),
+            fase.reflectievraag && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)(import_jsx_runtime3.Fragment, { children: [
+              /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("label", { className: "g6-pj-veldlbl", htmlFor: "pj-refl-" + faseI, children: fase.reflectievraag }),
+              /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("textarea", { id: "pj-refl-" + faseI, className: "g6-pj-veld", value: refl, onChange: (e) => setRefl(e.target.value), rows: 2 })
+            ] }),
+            /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "g6-pj-knoppen", children: [
+              /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("button", { className: "btn btn-licht", onClick: () => bewaarFase(false), children: [
+                /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: "bewaar", size: 15 }),
+                " Tussentijds opslaan"
+              ] }),
+              /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("button", { className: "btn btn-accent", disabled: !werk.trim(), onClick: () => bewaarFase(true), children: [
+                "Fase afronden ",
+                /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(G6Ic, { n: "check", size: 17 })
+              ] })
             ] })
           ] })
         ] }),
-        !ingeleverd && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "card", style: { padding: 20, textAlign: "center" }, children: [
-          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { style: { margin: "0 0 12px", fontSize: ".92rem", color: "var(--grijs)" }, children: alleKlaar ? "Alle fasen zijn af. Lever je project in voor beoordeling." : "Rond eerst alle fasen af \u2014 daarna kun je inleveren." }),
-          /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("button", { className: "btn btn-accent", disabled: !alleKlaar || bezig, onClick: leverIn, style: { opacity: alleKlaar && !bezig ? 1 : 0.5 }, children: [
-            bezig ? "Even geduld\u2026 de AI kijkt mee" : "Project inleveren",
-            " ",
-            /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: "upload", size: 15 })
-          ] })
-        ] }),
-        ingeleverd && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "card", style: { padding: 22 }, children: [
-          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { style: { display: "flex", alignItems: "center", gap: 10, marginBottom: 12 }, children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(StatusBadge, { status: p.status }) }),
-          p.status === "terug" && p.docent && p.docent.feedback && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { style: { padding: "12px 14px", borderRadius: 10, background: "#FBEEEA", marginBottom: 14 }, children: [
-            /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("b", { style: { fontSize: ".9rem" }, children: "Feedback van je docent" }),
-            /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { style: { margin: "6px 0 0", fontSize: ".92rem", lineHeight: 1.55 }, children: p.docent.feedback })
-          ] }),
-          ["goedgekeurd", "uitmuntend", "portfolio"].includes(p.status) && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { style: { padding: "12px 14px", borderRadius: 10, background: "#E7F3EB", marginBottom: 14 }, children: [
-            /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("b", { style: { fontSize: ".9rem" }, children: [
-              "Goedgekeurd",
-              p.status === "uitmuntend" ? " \u2014 uitmuntend werk!" : ""
+        /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "g6-pj-onder", children: [
+          !ingeleverd && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { className: "g6-pj-hint", role: "status", children: alleKlaar ? "Alle fasen zijn af. Lever je project in voor beoordeling." : "Rond eerst alle fasen af \u2014 daarna kun je inleveren." }),
+          ingeleverd && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "card", style: { padding: 22 }, children: [
+            /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { style: { display: "flex", alignItems: "center", gap: 10, marginBottom: 12 }, children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(StatusBadge, { status: p.status }) }),
+            p.status === "terug" && p.docent && p.docent.feedback && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { style: { padding: "12px 14px", borderRadius: 10, background: "#FBEEEA", marginBottom: 14 }, children: [
+              /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("b", { style: { fontSize: ".9rem" }, children: "Feedback van je docent" }),
+              /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { style: { margin: "6px 0 0", fontSize: ".92rem", lineHeight: 1.55 }, children: p.docent.feedback })
             ] }),
-            p.docent && p.docent.opmerking && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { style: { margin: "6px 0 0", fontSize: ".92rem", lineHeight: 1.55 }, children: p.docent.opmerking }),
-            /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("p", { style: { margin: "8px 0 0", fontSize: ".85rem", color: "#2E7D43" }, children: [
-              "+",
-              projectXpVerdiend(p),
-              " XP verdiend",
-              p.portfolio ? " \xB7 toegevoegd aan je portfolio" : "",
-              "."
-            ] })
-          ] }),
-          p.aiOordeel && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { style: { marginTop: 6 }, children: [
-            /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { className: "eyebrow", style: { marginBottom: 8 }, children: "AI-terugkoppeling (adviserend)" }),
-            p.aiOordeel.samenvatting && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { style: { margin: "0 0 10px", fontSize: ".92rem", lineHeight: 1.55 }, children: p.aiOordeel.samenvatting }),
-            /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(MiniLijst, { titel: "Sterk", items: p.aiOordeel.sterk, kleur: "#2E7D43" }),
-            /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(MiniLijst, { titel: "Kan beter", items: p.aiOordeel.verbeter, kleur: STATUS_KLEUR.warn }),
-            /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(MiniLijst, { titel: "Suggesties", items: p.aiOordeel.suggesties, kleur: "#3B6FB0" })
-          ] }),
-          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { style: { marginTop: 16 }, children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("button", { className: "btn btn-licht", onClick: onNieuw, children: "Terug naar mijn profiel" }) })
+            ["goedgekeurd", "uitmuntend", "portfolio"].includes(p.status) && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { style: { padding: "12px 14px", borderRadius: 10, background: "#E7F3EB", marginBottom: 14 }, children: [
+              /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("b", { style: { fontSize: ".9rem" }, children: [
+                "Goedgekeurd",
+                p.status === "uitmuntend" ? " \u2014 uitmuntend werk!" : ""
+              ] }),
+              p.docent && p.docent.opmerking && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { style: { margin: "6px 0 0", fontSize: ".92rem", lineHeight: 1.55 }, children: p.docent.opmerking }),
+              /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("p", { style: { margin: "8px 0 0", fontSize: ".85rem", color: "#2E7D43" }, children: [
+                "+",
+                projectXpVerdiend(p),
+                " XP verdiend",
+                p.portfolio ? " \xB7 toegevoegd aan je portfolio" : "",
+                "."
+              ] })
+            ] }),
+            p.aiOordeel && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { style: { marginTop: 6 }, children: [
+              /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { className: "eyebrow", style: { marginBottom: 8 }, children: "AI-terugkoppeling (adviserend)" }),
+              p.aiOordeel.samenvatting && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { style: { margin: "0 0 10px", fontSize: ".92rem", lineHeight: 1.55 }, children: p.aiOordeel.samenvatting }),
+              /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(MiniLijst, { titel: "Sterk", items: p.aiOordeel.sterk, kleur: "#2E7D43" }),
+              /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(MiniLijst, { titel: "Kan beter", items: p.aiOordeel.verbeter, kleur: STATUS_KLEUR.warn }),
+              /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(MiniLijst, { titel: "Suggesties", items: p.aiOordeel.suggesties, kleur: "#3B6FB0" })
+            ] }),
+            /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { style: { marginTop: 16 }, children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("button", { className: "btn btn-licht", onClick: onNieuw, children: "Terug naar mijn profiel" }) })
+          ] })
         ] })
-      ] })
-    ] });
+      ] });
+    })() });
   }
   function MiniLijst({ titel, items, kleur }) {
     if (!items || !items.length) return null;
@@ -87504,22 +88184,33 @@ ${kiesInstr}${variatieInstr}${praktijkInstr}${actInstr}${aanpakPromptRegel(aanpa
     const [cat, setCat] = (0, import_react3.useState)(cats[0]);
     const v = BEWIJS_VOORBEELDEN[cat];
     const M = WERKVORM_CATEGORIE[cat] || { label: cat, kleur: "#7E8C77" };
-    return /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { children: [
-      /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("b", { style: { fontSize: "1rem" }, children: "Bewijsbibliotheek" }),
-      /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { className: "muted", style: { fontSize: ".8rem", margin: "2px 0 12px" }, children: "Voorbeelden van sterke eindproducten per didactische categorie \u2014 zo weten leerlingen wat er van hen wordt verwacht." }),
-      /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { style: { display: "flex", gap: 6, flexWrap: "wrap", marginBottom: 14 }, children: cats.map((c) => {
-        const CM = WERKVORM_CATEGORIE[c] || { label: c, kleur: "#7E8C77" };
-        return /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("button", { onClick: () => setCat(c), className: "pill", style: { cursor: "pointer", fontWeight: 700, fontSize: ".74rem", background: cat === c ? CM.kleur : "var(--tegel)", color: cat === c ? "#fff" : "var(--grijs)", border: "1px solid transparent" }, children: CM.label }, c);
+    return /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "bwb", "data-g6": "bewijsbib", children: [
+      /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { className: "wvb-kop", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { children: [
+        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("h3", { className: "wvb-titel", children: "Bewijsbibliotheek" }),
+        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { className: "wvb-sub", children: "Voorbeelden van sterke eindproducten per didactische categorie \u2014 zo weten leerlingen wat er van hen wordt verwacht." })
+      ] }) }),
+      /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { className: "bwb-cats", role: "group", "aria-label": "Categorie", children: cats.map((c) => {
+        const CM = WERKVORM_CATEGORIE[c] || { label: c };
+        return /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("button", { type: "button", onClick: () => setCat(c), className: "wvb-chip bwb-chip" + (cat === c ? " is-aan" : ""), "aria-pressed": cat === c ? "true" : "false", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(G6Ic, { n: WV_G6[c] || "verras", size: 16 }),
+          CM.label
+        ] }, c);
       }) }),
-      /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "card", style: { padding: 16, background: "#FAFAF8" }, children: [
-        /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { style: { display: "flex", alignItems: "center", gap: 8, marginBottom: 8 }, children: [
-          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { style: { width: 10, height: 10, borderRadius: 3, background: M.kleur } }),
-          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("b", { style: { fontSize: ".92rem" }, children: M.label })
+      /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "bwb-paneel", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "bwb-kop", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "wvb-icoon", "aria-hidden": "true", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(G6Ic, { n: WV_G6[cat] || "verras", size: 22 }) }),
+          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("h4", { children: M.label })
         ] }),
-        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { style: { fontSize: ".78rem", fontWeight: 700, textTransform: "uppercase", letterSpacing: ".04em", color: "var(--grijs)", marginBottom: 5 }, children: "Voorbeelden van sterk werk" }),
-        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("ul", { style: { margin: "0 0 12px", paddingLeft: 18, lineHeight: 1.5, fontSize: ".88rem" }, children: v.voorbeelden.map((x, i) => /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("li", { children: x }, i)) }),
-        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { style: { fontSize: ".78rem", fontWeight: 700, textTransform: "uppercase", letterSpacing: ".04em", color: "var(--grijs)", marginBottom: 5 }, children: "Kwaliteitskenmerken" }),
-        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { style: { display: "flex", gap: 6, flexWrap: "wrap" }, children: v.kenmerken.map((x, i) => /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "pill", style: { background: "#EDF3EA", color: "#3E6633", fontSize: ".76rem" }, children: x }, i)) })
+        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "bwb-lbl", children: "Voorbeelden van sterk werk" }),
+        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("ul", { className: "bwb-voorbeelden", children: v.voorbeelden.map((x, i) => /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("li", { children: [
+          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "bwb-nr", "aria-hidden": "true", children: i + 1 }),
+          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { children: x })
+        ] }, i)) }),
+        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "bwb-lbl", children: "Kwaliteitskenmerken" }),
+        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("ul", { className: "bwb-kenmerken", children: v.kenmerken.map((x, i) => /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("li", { children: [
+          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(G6Ic, { n: "check", size: 15 }),
+          x
+        ] }, i)) })
       ] })
     ] });
   }
@@ -88868,12 +89559,23 @@ ${String(stapTekst).slice(0, 900)}` : ""
     timer: "M12 20.5a7.5 7.5 0 1 0 0-15 7.5 7.5 0 0 0 0 15zM12 9v4l2.5 1.5M9.5 2.5h5",
     verras: "M12 3.5 13.6 9 19 10.5 13.6 12 12 17.5 10.4 12 5 10.5 10.4 9zM18.5 16l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8z",
     pijl: "M9 6l6 6-6 6",
+    terug: "M15 6l-6 6 6 6",
     rechts: "M5 12h14M13 6l6 6-6 6",
     check: "M5 12.5l4.5 4.5L19 7.5",
     profiel: "M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4.5 20c.8-3.8 3.8-6 7.5-6s6.7 2.2 7.5 6",
     samenwerken: "M9 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM3.5 19c.6-3 2.8-4.8 5.5-4.8s4.9 1.8 5.5 4.8M16 11a2.6 2.6 0 1 0 0-5.2M17.5 14.4c1.8.5 2.8 2 3 4.6",
-    beheer: "M12 3.5l7 3v5c0 4.4-3 7.6-7 9-4-1.4-7-4.6-7-9v-5zM9 12l2 2 4-4"
+    beheer: "M12 3.5l7 3v5c0 4.4-3 7.6-7 9-4-1.4-7-4.6-7-9v-5zM9 12l2 2 4-4",
+    denken: "M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2V16h5v-.1c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z",
+    puzzel: "M5 8h3a2 2 0 1 1 4 0h3v3a2 2 0 1 1 0 4v4H5v-4a2 2 0 1 0 0-4z",
+    actief: "M13.5 5.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3zM8 21l3-6 3 2v4M6.5 12.5l2.5-4 4 1.5 2.5 3 2.5.5M11 15l-1.5-3",
+    kompas: "M12 20.5a8.5 8.5 0 1 0 0-17 8.5 8.5 0 0 0 0 17zM15.5 8.5l-2 5-5 2 2-5z",
+    herhaal: "M4.5 12a7.5 7.5 0 0 1 13-5.1L19.5 9M19.5 4.5V9H15M19.5 12a7.5 7.5 0 0 1-13 5.1L4.5 15M4.5 19.5V15H9",
+    vlam: "M12 3c2.2 3 5 5 5 9a5 5 0 0 1-10 0c0-1.8.8-3 1.9-4 .4 1 1 1.6 2 1.7C10.8 8.4 10 6.2 12 3z",
+    hart: "M12 20s-7.5-4.4-7.5-10A4.2 4.2 0 0 1 12 7.6 4.2 4.2 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10z",
+    lagen: "M12 4l8.5 4.5L12 13 3.5 8.5zM3.5 12.5L12 17l8.5-4.5M3.5 16.5L12 21l8.5-4.5",
+    zoek: "M11 18.5a7.5 7.5 0 1 0 0-15 7.5 7.5 0 0 0 0 15zM20.5 20.5l-4.2-4.2"
   };
+  var WV_G6 = { denken: "denken", creatief: "bewerken", spelgericht: "puzzel", actief: "actief", reflecteren: "kompas", coachen: "samenwerken", gedrag: "herhaal", prestatie: "vlam", welzijn: "hart", visueel: "lagen" };
   function G6Ic({ n, size = 20 }) {
     const d = G6_IC[n];
     if (!d) return null;
@@ -90160,35 +90862,37 @@ ${String(stapTekst).slice(0, 900)}` : ""
       setGelukt("Verwijderd.");
     };
     const accept = { foto: "image/*", video: "video/*", bestand: BESTAND_TYPES, audio: "audio/*," + AUDIO_TYPES.join(",") }[modus] || void 0;
-    if (samenvatting && tegels && !uitgeklapt && !modus && !menuOpen && !alleenLezen && !bewijzen.length) {
-      const cats = BEWIJS_CATEGORIEEN.map((c) => ({ ...c, keuzes: keuzes.filter((v) => bewijsCategorieVan(v.id).id === c.id) })).filter((c) => c.keuzes.length);
-      const kiesCat = (c) => {
-        setFout("");
-        if (c.keuzes.length === 1) {
-          const v = c.keuzes[0];
-          const drager = dragerVan(v);
-          setUitgeklapt(true);
-          setVorm(v);
-          setModus(drager);
-          if (drager === "bestand" || drager === "video" || drager === "foto") setTimeout(() => {
-            try {
-              kiesRef.current && kiesRef.current.click();
-            } catch {
-            }
-          }, 60);
-          return;
-        }
+    const tegelCats = BEWIJS_CATEGORIEEN.map((c) => ({ ...c, keuzes: keuzes.filter((v) => bewijsCategorieVan(v.id).id === c.id) })).filter((c) => c.keuzes.length);
+    const kiesTegel = (c) => {
+      setFout("");
+      if (c.keuzes.length === 1) {
+        const v = c.keuzes[0];
+        const drager = dragerVan(v);
         setUitgeklapt(true);
-        setMenuOpen(true);
-        setMenuCat(c.id);
-        focusDoel.current = ".bewijs-vorm";
-      };
+        setVorm(v);
+        setModus(drager);
+        if (drager === "bestand" || drager === "video" || drager === "foto") setTimeout(() => {
+          try {
+            kiesRef.current && kiesRef.current.click();
+          } catch {
+          }
+        }, 60);
+        return;
+      }
+      setUitgeklapt(true);
+      setMenuOpen(true);
+      setMenuCat(c.id);
+      focusDoel.current = ".bewijs-vorm";
+    };
+    const tegelRij = (klein) => /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { className: "g6-bewijs-rij" + (klein ? " is-klein" : ""), role: "group", "aria-label": "Voeg bewijs toe", children: tegelCats.map((c) => /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("button", { type: "button", className: "g6-bewijs-tegel", "data-cat": c.id, "aria-label": "Voeg bewijs toe: " + c.label, onClick: () => kiesTegel(c), children: [
+      /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "g6-bewijs-ico", "aria-hidden": "true", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(G6Ic, { n: { tekst: "bewerken", foto: "foto", video: "video", audio: "audio", bestand: "document", meer: "link" }[c.icoon] || "document", size: klein ? 20 : 24 }) }),
+      /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "g6-bewijs-naam", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(LTplat, { tekst: c.icoon === "meer" ? "Link of meer" : c.label, tp }) })
+    ] }, c.id)) });
+    if (samenvatting && tegels && !modus && !menuOpen && !alleenLezen && !bewijzen.length) {
       return /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "bewijs-blok is-ingebed bewijs-samenvatting g6-bewijs-tegels", id, "data-bewijs": "tegels", children: [
         /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { className: "g6-bewijs-vraag", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(LTplat, { tekst: "Hoe laat je zien wat je hebt gedaan?", tp }) }),
-        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { className: "g6-bewijs-rij", role: "group", "aria-label": "Voeg bewijs toe", children: cats.map((c) => /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("button", { type: "button", className: "g6-bewijs-tegel", "data-cat": c.id, "aria-label": "Voeg bewijs toe: " + c.label, onClick: () => kiesCat(c), children: [
-          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "g6-bewijs-ico", "aria-hidden": "true", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(G6Ic, { n: { tekst: "bewerken", foto: "foto", video: "video", audio: "audio", bestand: "document", meer: "link" }[c.icoon] || "document", size: 24 }) }),
-          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "g6-bewijs-naam", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(LTplat, { tekst: c.icoon === "meer" ? "Link of meer" : c.label, tp }) })
-        ] }, c.id)) }),
+        tegelRij(false),
+        fout && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { className: "bewijs-fout", role: "alert", children: fout }),
         gelukt && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("p", { className: "bewijs-gelukt", role: "status", children: [
           /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: "check", size: 14 }),
           " ",
@@ -90281,7 +90985,11 @@ ${String(stapTekst).slice(0, 900)}` : ""
         deel2 && !deel2.bezig && deel2.reden === "kwijt" ? " Een bestand staat niet meer op dit apparaat: voeg het opnieuw toe." : ""
       ] }),
       !modus && !alleenLezen && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "bewijs-toevoegen", children: [
-        !menuOpen && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)(
+        !menuOpen && tegels && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)(import_jsx_runtime3.Fragment, { children: [
+          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { className: "g6-bewijs-vraag", children: "Nog iets toevoegen?" }),
+          tegelRij(true)
+        ] }),
+        !menuOpen && !tegels && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)(
           "button",
           {
             type: "button",
@@ -90317,23 +91025,34 @@ ${String(stapTekst).slice(0, 900)}` : ""
               }
             }, 60);
           };
-          const terug = () => {
-            focusDoel.current = ".bewijs-cat[data-cat='" + open.id + "']";
-            setMenuCat(null);
-          };
           const sluitMenu = () => {
             setMenuOpen(false);
+            setMenuCat(null);
+            if (tegels) focusDoel.current = ".g6-bewijs-tegel";
+          };
+          const terug = () => {
+            if (tegels) {
+              sluitMenu();
+              return;
+            }
+            focusDoel.current = ".bewijs-cat[data-cat='" + open.id + "']";
             setMenuCat(null);
           };
           return /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "bewijs-kiezer", ref: menuRef, onKeyDown: (e) => {
             if (e.key === "Escape") {
               e.stopPropagation();
-              if (open && !enkel) terug();
+              if (open && (!enkel || tegels)) terug();
               else sluitMenu();
             }
           }, children: [
             /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "bewijs-kiezer-kop", children: [
-              open && !enkel ? /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("button", { type: "button", className: "bewijs-kiezer-terug", onClick: terug, "aria-label": "Terug naar de categorie\xEBn", children: [
+              open && tegels ? /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { className: "g6-kiezer-kop", children: [
+                /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("button", { type: "button", className: "bewijs-kiezer-terug g6-terug", onClick: terug, "aria-label": "Terug naar de soorten bewijs", children: [
+                  /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(G6Ic, { n: "terug", size: 17 }),
+                  " Terug"
+                ] }),
+                /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "bewijs-kiezer-titel", children: open.label })
+              ] }) : open && !enkel ? /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("button", { type: "button", className: "bewijs-kiezer-terug", onClick: terug, "aria-label": "Terug naar de categorie\xEBn", children: [
                 /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: "left", size: 15 }),
                 " ",
                 open.label
@@ -90363,7 +91082,7 @@ ${String(stapTekst).slice(0, 900)}` : ""
             open && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { className: "bewijs-vormen", role: "group", "aria-label": open.label, children: open.keuzes.map((v) => {
               const drager = dragerVan(v);
               return /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("button", { type: "button", className: "bewijs-vorm", onClick: () => kies2(v), children: [
-                /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "bewijs-vorm-icoon", "aria-hidden": "true", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(BewijsIcoon, { soort: drager === "meting" ? "tekst" : drager === "bevestiging" ? "check" : drager, size: 17 }) }),
+                /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "bewijs-vorm-icoon", "aria-hidden": "true", children: tegels ? /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(G6Ic, { n: { tekst: "bewerken", foto: "foto", video: "video", audio: "audio", bestand: "document", link: "link", meting: "project", bevestiging: "check" }[drager] || "document", size: 19 }) : /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(BewijsIcoon, { soort: drager === "meting" ? "tekst" : drager === "bevestiging" ? "check" : drager, size: 17 }) }),
                 /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { className: "bewijs-vorm-tekst", children: [
                   /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "bewijs-vorm-naam", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(LTplat, { tekst: v.label, tp }) }),
                   /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "bewijs-vorm-uitleg", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(LTplat, { tekst: v.uitleg, tp }) })
@@ -90376,10 +91095,11 @@ ${String(stapTekst).slice(0, 900)}` : ""
       ] }),
       modus && !alleenLezen && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "bewijs-paneel", children: [
         /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "bewijs-paneel-kop", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(BewijsIcoon, { soort: modus === "meting" ? "tekst" : modus === "bevestiging" ? "check" : modus, size: 17 }),
+          tegels ? /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(G6Ic, { n: { tekst: "bewerken", foto: "foto", video: "video", audio: "audio", bestand: "document", link: "link", meting: "project", bevestiging: "check" }[modus] || "document", size: 19 }) : /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(BewijsIcoon, { soort: modus === "meting" ? "tekst" : modus === "bevestiging" ? "check" : modus, size: 17 }),
           /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("b", { children: vorm && vorm.label || (BEWIJS_KEUZES.find((k) => k.soort === modus) || {}).label }),
           /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("button", { type: "button", className: "werk-dicht", "aria-label": "Sluiten", onClick: sluit, children: "\xD7" })
         ] }),
+        tegels && vorm && vorm.uitleg && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { className: "bewijs-vorm-uitleg bewijs-paneel-uitleg", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(LTplat, { tekst: vorm.uitleg, tp }) }),
         vorm && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("p", { className: "bewijs-vormuitleg", children: [
           /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(LT, { tekst: vorm.uitleg, tp }),
           vorm.meervoud ? " Bewaar er \xE9\xE9n; daarna kun je de volgende toevoegen." : ""
@@ -91040,6 +91760,46 @@ ${String(stapTekst).slice(0, 900)}` : ""
       }
       return n;
     });
+    const [reflNu, setReflNu] = (0, import_react3.useState)(() => {
+      const k = (antwoorden || []).findIndex((x) => x == null);
+      return k < 0 ? 0 : k;
+    });
+    const reflTimer = (0, import_react3.useRef)(null);
+    (0, import_react3.useEffect)(() => () => {
+      if (reflTimer.current) clearTimeout(reflTimer.current);
+    }, []);
+    (0, import_react3.useEffect)(() => {
+      if (typeof window === "undefined") return;
+      const opToets = (e) => {
+        if (e.defaultPrevented || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
+        if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
+        const t = e.target;
+        const tag = t && t.tagName || "";
+        if (/^(INPUT|TEXTAREA|SELECT)$/.test(tag) || t && t.isContentEditable) return;
+        if (document.querySelector('[role="dialog"]')) return;
+        if (t && t.closest && t.closest('[role="tablist"],[role="slider"],.g6-car')) return;
+        const k = document.querySelector('.uitd-pijl[aria-label="' + (e.key === "ArrowRight" ? "Volgende stap" : "Vorige stap") + '"]');
+        if (!k || k.disabled || getComputedStyle(k).visibility === "hidden") return;
+        e.preventDefault();
+        k.click();
+      };
+      window.addEventListener("keydown", opToets);
+      return () => window.removeEventListener("keydown", opToets);
+    }, []);
+    const kiesReflectie = (qi, waarde) => {
+      kiesAntwoord(qi, waarde);
+      if (reflTimer.current) clearTimeout(reflTimer.current);
+      reflTimer.current = setTimeout(() => {
+        setReflNu((cur) => {
+          if (cur !== qi) return cur;
+          for (let k = 1; k <= vragen.length; k++) {
+            const j = (qi + k) % vragen.length;
+            if (j !== qi && antwoorden[j] == null) return j;
+          }
+          return qi < vragen.length - 1 ? qi + 1 : qi;
+        });
+      }, 320);
+    };
     const overslaan = (k) => doeModus && !!(schermen[k] && DOE_OVERSLAAN[schermen[k].type]);
     const zichtbaarVan = (k) => {
       let v = Math.min(Math.max(k, 0), totaal - 1);
@@ -91467,7 +92227,7 @@ ${String(stapTekst).slice(0, 900)}` : ""
                           }
                         }
                       ),
-                      !begeleiderWeergave && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(
+                      !begeleiderWeergave && reedsAf && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(
                         BewijsBlok,
                         {
                           rec,
@@ -91505,7 +92265,7 @@ ${String(stapTekst).slice(0, 900)}` : ""
                             "Voeg je aanvulling toe bij je bewijs; die wordt automatisch meegestuurd."
                           ] })
                         ] });
-                      })() : /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { className: "muted", style: { marginTop: 14, fontSize: ".88rem" }, children: "Hierna doe je je eigen reflectie \u2014 \xE9\xE9n vraag per keer. Klik op Volgende." })
+                      })() : /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { className: "muted", style: { marginTop: 14, fontSize: ".88rem" }, "data-g6": "afronden-hierna", children: "Hierna doe je je eigen reflectie. Je werk voeg je daarna toe bij Jouw werk, op de inleverpagina." })
                     ] }),
                     huidig.type === "reflectie" && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "g6-refl", "data-g6": "reflectie", children: [
                       /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { style: { display: "flex", alignItems: "center", gap: 12, marginBottom: 8 }, children: [
@@ -91519,40 +92279,69 @@ ${String(stapTekst).slice(0, 900)}` : ""
                         /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "doe-stap-label", children: "Denk aan wat je net deed" }),
                         /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(LTplat, { tekst: doeOpdrachtZin(d, tprofUitd), tp: tprofUitd })
                       ] }),
-                      vragen.map((vraag2, qi) => /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "g6-refl-vraag", "data-g6-vraag": qi, children: [
-                        vraag2.leerdoel && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { style: { display: "inline-block", fontSize: ".68rem", fontWeight: 800, letterSpacing: ".04em", textTransform: "uppercase", color: "var(--accent-diep)", background: "var(--accent-zacht,#FBEFE6)", padding: "3px 9px", borderRadius: 999, marginBottom: 8 }, children: [
-                          "Doel ",
-                          vraag2.leerdoel
-                        ] }),
-                        /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("p", { style: { fontWeight: 700, fontSize: "1rem", margin: "0 0 12px", lineHeight: 1.45 }, children: [
-                          /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { className: "muted", style: { fontWeight: 700 }, children: [
-                            qi + 1,
-                            "/",
-                            vragen.length,
-                            " "
+                      (() => {
+                        const nu = Math.min(reflNu, Math.max(vragen.length - 1, 0));
+                        const klaarAantal = vragen.filter((_, q) => antwoorden[q] != null).length;
+                        return /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)(import_jsx_runtime3.Fragment, { children: [
+                          /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "g6-refl-nav", role: "tablist", "aria-label": "Reflectievragen", children: [
+                            vragen.map((_, qi) => /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(
+                              "button",
+                              {
+                                type: "button",
+                                role: "tab",
+                                "aria-selected": qi === nu,
+                                "data-g6-refl-tab": qi,
+                                className: "g6-refl-tab" + (qi === nu ? " is-nu" : "") + (antwoorden[qi] != null ? " is-klaar" : ""),
+                                "aria-label": "Vraag " + (qi + 1) + (antwoorden[qi] != null ? ", beantwoord" : ""),
+                                onClick: () => setReflNu(qi),
+                                children: antwoorden[qi] != null ? /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(G6Ic, { n: "check", size: 15 }) : qi + 1
+                              },
+                              qi
+                            )),
+                            /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "g6-refl-teller", "aria-live": "polite", children: klaarAantal === vragen.length ? "Alles beantwoord" : `${klaarAantal} van ${vragen.length} beantwoord` })
                           ] }),
-                          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(LT, { tekst: vraag2.v, tp: tprofUitd })
-                        ] }),
-                        vraag2.toelichting && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { className: "muted", style: { margin: "-6px 0 10px", fontSize: ".82rem", lineHeight: 1.45 }, children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(LT, { tekst: vraag2.toelichting, tp: tprofUitd }) }),
-                        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { style: { display: "grid", gap: 8 }, role: "radiogroup", "aria-label": "Vraag " + (qi + 1), children: vraag2.a.map((opt2, ai) => /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)(
-                          "button",
-                          {
-                            onClick: () => kiesAntwoord(qi, ai + 1),
-                            role: "radio",
-                            "aria-checked": antwoorden[qi] === ai + 1,
-                            className: `rubric-optie${antwoorden[qi] === ai + 1 ? " " + ["rv1", "rv2", "rv3", "rv4"][ai] : ""}`,
-                            children: [
-                              /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { style: { fontWeight: 700, marginRight: 8, opacity: 0.6 }, children: [
-                                ai + 1,
-                                "."
+                          vragen.map((vraag2, qi) => /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "g6-refl-vraag" + (qi === nu ? " is-nu" : ""), "data-g6-vraag": qi, role: "tabpanel", hidden: qi !== nu, style: qi !== nu ? { display: "none" } : void 0, children: [
+                            vraag2.leerdoel && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { className: "g6-refl-doel", children: [
+                              "Doel ",
+                              vraag2.leerdoel
+                            ] }),
+                            /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("p", { className: "g6-refl-v", children: [
+                              /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { className: "g6-refl-nr", children: [
+                                qi + 1,
+                                "/",
+                                vragen.length
                               ] }),
-                              /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(LTplat, { tekst: opt2, tp: tprofUitd }),
-                              antwoorden[qi] === ai + 1 && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { style: { float: "right", opacity: 0.8, display: "inline-flex" }, children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: "check", size: 14 }) })
-                            ]
-                          },
-                          ai
-                        )) })
-                      ] }, qi))
+                              " ",
+                              /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(LT, { tekst: vraag2.v, tp: tprofUitd })
+                            ] }),
+                            vraag2.toelichting && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { className: "muted g6-refl-toel", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(LT, { tekst: vraag2.toelichting, tp: tprofUitd }) }),
+                            /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { className: "g6-refl-opties", role: "radiogroup", "aria-label": "Vraag " + (qi + 1), children: vraag2.a.map((opt2, ai) => /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)(
+                              "button",
+                              {
+                                onClick: () => kiesReflectie(qi, ai + 1),
+                                role: "radio",
+                                "aria-checked": antwoorden[qi] === ai + 1,
+                                className: `rubric-optie${antwoorden[qi] === ai + 1 ? " " + ["rv1", "rv2", "rv3", "rv4"][ai] : ""}`,
+                                children: [
+                                  /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "g6-refl-optnr", "aria-hidden": "true", children: antwoorden[qi] === ai + 1 ? /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(G6Ic, { n: "check", size: 14 }) : ai + 1 }),
+                                  /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "g6-refl-opttekst", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(LTplat, { tekst: opt2, tp: tprofUitd }) })
+                                ]
+                              },
+                              ai
+                            )) })
+                          ] }, qi)),
+                          klaarAantal === vragen.length && vragen.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "g6-refl-klaar", role: "status", children: [
+                            /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { children: [
+                              /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(G6Ic, { n: "check", size: 16 }),
+                              " Alle vragen beantwoord."
+                            ] }),
+                            /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("button", { type: "button", className: "btn btn-accent g6-refl-verder", "data-g6": "refl-verder", onClick: () => ga(1), children: [
+                              "Verder naar inleveren ",
+                              /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(G6Ic, { n: "rechts", size: 18 })
+                            ] })
+                          ] })
+                        ] });
+                      })()
                     ] }),
                     huidig.type === "uitslag" && (() => {
                       const xpNu = (records || []).filter((r) => r && r.id !== rec.id).reduce((t, r) => t + (r.xp || 0), 0);
@@ -94652,10 +95441,13 @@ ${String(stapTekst).slice(0, 900)}` : ""
                 const Tegel = HubTegel;
                 return /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "profiel-hub", children: [
                   /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "g6-pr-grid", children: [
-                    /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("section", { className: "g6-kaart g6-pr-blok", "aria-labelledby": "g6-pr-omg", "data-g6": "pr-achtergrond", children: [
-                      /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("h2", { className: "g6-pr-h2", id: "g6-pr-omg", children: "Jouw achtergrond" }),
-                      /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { className: "g6-klein", style: { margin: "0 0 14px" }, children: "Je ziet hem onderaan elk scherm, bovenaan Mijn groeireis en in je persoonlijke PDF." }),
-                      /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(ProfielAchtergrond, { gebruiker, onProfiel })
+                    /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "g6-pr-links", children: [
+                      /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("section", { className: "g6-kaart g6-pr-blok", "aria-labelledby": "g6-pr-omg", "data-g6": "pr-achtergrond", children: [
+                        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("h2", { className: "g6-pr-h2", id: "g6-pr-omg", children: "Jouw achtergrond" }),
+                        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { className: "g6-klein", style: { margin: "0 0 14px" }, children: "Je ziet hem onderaan elk scherm, bovenaan Mijn groeireis en in je persoonlijke PDF." }),
+                        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(ProfielAchtergrond, { gebruiker, onProfiel })
+                      ] }),
+                      /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("section", { className: "g6-kaart g6-pr-medailles", "data-g6": "pr-medailles", "aria-label": "Medailles per uitdaging", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(AfgerondTegels, { variant: "rij", klaar, onOpen: (r2) => onOpen && onOpen(r2), onNieuw }) })
                     ] }),
                     /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("aside", { className: "g6-kaart g6-pr-blok", "aria-labelledby": "g6-pr-res", "data-g6": "pr-resultaten", children: [
                       /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("h2", { className: "g6-pr-h2", id: "g6-pr-res", children: "Resultaten" }),
@@ -94732,7 +95524,6 @@ ${String(stapTekst).slice(0, 900)}` : ""
                       /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: "chevron", size: 15 })
                     ] });
                   })(),
-                  /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(AfgerondTegels, { variant: "rij", klaar, onOpen: (r2) => onOpen && onOpen(r2), onNieuw }),
                   onBewaarDoel && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(
                     DoelenSectie,
                     {
@@ -95448,11 +96239,32 @@ ${String(stapTekst).slice(0, 900)}` : ""
   }
   var GROW_HERO_VARIANTEN = ["beweging", "ritme", "expressie"];
   var ROUTE_FOTO = { topsport: 0, groei: 1, talent: 2 };
+  function useCarToetsen(draai) {
+    const ref = (0, import_react3.useRef)(draai);
+    ref.current = draai;
+    (0, import_react3.useEffect)(() => {
+      if (typeof window === "undefined") return;
+      const opToets = (e) => {
+        if (e.defaultPrevented || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
+        if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
+        const t = e.target;
+        const tag = t && t.tagName || "";
+        if (/^(INPUT|TEXTAREA|SELECT)$/.test(tag) || t && t.isContentEditable) return;
+        if (t && t.closest && t.closest('.g6-car,[role="tablist"],[role="radiogroup"],[role="slider"]')) return;
+        if (document.querySelector('[role="dialog"]')) return;
+        e.preventDefault();
+        ref.current(e.key === "ArrowRight" ? 1 : -1);
+      };
+      window.addEventListener("keydown", opToets);
+      return () => window.removeEventListener("keydown", opToets);
+    }, []);
+  }
   function ThemaCarrousel({ themas, startKey, renderKaart, label = "Thema's" }) {
     const n = themas.length;
     const [voor, setVoor] = (0, import_react3.useState)(Math.max(0, themas.findIndex((t) => t.key === startKey)));
     const veeg = (0, import_react3.useRef)(null);
     const draai = (stap) => setVoor((v) => (v + stap + n) % n);
+    useCarToetsen(draai);
     const plaats = (i) => {
       let d = (i - voor + n) % n;
       if (d > n / 2) d -= n;
@@ -95526,6 +96338,7 @@ ${String(stapTekst).slice(0, 900)}` : ""
     const [voor, setVoor] = (0, import_react3.useState)(start);
     const veeg = (0, import_react3.useRef)(null);
     const draai = (stap) => setVoor((v) => (v + stap + n) % n);
+    useCarToetsen(draai);
     const plaats = (i) => {
       let d = (i - voor + n) % n;
       if (d > n / 2) d -= n;
@@ -102096,7 +102909,7 @@ ${String(stapTekst).slice(0, 900)}` : ""
       /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { className: "wvb-raster studio-wvb", children: filt.slice(0, 60).map((w) => {
         const aan = gekozen.includes(w.naam);
         return /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("button", { type: "button", className: "wvb-kaart" + (aan ? " is-aan" : ""), "aria-pressed": aan ? "true" : "false", onClick: () => onKies(w.naam), children: [
-          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "wvb-icoon", "aria-hidden": "true", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: WERKVORM_CAT_ICOON[w.categorie] || "spark", size: 18 }) }),
+          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "wvb-icoon", "aria-hidden": "true", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(G6Ic, { n: WV_G6[w.categorie] || "verras", size: 20 }) }),
           /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { className: "wvb-kaart-tekst", children: [
             /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "wvb-kaart-naam", children: w.naam }),
             /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "wvb-kaart-uitleg", children: w.beschrijving }),
@@ -108921,7 +109734,7 @@ KRITIEK \u2014 GEEN AANNAMES: vul een onderdeel UITSLUITEND wanneer de antwoorde
           /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { className: "wvb-sub", children: "Vind een passende werkvorm voor je leerlingen." })
         ] }),
         /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("label", { className: "wvb-zoek", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: "search", size: 16 }),
+          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(G6Ic, { n: "zoek", size: 18 }),
           /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("input", { value: q, onChange: (e) => setQ(e.target.value), placeholder: "Zoek een werkvorm\u2026", "aria-label": "Zoek een werkvorm" }),
           q && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("button", { type: "button", className: "wvb-zoek-wis", "aria-label": "Zoekterm wissen", onClick: () => setQ(""), children: "\xD7" })
         ] })
@@ -108939,7 +109752,7 @@ KRITIEK \u2014 GEEN AANNAMES: vul een onderdeel UITSLUITEND wanneer de antwoorde
       ] }),
       open && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "wvb-detail", ref: detailRef, tabIndex: -1, role: "region", "aria-label": "Werkvorm " + open.naam, children: [
         /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "wvb-detail-kop", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "wvb-icoon", "aria-hidden": "true", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: WERKVORM_CAT_ICOON[open.categorie] || "spark", size: 20 }) }),
+          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "wvb-icoon", "aria-hidden": "true", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(G6Ic, { n: WV_G6[open.categorie] || "verras", size: 22 }) }),
           /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { style: { flex: 1, minWidth: 0 }, children: [
             /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("h4", { className: "wvb-detail-titel", children: open.naam }),
             /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "wvb-detail-meta", children: open.meta.label })
@@ -108991,7 +109804,7 @@ KRITIEK \u2014 GEEN AANNAMES: vul een onderdeel UITSLUITEND wanneer de antwoorde
       /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { className: "wvb-raster", children: filt.map((w) => {
         const aan = openW === w.naam;
         return /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("button", { type: "button", className: "wvb-kaart" + (aan ? " is-aan" : ""), "aria-expanded": aan ? "true" : "false", onClick: () => setOpenW(aan ? null : w.naam), children: [
-          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "wvb-icoon", "aria-hidden": "true", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: WERKVORM_CAT_ICOON[w.categorie] || "spark", size: 18 }) }),
+          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "wvb-icoon", "aria-hidden": "true", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(G6Ic, { n: WV_G6[w.categorie] || "verras", size: 20 }) }),
           /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { className: "wvb-kaart-tekst", children: [
             /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "wvb-kaart-naam", children: w.naam }),
             /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "wvb-kaart-uitleg", children: w.beschrijving }),
@@ -109001,7 +109814,7 @@ KRITIEK \u2014 GEEN AANNAMES: vul een onderdeel UITSLUITEND wanneer de antwoorde
               /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "sjb-niveaus", "aria-label": "Niveaus: " + w.niveaus.join(", "), children: w.niveaus.map((x) => /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(MedalBadge, { tier: x, size: 12 }, x)) })
             ] })
           ] }),
-          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "wvb-kaart-pijl", "aria-hidden": "true", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: "chevron", size: 15 }) })
+          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "wvb-kaart-pijl", "aria-hidden": "true", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(G6Ic, { n: "pijl", size: 17 }) })
         ] }, w.naam);
       }) })
     ] });
@@ -109042,7 +109855,7 @@ KRITIEK \u2014 GEEN AANNAMES: vul een onderdeel UITSLUITEND wanneer de antwoorde
           ] })
         ] }),
         /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("label", { className: "wvb-zoek", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: "search", size: 16 }),
+          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(G6Ic, { n: "zoek", size: 18 }),
           /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("input", { value: q, onChange: (e) => setQ(e.target.value), placeholder: "Zoek een sjabloon\u2026", "aria-label": "Zoek een sjabloon" }),
           q && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("button", { type: "button", className: "wvb-zoek-wis", "aria-label": "Zoekterm wissen", onClick: () => setQ(""), children: "\xD7" })
         ] })
@@ -109079,7 +109892,7 @@ KRITIEK \u2014 GEEN AANNAMES: vul een onderdeel UITSLUITEND wanneer de antwoorde
       ] }),
       open && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "wvb-detail sjb-detail", ref: detailRef, tabIndex: -1, role: "region", "aria-label": "Sjabloon " + open.naam, children: [
         /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "wvb-detail-kop", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "wvb-icoon", "aria-hidden": "true", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: WERKVORM_CAT_ICOON[open.categorie] || "spark", size: 20 }) }),
+          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "wvb-icoon", "aria-hidden": "true", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(G6Ic, { n: WV_G6[open.categorie] || "verras", size: 22 }) }),
           /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { style: { flex: 1, minWidth: 0 }, children: [
             /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("h4", { className: "wvb-detail-titel", children: open.naam }),
             /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "wvb-detail-meta", children: catLabel(open.categorie) })
@@ -109133,7 +109946,7 @@ KRITIEK \u2014 GEEN AANNAMES: vul een onderdeel UITSLUITEND wanneer de antwoorde
       /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { className: "wvb-raster sjb-raster", children: filt.map((s5) => {
         const aan = openS === s5.key;
         return /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("button", { type: "button", className: "wvb-kaart sjb-kaart" + (aan ? " is-aan" : ""), "aria-expanded": aan ? "true" : "false", onClick: () => setOpenS(aan ? null : s5.key), children: [
-          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "wvb-icoon", "aria-hidden": "true", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: WERKVORM_CAT_ICOON[s5.categorie] || "spark", size: 18 }) }),
+          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "wvb-icoon", "aria-hidden": "true", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(G6Ic, { n: WV_G6[s5.categorie] || "verras", size: 20 }) }),
           /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { className: "wvb-kaart-tekst", children: [
             /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "wvb-kaart-naam", children: s5.naam }),
             /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "wvb-kaart-uitleg", children: doelZin(s5) }),
@@ -109142,7 +109955,7 @@ KRITIEK \u2014 GEEN AANNAMES: vul een onderdeel UITSLUITEND wanneer de antwoorde
               /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "sjb-cat", children: catLabel(s5.categorie) })
             ] })
           ] }),
-          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "wvb-kaart-pijl", "aria-hidden": "true", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: "chevron", size: 15 }) })
+          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "wvb-kaart-pijl", "aria-hidden": "true", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(G6Ic, { n: "pijl", size: 17 }) })
         ] }, s5.key);
       }) })
     ] });
