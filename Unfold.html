@@ -66445,6 +66445,7 @@ main:has(.g6-uitd-grid){max-width:1180px!important}
    zodat er naast de kaart ruimte is voor de tegel. Alleen plaatsing; de inhoud is gelijk. */
 @media(min-width:1100px){
  .g6-uitd-grid:has(.doe[data-doe="kaart"]){--g6-bw:min(calc(100vw - 48px),calc(100% + 340px));width:var(--g6-bw);max-width:none;margin-left:max(calc((100% - var(--g6-bw)) / 2 - 150px),calc(24px - (100vw - 100%) / 2))}
+
  .g6-uitd-grid .doe{grid-template-columns:minmax(0,clamp(260px,33%,360px)) minmax(0,1fr);column-gap:24px;row-gap:14px;align-items:center}
  .g6-uitd-grid .doe > .doe-strook{grid-column:1;grid-row:1}
  .g6-uitd-grid .doe > .doe-kop{grid-column:2;grid-row:1;gap:12px}
@@ -66456,6 +66457,11 @@ main:has(.g6-uitd-grid){max-width:1180px!important}
  .g6-uitd-grid .doe-stappen{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
  .g6-uitd-grid .doe-meer{grid-column:1/-1}
  .g6-uitd-grid .doe-rij{min-height:44px;padding:8px 14px;font-size:.95rem}
+}
+/* v116.6 (JB 17-12): op een breed scherm staat de uitdagingkaart in het midden van het scherm en de tegel 'Jouw uitdaging' rechts daarvan
+   (scherm in drie vlakken). Smaller dan 1640 px past dat niet naast elkaar: dan geldt de indeling hierboven. */
+@media(min-width:1640px){
+ .g6-uitd-grid:has(.doe[data-doe="kaart"]){--g6-kw:min(1080px,calc(100vw - 740px));width:calc(var(--g6-kw) + 342px);margin-left:calc((100% - var(--g6-kw)) / 2)}
 }
 @media(min-width:1100px) and (max-height:900px){
  .g6-uitd-grid .doe-strook .studio-beeld.is-doe-strook{height:140px}
@@ -66543,6 +66549,17 @@ main:has(.g6-uitd-grid){max-width:1180px!important}
 .g6-tl .pf2-tt-tekst{display:flex;flex-direction:column;gap:4px;padding:12px 14px 14px;min-width:0}
 .g6-tl .pf2-kaart-titel{font-weight:700;font-size:1rem;line-height:1.3;color:#1C1B19;white-space:normal!important;overflow:hidden!important;text-overflow:clip!important;display:-webkit-box!important;-webkit-line-clamp:2!important;-webkit-box-orient:vertical;max-height:none}
 .g6-tl .pf2-kaart-sub{font-size:.86rem;color:#6B6A66;white-space:normal}
+/* v116.6: mentorportfolio (pf2-themategel) en Recent werk (lp-werk) als lint */
+.lp-kolommen > *,.lp-kolom-links > *,.lp-recent,.lp-recent .g6-tl,.pf5-themas .g6-tl{min-width:0;max-width:100%}
+.g6-tl .pf2-themategels .pf2-themategel{flex:0 0 clamp(210px,22vw,250px);scroll-snap-align:start;display:flex!important;flex-direction:column;align-items:stretch;gap:0;padding:0!important;border-radius:20px!important;overflow:hidden;background:#fff;border:0!important;box-shadow:0 14px 30px -24px rgba(40,30,20,.32),0 0 0 1px rgba(28,27,25,.07);text-align:left;min-height:0}
+.g6-tl .pf2-themategels .pf2-themategel .pf2-thema-foto{display:block;width:100%!important;height:118px!important;border-radius:0!important;margin:0}
+.g6-tl .pf2-themategels .pf2-themategel .pf2-thema-foto img{width:100%;height:100%;object-fit:cover;display:block}
+.g6-tl .pf2-themategels .pf2-themategel{padding-bottom:14px!important}
+.g6-tl .pf2-themategels .pf2-themategel > :not(.pf2-thema-foto):not(:last-child){padding:12px 14px 6px 14px!important;margin:0}
+.g6-tl .pf2-themategels .pf2-themategel > :last-child:not(.pf2-thema-foto){align-self:flex-start;margin:0 14px}
+.g6-tl .pf2-themategels .pf2-themategel .pf2-tt-pijl{display:none}
+.g6-tl .lp-werklijst.g6-tl-baan,.lp-recent .g6-tl .lp-werklijst.g6-tl-baan{display:flex!important;gap:12px;overflow-x:auto!important;overflow-y:hidden;grid-template-columns:none!important;padding:2px 2px 12px}
+.g6-tl .lp-werklijst.g6-tl-baan .lp-werk{flex:0 0 clamp(200px,24vw,230px);scroll-snap-align:start}
 .g6-tl .pf4-tt-voet{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:2px}
 .g6-tl .pf2-tt-pijl{position:absolute;top:10px;right:10px;width:30px;height:30px;border-radius:999px;background:rgba(255,255,255,.92);display:grid;place-items:center;color:var(--accent-diep);box-shadow:0 4px 10px -6px rgba(0,0,0,.4)}
 .g6-tl-pijl{position:absolute;top:calc(50% - 26px);z-index:2;width:40px;height:40px;border-radius:999px;border:0;background:#fff;color:var(--accent-diep);display:grid;place-items:center;cursor:pointer;box-shadow:0 8px 18px -10px rgba(40,30,20,.45),0 0 0 1px rgba(28,27,25,.08)}
@@ -66624,6 +66641,26 @@ main:has(.g6-uitd-grid){max-width:1180px!important}
 .g6-lp-med{display:flex;gap:12px;flex-wrap:wrap}
 .g6-lp-sub{font-size:.8rem;color:var(--inkt-zacht)}
 .g6-lp .lp-tabs{margin-top:0}
+/* v116.6 (JB 17-12): de achtergrond van de leerling precies zoals in Mijn profiel \u2014 geen vervaging (mask), geen donkere laag, zelfde uitsnede */
+.g6-lp-band .ll-kopvorm::after{display:none!important}
+.g6-lp-band .ll-kopvorm .pf3-omg,.pf5 .pf5-kop.heeft-omg .pf3-omg{position:absolute;inset:0;width:auto!important;opacity:1!important;display:block;-webkit-mask-image:none!important;mask-image:none!important}
+.g6-lp-band .ll-kopvorm .pf3-omg img{transform:none!important;object-position:50% 85%!important;filter:none!important}
+.pf5 .pf5-kop.heeft-omg .pf3-omg img{filter:none!important}
+/* het groeiportfolio (mentor/ouder): dezelfde band over de volle breedte, de tekst in witte vlakken erop */
+.pf5 .pf5-kop.heeft-omg{position:relative;isolation:isolate;margin-inline:calc(50% - 50vw);padding:12px calc(50vw - 50% + 0px) 14px;min-height:184px;gap:8px;overflow:hidden;border-bottom:1px solid var(--lijn);align-content:space-between}
+.pf5 .pf5-kop.heeft-omg::after,.pf5 .pf5-kop.heeft-omg::before{display:none!important}
+html:has(.pf5 .pf5-kop.heeft-omg){overflow-x:clip}
+.pf2.pf5:has(> .pf5-kop.heeft-omg:first-child){padding-top:0}
+.pf5 .pf5-kop.heeft-omg .pf2-kruimels{background:rgba(255,255,255,.94);border-radius:999px;padding:6px 14px;box-shadow:0 6px 18px -12px rgba(28,27,25,.45)}
+.pf5 .pf5-kop.heeft-omg .pf5-kop-inhoud{justify-self:start;max-width:min(640px,100%);background:rgba(255,255,255,.94);border-radius:20px;padding:12px 18px;box-shadow:0 14px 30px -22px rgba(28,27,25,.45)}
+@media(max-width:760px){ .pf5 .pf5-kop.heeft-omg{padding-inline:16px} }
+/* v116.6 (JB 17-12): de gekozen achtergrond van de leerling loopt bij de mentor over de volle schermbreedte, net als in Mijn profiel;
+   de knoppen en de naampil blijven op de inhoudslijn */
+@media(min-width:761px){
+ .g6-lp-band{margin-inline:calc(50% - 50vw);padding-inline:calc(50vw - 50% + 16px);border-radius:0;box-shadow:none;border-bottom:1px solid var(--lijn);min-height:190px;margin-top:0}
+ .in:has(> * > .lp > .g6-lp-band:first-child),.in:has(> .section-inhoud > .lp > .g6-lp-band){padding-top:0!important}
+ html:has(.g6-lp-band){overflow-x:clip}
+}
 @media(max-width:760px){
   .g6-lp-band{min-height:0;padding:12px}
   .g6-lp-band .lp-wissel{flex-direction:column;align-items:stretch;gap:8px}
@@ -66905,6 +66942,142 @@ main:has(.g6-sb){max-width:1180px!important}
 /* themakeuze: de carrousel krijgt de volle breedte */
 main:has(.g6-car-themas){max-width:1180px!important}
 main:has(.g6-pj-raster){max-width:1180px!important}
+/* \u2550\u2550\u2550 v116.6 (JB 17-12): beoordelen door de (vak)docent \u2014 compact, in de nieuwe stijl, met weinig klikken \u2550\u2550\u2550
+   Volgorde blijft opdracht \u2192 bewijs \u2192 rubric \u2192 opslaan. De opdracht is een rustige kaart, het bewijs toont kleine voorbeelden,
+   de rubric is per criterium \xE9\xE9n rij met vier knoppen (Beginnend \xB7 Ontwikkelend \xB7 Bekwaam \xB7 Sterk), met 'Alles in \xE9\xE9n klik'
+   erboven, en de knoppen om op te slaan blijven onderaan in beeld. Gegevens en opslag zijn ongewijzigd. */
+.ll-werk:has(> .rubric-formulier){display:grid;gap:12px}
+.ll-werk .wd-opdracht{border-radius:18px;background:#fff;border:1px solid rgba(28,27,25,.08);padding:14px 18px;box-shadow:none}
+.ll-werk .wd-opdracht .ma-context-kop{font-size:.74rem;letter-spacing:.08em;text-transform:uppercase;color:var(--inkt-zacht);margin:0 0 6px}
+.ll-werk .wd-opdracht .wd-tekst{font-size:.95rem;margin:0 0 6px}
+.ll-werk .wd-opdracht .ma-context-lijst{margin:4px 0 6px;padding-left:18px;font-size:.9rem}
+.ll-werk .wd-opdracht [data-wd="gevraagd-bewijs"]{display:block;padding:6px 12px;border-radius:12px;background:var(--accent-zacht);font-size:.88rem;margin:4px 0 0}
+.ll-werk:has(> .rubric-formulier) .bewijs-overzicht img,.ll-werk:has(> .rubric-formulier) .bewijs-regel img{max-height:200px;width:auto;max-width:100%;object-fit:contain;border-radius:12px}
+.ll-werk:has(> .rubric-formulier) .bewijs-regel{border-radius:16px}
+.ll-werk .rubric-formulier{margin-top:0;border-radius:20px;background:#fff;border:1px solid rgba(28,27,25,.08);padding:18px 20px 0;gap:14px;box-shadow:0 16px 36px -32px rgba(40,30,20,.4)}
+.ll-werk .rubric-formulier-icoon{border-radius:12px}
+.ll-werk .rubric-formulier-titel{font-size:1.2rem;font-weight:700}
+.ll-werk .rubric-formulier .ma-context{display:grid;gap:8px;padding:12px 14px;border-radius:16px;background:var(--tegel-licht);border:0}
+.ll-werk .rubric-formulier .ma-context-regel{font-size:.84rem;margin:0}
+.ll-werk .rubric-formulier .ma-context-blok{margin:0}
+.ll-werk .rubric-formulier .ma-context-kop{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--inkt-zacht);margin:0 0 4px}
+.ll-werk .rubric-formulier .ma-context-lijst{margin:0;padding-left:16px;font-size:.86rem;line-height:1.45}
+.ll-werk .rubric-formulier .ma-ref{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;padding:8px 14px;border-radius:12px;border:0;background:var(--tegel-licht)}
+.ll-werk .rubric-formulier .ma-ref-uitleg{font-size:.78rem}
+.rubric-snel{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.rubric-snel-tekst{font-size:.84rem;font-weight:600;color:var(--inkt-zacht);margin-right:4px}
+.rubric-snel-knop{appearance:none;border:1px solid rgba(28,27,25,.12);background:#fff;border-radius:999px;padding:6px 12px;font:inherit;font-size:.82rem;font-weight:600;color:var(--inkt);cursor:pointer}
+.rubric-snel-knop:hover{background:var(--accent-zacht);border-color:var(--accent-rand)}
+/* de matrix: per criterium \xE9\xE9n kaartrij met vier knoppen */
+.ll-werk .rubric-matrix{gap:8px}
+.ll-werk .rubric-kopregel{display:none!important}
+.ll-werk .rubric-crit > .rubric-rij{grid-template-columns:minmax(0,1fr) minmax(0,auto)!important;gap:10px;min-height:52px;padding:6px 6px 6px 10px;border-radius:14px;background:#fff;border:1px solid rgba(28,27,25,.08)}
+.ll-werk .rubric-crit.is-open > .rubric-rij{border-radius:14px 14px 0 0}
+.ll-werk .rubric-keuzes{display:inline-flex!important;gap:4px;padding:3px;border-radius:12px;background:var(--tegel-licht);justify-self:end}
+.ll-werk .rubric-bol-wrap{min-height:38px;padding:0 12px;border-radius:9px;background:transparent!important}
+.ll-werk .rubric-bol-wrap .rubric-bol{display:none}
+.ll-werk .rubric-bol-wrap .rubric-bol-label{display:inline!important;font-size:.84rem;font-weight:600;color:var(--inkt-zacht)}
+.ll-werk .rubric-bol-wrap:hover{background:#fff!important}
+.ll-werk .rubric-bol-wrap:has(input:focus-visible){outline:3px solid var(--accent-diep);outline-offset:1px}
+.ll-werk .rubric-bol-wrap.is-doelkolom .rubric-bol-label::after{content:" \xB7 doel";font-weight:500;opacity:.75}
+.ll-werk .rubric-bol-wrap.is-gekozen.rubric-kol-0{background:#EEEAE4!important}.ll-werk .rubric-bol-wrap.is-gekozen.rubric-kol-0 .rubric-bol-label{color:#5C554B}
+.ll-werk .rubric-bol-wrap.is-gekozen.rubric-kol-1{background:#E4EDF8!important}.ll-werk .rubric-bol-wrap.is-gekozen.rubric-kol-1 .rubric-bol-label{color:#2E5E9E}
+.ll-werk .rubric-bol-wrap.is-gekozen.rubric-kol-2{background:#E4EDE4!important}.ll-werk .rubric-bol-wrap.is-gekozen.rubric-kol-2 .rubric-bol-label{color:#3F6B45}
+.ll-werk .rubric-bol-wrap.is-gekozen.rubric-kol-3{background:#3F6B45!important}.ll-werk .rubric-bol-wrap.is-gekozen.rubric-kol-3 .rubric-bol-label{color:#fff}
+.ll-werk .rubric-bol-wrap.is-gekozen{box-shadow:0 4px 12px -8px rgba(0,0,0,.35)}
+.ll-werk .rubric-crit-tekst{font-size:.95rem;font-weight:620}
+.ll-werk .rubric-opmerking{border-radius:14px;padding:10px 12px 12px}
+.ll-werk .rubric-acties{position:sticky;bottom:0;z-index:3;margin:0 -20px;padding:12px 20px;background:rgba(255,255,255,.97);border-top:1px solid rgba(28,27,25,.08);border-radius:0 0 20px 20px}
+.ll-werk .rubric-acties .admin-btn-sec,.ll-werk .rubric-acties .btn{border-radius:999px}
+/* \u2500\u2500 pop-up 'Beoordelen' (v116.6, JB 17-12): links het lint met kaarten (swipen), rechts de rubric \u2500\u2500 */
+.bf-lint.is-plat{display:contents}
+.ll-werk.is-beoordelen{position:fixed;inset:118px max(2vw,calc((100vw - 1400px) / 2)) 2vh;z-index:5000;margin:0;padding:0;background:#F4F3EF;border-radius:24px;
+  display:grid!important;grid-template-columns:minmax(0,1fr) minmax(400px,540px);grid-template-rows:auto minmax(0,1fr);grid-template-areas:"kop kop" "lint form";gap:0!important;overflow:hidden;
+  box-shadow:0 0 0 100vmax rgba(28,27,25,.48),0 40px 90px -40px rgba(0,0,0,.6)}
+html:has(.ll-werk.is-beoordelen){overflow:hidden}
+:has(> * .ll-werk.is-beoordelen),:has(> .ll-werk.is-beoordelen){transform:none!important;filter:none!important;contain:none!important;animation:none!important;backdrop-filter:none!important}
+.ll-werk.is-beoordelen > .ll-werk-kop{grid-area:kop;padding:16px 22px;background:#fff;border-bottom:1px solid rgba(28,27,25,.08);margin:0}
+.ll-werk.is-beoordelen > .ll-werk-kop b{font-size:1.05rem!important}
+.ll-werk.is-beoordelen > .bf-lint{grid-area:lint;display:flex;gap:14px;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;padding:18px 20px;align-items:stretch;min-height:0;overscroll-behavior-x:contain}
+.ll-werk.is-beoordelen .bf-kaart{flex:0 0 min(400px,86%);scroll-snap-align:start;background:#fff;border-radius:18px;border:1px solid rgba(28,27,25,.08);padding:14px 16px;overflow:auto;min-height:0;max-height:100%;display:flex;flex-direction:column;gap:8px}
+.ll-werk.is-beoordelen .bf-kaart-kop{display:inline-flex;align-items:center;gap:7px;font-size:.74rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-diep)}
+.ll-werk.is-beoordelen .bf-kaart .wd-opdracht{border:0;padding:0;border-radius:0}
+.ll-werk.is-beoordelen .bf-kaart .wd-opdracht > .ma-context-kop{display:none}
+.ll-werk.is-beoordelen .bf-kaart .ma-context{background:none;padding:0}
+.ll-werk.is-beoordelen .bf-kaart .bewijs-overzicht,.ll-werk.is-beoordelen .bf-kaart [class*="bewijs-overzicht"]{margin:0;border:0;padding:0;background:none}
+.ll-werk.is-beoordelen .bf-kaart img{max-height:220px;width:auto;max-width:100%;object-fit:contain;border-radius:12px}
+.ll-werk.is-beoordelen > .rubric-formulier{grid-area:form;margin:0!important;border-radius:0;border:0;border-left:1px solid rgba(28,27,25,.08);overflow-y:auto;min-height:0;box-shadow:none;padding:18px 20px 0;align-content:start}
+.ll-werk.is-beoordelen .rubric-crit > .rubric-rij{grid-template-columns:minmax(0,1fr)!important}
+.ll-werk.is-beoordelen .rubric-keuzes{justify-self:stretch;display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))}
+.ll-werk.is-beoordelen .rubric-bol-wrap{padding:0 4px}
+.ll-werk.is-beoordelen .rubric-bol-wrap .rubric-bol-label{font-size:.8rem}
+.ll-werk.is-beoordelen .rubric-acties{margin:0 -20px}
+.ll-werk.is-beoordelen > .rubric-formulier{scroll-padding-bottom:110px;scroll-padding-top:12px}
+.ll-werk.is-beoordelen > .ll-werk-kop{display:flex;align-items:center;gap:12px}
+.ll-werk.is-beoordelen .bf-terug{order:-1;margin-right:4px;display:inline-flex;align-items:center;gap:6px;background:var(--tegel-licht);border-radius:999px;padding:0 14px 0 10px;min-height:38px;border:0;font:inherit;font-weight:600;font-size:.9rem;color:var(--inkt);cursor:pointer}
+.ll-werk.is-beoordelen .rubric-acties{flex-wrap:nowrap;gap:6px}
+.ll-werk.is-beoordelen .rubric-acties .ma-vervolg{display:flex;gap:6px;flex-wrap:nowrap}
+.ll-werk.is-beoordelen .rubric-acties .admin-btn-sec,.ll-werk.is-beoordelen .rubric-acties .btn{padding:.55rem .85rem;font-size:.86rem;white-space:nowrap;min-height:40px}
+.ll-werk.is-beoordelen .rubric-crit > .rubric-rij{padding:4px 4px 4px 10px;min-height:0;row-gap:2px}
+.ll-werk.is-beoordelen .rubric-matrix{gap:6px}
+.ll-werk.is-beoordelen .rubric-bol-wrap{min-height:40px}
+.ll-werk.is-beoordelen .bf-kaart{flex-basis:min(360px,86%)}
+@media(max-width:900px){
+ .ll-werk.is-beoordelen{inset:0;border-radius:0;display:block!important;overflow-y:auto}
+ .ll-werk.is-beoordelen > .bf-lint{max-height:none;padding:14px}
+ .ll-werk.is-beoordelen .bf-kaart{max-height:60vh}
+ .ll-werk.is-beoordelen > .rubric-formulier{border-left:0;overflow:visible}
+}
+@media(max-width:900px){ .ll-werk .rubric-crit > .rubric-rij{grid-template-columns:minmax(0,1fr)!important} .ll-werk .rubric-keuzes{justify-self:stretch;display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))} .ll-werk .rubric-bol-wrap{padding:0 4px} .ll-werk .rubric-bol-wrap .rubric-bol-label{font-size:.76rem} }
+/* \u2550\u2550\u2550 v116.6 (JB 17-12): mentor \u203A leerling \u203A Overzicht \u2014 Recent werk en Ontwikkeling in de nieuwe stijl \u2550\u2550\u2550
+   Recent werk als fototegels naast elkaar; Ontwikkeling als vier tegels (2\xD72) met icoon, status en balk. Zelfde knoppen en gegevens. */
+.lp-menu-lijst.is-zwevend{font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;min-width:250px;border-radius:14px;padding:6px;box-shadow:0 18px 40px -18px rgba(28,27,25,.4)}
+.lp-menu-lijst.is-zwevend button{font-size:.92rem;padding:11px 12px;border-radius:10px}
+.lp-kolom-links .lp-blok{border-radius:20px;padding:20px 22px 20px;box-shadow:0 14px 34px -30px rgba(40,30,20,.35)}
+.lp-kolom-links .lp-sectiekop{margin-top:0}
+.lp-kolom-links .lp-sectie{font-size:1.18rem;font-weight:700;letter-spacing:-.015em}
+.lp-kolom-links .lp-blok + .lp-blok{margin-top:18px}
+.lp-recent .lp-werklijst{background:none;border:0;border-radius:0;overflow:visible;display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px}
+/* JB 17-12: Recent werk niet in een tegel \u2014 het lint staat los op de achtergrond, met ruimte tussen de kaarten */
+.lp-kolom-links .lp-blok.lp-recent{background:none!important;border:0!important;box-shadow:none!important;padding:0!important;border-radius:0!important}
+.lp-recent .lp-sectiekop{padding:0 2px}
+.lp-recent .g6-tl .lp-werklijst.g6-tl-baan{gap:18px!important;padding:4px 2px 16px!important}
+.lp-recent .lp-werk{box-shadow:0 14px 30px -24px rgba(40,30,20,.32)}
+.lp-recent .lp-werk{display:flex!important;flex-direction:column;align-items:stretch!important;gap:0!important;padding:0!important;border:1px solid rgba(28,27,25,.08)!important;border-radius:16px;overflow:hidden;background:#fff;position:relative;text-align:left;transition:box-shadow .15s ease,transform .15s ease}
+.lp-recent .lp-werk + .lp-werk{border-top:1px solid rgba(28,27,25,.08)!important}
+.lp-recent .lp-werk:hover{background:#fff;box-shadow:0 14px 28px -20px rgba(40,30,20,.45);transform:translateY(-1px)}
+.lp-recent .lp-werk-beeld,.lp-recent .lp-werk-beeld.is-foto{width:100%!important;height:96px!important;border-radius:0!important;flex:0 0 auto;display:grid;place-items:center;background:var(--tegel)}
+.lp-recent .lp-werk-tekst{padding:10px 12px 12px}
+.lp-recent .lp-werk-titel{font-size:.98rem;font-weight:650;white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;line-height:1.3}
+.lp-recent .lp-werk-meta{font-size:.78rem;margin-top:4px;line-height:1.35}
+.lp-recent .lp-werk-status{position:absolute;top:8px;right:8px;background:rgba(255,255,255,.94);box-shadow:0 4px 12px -8px rgba(0,0,0,.4)}
+.lp-recent .lp-werk-status.is-wacht{background:var(--accent-zacht)}
+.lp-recent .lp-werk-status.is-beoordeeld{background:var(--salie-zacht)}
+.lp-recent .lp-werk .lp-pijl{display:none}
+.lp-ontwikkeling .lp-pijlerlijst{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.lp-ontwikkeling .lp-pijlerrij{display:grid!important;grid-template-columns:auto minmax(0,1fr) auto!important;grid-template-areas:"ico naam pijl" "ico status pijl" "balk balk balk";column-gap:12px;row-gap:2px;align-items:center;padding:14px 14px 14px!important;border-radius:16px!important;background:#fff!important;border:1px solid rgba(28,27,25,.08)!important}
+.lp-ontwikkeling .lp-pijlerrij:hover{box-shadow:0 12px 26px -20px rgba(40,30,20,.45)}
+.lp-ontwikkeling .lp-pijlerrij-icoon{grid-area:ico;width:40px;height:40px;border-radius:12px;background:var(--salie-zacht);display:grid!important;place-items:center}
+.lp-ontwikkeling .lp-pijlerrij-naam{grid-area:naam;font-size:1rem;font-weight:650}
+.lp-ontwikkeling .lp-pijlerrij-status{grid-area:status;font-size:.8rem;white-space:normal}
+.lp-ontwikkeling .lp-pijlerrij-balk{grid-area:balk;margin-top:10px;height:6px}
+.lp-ontwikkeling .lp-pijlerrij .lp-pijl{grid-area:pijl}
+@media(max-width:640px){ .lp-ontwikkeling .lp-pijlerlijst{grid-template-columns:minmax(0,1fr)} }
+/* v116.6 (JB 17-12): bewijs per projectfase \u2014 compacte rij met iconen; kiezen en toevoegen gebeurt in een pop-up, zodat de pagina op \xE9\xE9n scherm blijft */
+.g6-pj-bewijs{margin:2px 0 4px}
+.g6-pj-bewijs .g6-bewijs-vraag{font-size:.92rem;font-weight:650;color:var(--inkt);margin:0 0 8px}
+.g6-pj-bewijs .g6-bewijs-tegels{padding:0!important;background:none!important;border:0!important}
+.g6-pj-bewijs .g6-bewijs-rij{display:grid!important;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}
+.g6-pj-bewijs .g6-bewijs-tegel{min-height:0!important;padding:10px 6px!important;gap:6px!important;border-radius:14px!important}
+.g6-pj-bewijs .g6-bewijs-ico{width:34px!important;height:34px!important;border-radius:10px!important}
+.g6-pj-bewijs .g6-bewijs-naam{font-size:.84rem!important}
+.g6-pj-bewijs .bewijs-blok:not(.g6-bewijs-tegels):has(.bewijs-kiezer,.bewijs-paneel){position:fixed;inset:0;z-index:1000;display:grid;place-items:center;padding:24px;background:rgba(28,27,25,.42);margin:0!important;border:0!important;border-radius:0!important;overflow:auto}
+.g6-pj-bewijs .bewijs-blok:not(.g6-bewijs-tegels):has(.bewijs-kiezer,.bewijs-paneel) > *{width:min(640px,100%);max-height:calc(100vh - 48px);overflow:auto;background:#fff;border-radius:22px;padding:18px 20px;box-shadow:0 30px 80px -30px rgba(0,0,0,.45)}
+.g6-pj-bewijs .bewijs-blok:not(.g6-bewijs-tegels):has(.bewijs-kiezer,.bewijs-paneel) > .bewijs-privacy{display:none}
+@media(max-width:700px){ .g6-pj-bewijs .g6-bewijs-rij{grid-template-columns:repeat(3,minmax(0,1fr))} }
+/* de pop-up over het hele scherm: zolang hij open is geen transform/filter op de voorouders (die maken van 'fixed' een vak binnen de pagina) */
+:has(> * .g6-pj-bewijs .bewijs-kiezer),:has(> * .g6-pj-bewijs .bewijs-paneel),:has(> .g6-pj-bewijs .bewijs-kiezer),:has(> .g6-pj-bewijs .bewijs-paneel){transform:none!important;filter:none!important;contain:none!important;animation:none!important;backdrop-filter:none!important}
+.g6-pj-bewijs .bewijs-paneel .bewijs-vormuitleg{display:none}
 .g6-bouw:has(.g6-car-themas) .section-kop,.g6-bouw:has(.g6-car-themas) .section-inhoud>.voortgangsbalk{max-width:none}
 /* v116.4 (JB 11:09): de thema's als lint naast elkaar; de middelste groot, naar buiten toe kleiner en minder verzadigd */
 .g6-car-themas .g6-car-kaart{width:min(360px,34%);transform-origin:50% 50%;top:50%}
@@ -73212,18 +73385,34 @@ ${xref}
     const printKnop = document.createElement("button");
     printKnop.textContent = "Printen";
     printKnop.style.cssText = "flex:1;min-width:130px;background:#F4F1EC;color:#1C1B19;font-weight:700;padding:12px 16px;border:none;border-radius:12px;cursor:pointer";
+    let blobUrl = "";
+    try {
+      blobUrl = URL.createObjectURL(new Blob([bytes], { type: "application/pdf" }));
+    } catch (e) {
+      blobUrl = "";
+    }
+    if (blobUrl) open.href = blobUrl;
+    printKnop.textContent = "Printen (opent de PDF)";
     printKnop.onclick = () => {
+      let w = null;
+      try {
+        w = window.open(blobUrl || url, "_blank");
+      } catch (e) {
+        w = null;
+      }
+      if (w) {
+        try {
+          w.opener = null;
+        } catch (_) {
+        }
+        return;
+      }
       try {
         const f = body.querySelector("iframe");
         if (f && f.contentWindow) {
           f.contentWindow.focus();
           f.contentWindow.print();
-          return;
         }
-      } catch (e) {
-      }
-      try {
-        window.open(url, "_blank", "noopener");
       } catch (e) {
       }
     };
@@ -73239,6 +73428,12 @@ ${xref}
         document.body.removeChild(wrap);
       } catch (e) {
       }
+      if (blobUrl) setTimeout(() => {
+        try {
+          URL.revokeObjectURL(blobUrl);
+        } catch (_) {
+        }
+      }, 10 * 60 * 1e3);
     };
     sluit.onclick = close;
     wrap.addEventListener("click", (e) => {
@@ -81469,7 +81664,7 @@ UNFOLD INTELLIGENCE CORE (enige AI-beslislaag \u2014 alle engine-signalen ge\xEF
       ] })
     ] });
   }
-  function ThemaLint({ children }) {
+  function ThemaLint({ children, wat = "thema's" }) {
     const ref = (0, import_react3.useRef)(null);
     const [rand, setRand] = (0, import_react3.useState)({ l: false, r: false });
     const meet = () => {
@@ -81493,9 +81688,9 @@ UNFOLD INTELLIGENCE CORE (enige AI-beslislaag \u2014 alle engine-signalen ge\xEF
       if (b) b.scrollBy({ left: r * Math.max(240, b.clientWidth * 0.8), behavior: "smooth" });
     };
     return /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "g6-tl", ref, "data-g6": "thema-lint", children: [
-      rand.l && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("button", { type: "button", className: "g6-tl-pijl is-links", "aria-label": "Vorige thema's", onClick: () => schuif(-1), children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(G6Ic, { n: "terug", size: 20 }) }),
+      rand.l && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("button", { type: "button", className: "g6-tl-pijl is-links", "aria-label": "Vorige " + wat, onClick: () => schuif(-1), children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(G6Ic, { n: "terug", size: 20 }) }),
       children,
-      rand.r && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("button", { type: "button", className: "g6-tl-pijl is-rechts", "aria-label": "Volgende thema's", onClick: () => schuif(1), children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(G6Ic, { n: "pijl", size: 20 }) })
+      rand.r && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("button", { type: "button", className: "g6-tl-pijl is-rechts", "aria-label": "Volgende " + wat, onClick: () => schuif(1), children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(G6Ic, { n: "pijl", size: 20 }) })
     ] });
   }
   function PfPaneel({ titel, sub, icoon, toon = "oranje", breed, foto, onSluit, children }) {
@@ -82040,7 +82235,7 @@ UNFOLD INTELLIGENCE CORE (enige AI-beslislaag \u2014 alle engine-signalen ge\xEF
       ] }),
       toon("themas") && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("section", { className: "pf5-themas", "aria-labelledby": "pf5-thema-kop", children: [
         /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("h2", { className: "pf5-h2 pf2-sectie", id: "pf5-thema-kop", children: "Thema's" }),
-        themas.length === 0 ? /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { className: "pf2-rij is-leeg", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { className: "pf2-leeg", style: { margin: 0 }, children: "Er is nog geen beoordeeld werk, dus er valt nog niets over vaardigheden te zeggen." }) }) : /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { className: "pf2-themategels", "data-pf3": "themategels", children: themas.map((t) => {
+        themas.length === 0 ? /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { className: "pf2-rij is-leeg", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { className: "pf2-leeg", style: { margin: 0 }, children: "Er is nog geen beoordeeld werk, dus er valt nog niets over vaardigheden te zeggen." }) }) : /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(ThemaLint, { children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { className: "pf2-themategels g6-tl-baan", "data-pf3": "themategels", children: themas.map((t) => {
           const st = vaardigheidStand(t);
           const status = st.n ? st.n + " " + (st.n === 1 ? "uitdaging" : "uitdagingen") + " beoordeeld" : "Nog niet beoordeeld";
           const binnen = /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)(import_jsx_runtime3.Fragment, { children: [
@@ -82052,7 +82247,7 @@ UNFOLD INTELLIGENCE CORE (enige AI-beslislaag \u2014 alle engine-signalen ge\xEF
             st.n > 0 && st.status === "aangetoond" ? /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "vaardig-status pf2-status is-aangetoond", "data-pf3": "aangetoond", children: "Aangetoond" }) : /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", {})
           ] });
           return isOuder ? /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { className: "pf2-themategel pf5-tegel", "data-pf3-thema": t.thema, children: binnen }, t.thema) : /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("button", { type: "button", className: "pf2-themategel pf5-tegel is-klikbaar", "data-pf3-thema": t.thema, onClick: () => setPaneel({ soort: "thema", thema: t }), "aria-label": "Bekijk " + t.themaLabel + ": " + status + (st.status === "aangetoond" && st.n > 0 ? ", aangetoond" : ""), children: binnen }, t.thema);
-        }) })
+        }) }) })
       ] }),
       paneel && paneel.soort === "uitdagingen" && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)(PfPaneel, { titel: "Uitdagingen", sub: pf.leerling.naam, icoon: "target", onSluit: sluit, children: [
         bewijsTegels.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "pf3-bewijs", "data-pf3": "bewijs", children: [
@@ -85173,6 +85368,16 @@ UNFOLD INTELLIGENCE CORE (enige AI-beslislaag \u2014 alle engine-signalen ge\xEF
     const themaLeeftijdOk = !(themaObj.minLeeftijd && leeftijd < themaObj.minLeeftijd);
     const planMag = (n) => magNiveau(gebruiker, n.key);
     const platinumMag = (n) => planMag(n) && !(n.themas && !n.themas.includes(thema)) && !(n.minLeeftijd && leeftijd < n.minLeeftijd) && !(themaObj.niveaus && !themaObj.niveaus.includes(n.key)) && !(themaObj.minLeeftijd && leeftijd < themaObj.minLeeftijd);
+    (0, import_react3.useEffect)(() => {
+      if (!(hervat && hervat.transfer && hervatStart.sub === 1 && thema)) return;
+      const magBij = (nv) => !!nv && platinumMag(nv);
+      const bron = NIVEAUS2.find((nv) => nv.key === hervat.niveau), sil = NIVEAUS2.find((nv) => nv.key === "Silver");
+      const keuze = magBij(bron) ? bron : magBij(sil) ? sil : NIVEAUS2.find(magBij);
+      if (!keuze) return;
+      setNiveau(keuze.key);
+      setGStap(1);
+      setSub(2);
+    }, []);
     const lockReden = (n) => {
       const r = [];
       const lic = licentieVan(gebruiker);
@@ -86135,31 +86340,30 @@ ${kiesInstr}${variatieInstr}${praktijkInstr}${actInstr}${aanpakPromptRegel(aanpa
       } catch (e) {
       }
       if (url) {
-        const fr = document.createElement("iframe");
-        fr.setAttribute("aria-hidden", "true");
-        fr.style.cssText = "position:fixed;right:0;bottom:0;width:1px;height:1px;border:0;opacity:0";
-        let gelukt = false;
-        fr.onload = () => {
+        let w2 = null;
+        try {
+          w2 = window.open(url, "_blank");
+        } catch (e) {
+          w2 = null;
+        }
+        if (w2) {
+          try {
+            w2.opener = null;
+          } catch (_) {
+          }
           setTimeout(() => {
             try {
-              fr.contentWindow.focus();
-              fr.contentWindow.print();
-              gelukt = true;
-            } catch (e) {
+              URL.revokeObjectURL(url);
+            } catch (_) {
             }
-            if (!gelukt) toonPdfOverlay(bytes, fname, rec);
-            setTimeout(() => {
-              try {
-                fr.remove();
-                URL.revokeObjectURL(url);
-              } catch (_) {
-              }
-            }, 6e4);
-          }, 350);
-        };
-        fr.src = url;
-        document.body.appendChild(fr);
-        return;
+          }, 10 * 60 * 1e3);
+          return;
+        }
+        try {
+          URL.revokeObjectURL(url);
+        } catch (_) {
+        }
+        if (toonPdfOverlay(bytes, fname, rec)) return;
       }
       if (toonPdfOverlay(bytes, fname, rec)) return;
     } catch (e) {
@@ -86273,7 +86477,7 @@ ${kiesInstr}${variatieInstr}${praktijkInstr}${actInstr}${aanpakPromptRegel(aanpa
       ) }, i);
     }) });
   }
-  function ProjectView({ project, onBewaar, onInleveren, onNieuw, reedsBeoordeeld }) {
+  function ProjectView({ project, onBewaar, onInleveren, onNieuw, reedsBeoordeeld, bewijsApi = null, gebruiker = null }) {
     const [p, setP] = (0, import_react3.useState)(project);
     const [faseI, setFaseI] = (0, import_react3.useState)(() => {
       const i = p.fasen.findIndex((f) => !f.werk);
@@ -86292,10 +86496,38 @@ ${kiesInstr}${variatieInstr}${praktijkInstr}${actInstr}${aanpakPromptRegel(aanpa
       setRefl(p.fasen[i].reflectie || "");
       if (typeof window !== "undefined") window.scrollTo({ top: 0, behavior: "smooth" });
     };
+    const faseBewijzen = fase && Array.isArray(fase.bewijzen) ? fase.bewijzen : [];
+    const pRef = (0, import_react3.useRef)(p);
+    pRef.current = p;
+    const bewaarBewijzen = async (lijst2) => {
+      const nu = pRef.current;
+      const i = faseI;
+      const fasen = nu.fasen.map((f, k) => k === i ? { ...f, bewijzen: lijst2, status: f.status === "niet_gestart" && lijst2.length ? "bezig" : f.status } : f);
+      const next = { ...nu, fasen, laatsteActiviteit: (/* @__PURE__ */ new Date()).toISOString(), status: nu.status === "niet_gestart" ? "bezig" : nu.status };
+      try {
+        setP(next);
+        pRef.current = next;
+        await onBewaar(next);
+        return { ok: true };
+      } catch (e) {
+        return { ok: false, reden: "niet-opgeslagen" };
+      }
+    };
+    const bewijsNamen = (l) => l.map((b) => b && (b.bestandsnaam || BEWIJS_NAAM[b.soort] || b.soort)).filter(Boolean);
     const bewaarFase = async (markeerKlaar) => {
-      const fasen = p.fasen.map((f, i) => i === faseI ? { ...f, werk, reflectie: refl, status: markeerKlaar ? "ingeleverd" : werk ? "bezig" : "niet_gestart", xpVerdiend: markeerKlaar ? f.xp || 0 : f.xpVerdiend, ingeleverdOp: markeerKlaar ? (/* @__PURE__ */ new Date()).toISOString() : f.ingeleverdOp } : f);
-      const next = { ...p, fasen, laatsteActiviteit: (/* @__PURE__ */ new Date()).toISOString(), status: p.status === "niet_gestart" ? "bezig" : p.status };
+      if (markeerKlaar && !werk.trim() && faseBewijzen.length) {
+        const t = "Zie mijn bewijs: " + bewijsNamen(faseBewijzen).join(", ") + ".";
+        setWerk(t);
+        return bewaarFaseMet(true, t);
+      }
+      return bewaarFaseMet(markeerKlaar, werk);
+    };
+    const bewaarFaseMet = async (markeerKlaar, werk2) => {
+      const p2 = pRef.current;
+      const fasen = p2.fasen.map((f, i) => i === faseI ? { ...f, werk: werk2, reflectie: refl, status: markeerKlaar ? "ingeleverd" : werk2 || Array.isArray(f.bewijzen) && f.bewijzen.length ? "bezig" : "niet_gestart", xpVerdiend: markeerKlaar ? f.xp || 0 : f.xpVerdiend, ingeleverdOp: markeerKlaar ? (/* @__PURE__ */ new Date()).toISOString() : f.ingeleverdOp } : f);
+      const next = { ...p2, fasen, laatsteActiviteit: (/* @__PURE__ */ new Date()).toISOString(), status: p2.status === "niet_gestart" ? "bezig" : p2.status };
       setP(next);
+      pRef.current = next;
       await onBewaar(next);
       if (markeerKlaar) {
         const volgende = next.fasen.findIndex((f, idx) => idx > faseI && !f.werk);
@@ -86401,7 +86633,27 @@ ${kiesInstr}${variatieInstr}${praktijkInstr}${actInstr}${aanpakPromptRegel(aanpa
               ] })
             ] }),
             /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("label", { className: "g6-pj-veldlbl", htmlFor: "pj-werk-" + faseI, children: "Jouw werk voor deze fase" }),
-            /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("textarea", { id: "pj-werk-" + faseI, className: "g6-pj-veld", value: werk, onChange: (e) => setWerk(e.target.value), onFocus: () => neoSetInteract("listening"), onBlur: () => neoSetInteract(null), placeholder: "Schrijf hier je uitwerking, of noteer waar je je bestand/foto/video hebt opgeslagen\u2026", rows: 5 }),
+            /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("textarea", { id: "pj-werk-" + faseI, className: "g6-pj-veld", value: werk, onChange: (e) => setWerk(e.target.value), onFocus: () => neoSetInteract("listening"), onBlur: () => neoSetInteract(null), placeholder: "Schrijf hier je uitwerking. Een foto, video, opname of document voeg je hieronder toe.", rows: 3 }),
+            !ingeleverd && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { className: "g6-pj-bewijs", "data-g6": "pj-bewijs", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(
+              BewijsBlok,
+              {
+                rec: { id: String(p.id || "project") + "-fase" + (faseI + 1), leerling: p.leerling || (gebruiker ? { naam: gebruiker.naam, klas: gebruiker.klas } : void 0), data: { titel: (p.titel || "Project") + " \xB7 " + (fase.naam || "Fase " + (faseI + 1)) }, bewijzen: faseBewijzen },
+                stapId: "fase-" + (faseI + 1),
+                api: bewijsApi,
+                onBewijzen: bewaarBewijzen,
+                kop: false,
+                samenvatting: true,
+                tegels: true
+              },
+              "pjb-" + faseI
+            ) }),
+            ingeleverd && faseBewijzen.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("p", { className: "g6-pj-hint", children: [
+              faseBewijzen.length,
+              " ",
+              faseBewijzen.length === 1 ? "bestand" : "bestanden",
+              " bij deze fase: ",
+              bewijsNamen(faseBewijzen).join(", ")
+            ] }),
             fase.reflectievraag && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)(import_jsx_runtime3.Fragment, { children: [
               /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("label", { className: "g6-pj-veldlbl", htmlFor: "pj-refl-" + faseI, children: fase.reflectievraag }),
               /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("textarea", { id: "pj-refl-" + faseI, className: "g6-pj-veld", value: refl, onChange: (e) => setRefl(e.target.value), rows: 2 })
@@ -86411,7 +86663,7 @@ ${kiesInstr}${variatieInstr}${praktijkInstr}${actInstr}${aanpakPromptRegel(aanpa
                 /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: "bewaar", size: 15 }),
                 " Tussentijds opslaan"
               ] }),
-              /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("button", { className: "btn btn-accent", disabled: !werk.trim(), onClick: () => bewaarFase(true), children: [
+              /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("button", { className: "btn btn-accent", disabled: !werk.trim() && !faseBewijzen.length, onClick: () => bewaarFase(true), children: [
                 "Fase afronden ",
                 /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(G6Ic, { n: "check", size: 17 })
               ] })
@@ -96980,10 +97232,32 @@ ${String(stapTekst).slice(0, 900)}` : ""
     const [open, setOpen] = (0, import_react3.useState)(false);
     const [paneel, setPaneel] = (0, import_react3.useState)(null);
     const vak = (0, import_react3.useRef)(null);
+    const lijstRef = (0, import_react3.useRef)(null);
+    const [pos, setPos] = (0, import_react3.useState)(null);
+    const meet = () => {
+      try {
+        const k = vak.current && vak.current.querySelector(".lp-menu-knop");
+        if (!k) return;
+        const r = k.getBoundingClientRect();
+        setPos({ top: Math.round(r.bottom + 8), right: Math.max(12, Math.round(window.innerWidth - r.right)) });
+      } catch {
+      }
+    };
+    (0, import_react3.useEffect)(() => {
+      if (!open) return;
+      meet();
+      const z = () => meet();
+      window.addEventListener("resize", z);
+      window.addEventListener("scroll", z, true);
+      return () => {
+        window.removeEventListener("resize", z);
+        window.removeEventListener("scroll", z, true);
+      };
+    }, [open]);
     (0, import_react3.useEffect)(() => {
       if (!open) return;
       const buiten = (e) => {
-        if (vak.current && !vak.current.contains(e.target)) setOpen(false);
+        if (vak.current && !vak.current.contains(e.target) && !(lijstRef.current && lijstRef.current.contains(e.target))) setOpen(false);
       };
       const toets = (e) => {
         if (e.key === "Escape") setOpen(false);
@@ -97009,20 +97283,23 @@ ${String(stapTekst).slice(0, 900)}` : ""
           children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { "aria-hidden": "true", children: "\u22EF" })
         }
       ),
-      open && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "lp-menu-lijst", role: "menu", children: [
-        magPortfolio && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("button", { type: "button", role: "menuitem", onClick: () => {
-          setOpen(false);
-          onPortfolio();
-        }, children: "Groeiportfolio openen" }),
-        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("button", { type: "button", role: "menuitem", onClick: () => {
-          setOpen(false);
-          setPaneel("profiel");
-        }, children: "Profielgegevens" }),
-        !readOnly && andere.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("button", { type: "button", role: "menuitem", onClick: () => {
-          setOpen(false);
-          setPaneel("verplaats");
-        }, children: "Verplaats naar een andere klas" })
-      ] }),
+      open && pos && typeof document !== "undefined" && (0, import_react_dom.createPortal)(
+        /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "lp-menu-lijst is-zwevend", role: "menu", ref: lijstRef, style: { position: "fixed", top: pos.top, right: pos.right, left: "auto", zIndex: 1200 }, children: [
+          magPortfolio && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("button", { type: "button", role: "menuitem", onClick: () => {
+            setOpen(false);
+            onPortfolio();
+          }, children: "Groeiportfolio openen" }),
+          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("button", { type: "button", role: "menuitem", onClick: () => {
+            setOpen(false);
+            setPaneel("profiel");
+          }, children: "Profielgegevens" }),
+          !readOnly && andere.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("button", { type: "button", role: "menuitem", onClick: () => {
+            setOpen(false);
+            setPaneel("verplaats");
+          }, children: "Verplaats naar een andere klas" })
+        ] }),
+        document.body
+      ),
       paneel === "profiel" && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Popup, { titel: "Profielgegevens", sub: leerling.naam, onSluit: () => setPaneel(null), children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(
         GeboortedatumRegel,
         {
@@ -104215,7 +104492,7 @@ ${String(stapTekst).slice(0, 900)}` : ""
                 const kanGesprekActie = (a) => a.soort === "kies" || a.soort === "beoordeel" ? !readOnly && (a.soort === "kies" || !!recVan(a.uitdaging)) : !!recVan(a.uitdaging);
                 const mijnActies = actiesAlle ? actiesAlle.acties.filter((a) => zelfdeLeerling(a.leerling, l)) : [];
                 const laatsteAfgerond = [...st.recs].sort((a, b) => String(b.afgerondOp || b.datum || "").localeCompare(String(a.afgerondOp || a.datum || "")))[0] || null;
-                const recent = [...alleRecs].sort((a, b) => String(b.afgerondOp || b.datum || "").localeCompare(String(a.afgerondOp || a.datum || ""))).slice(0, 3);
+                const recent = [...alleRecs].sort((a, b) => String(b.afgerondOp || b.datum || "").localeCompare(String(a.afgerondOp || a.datum || ""))).slice(0, 10);
                 const voorbeeldVan = (r) => {
                   const b = (Array.isArray(r.bewijzen) ? r.bewijzen : []).find((x) => x && x.soort === "foto" && (x.url || x.dataUrl));
                   return b ? b.url || b.dataUrl : null;
@@ -104349,200 +104626,276 @@ ${String(stapTekst).slice(0, 900)}` : ""
                     ] })
                   ] });
                 };
-                const werkBlok = (r, bezigOok) => /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "ll-werk", children: [
-                  /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "ll-werk-kop", children: [
-                    /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(MedalBadge, { tier: r.niveau, size: 22 }),
-                    /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { style: { flex: "1 1 160px", minWidth: 0 }, children: [
-                      /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("b", { style: { display: "block", fontSize: ".88rem" }, children: r.data && r.data.titel || themaLabel(r.thema) }),
-                      /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { className: "muted", style: { fontSize: ".74rem" }, children: [
-                        themaLabel(r.thema),
-                        " \xB7 ",
-                        bezigOok ? "gestart " + datumNL(r.datum) : datumNL(r.afgerondOp || r.datum),
-                        !bezigOok && beoordelingLabel(r, { kort: true }) ? " \xB7 " + beoordelingLabel(r, { kort: true }) : ""
-                      ] })
-                    ] }),
-                    !bezigOok && (() => {
-                      const ist = inleverStatus(r);
-                      if (ist) return /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "pill", style: { fontSize: ".68rem", fontWeight: 800, background: ist.achtergrond, color: ist.kleur }, children: ist.kort || ist.label });
-                      return r.alpe && r.alpe.mentorfeedback ? /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "pill", style: { fontSize: ".68rem", fontWeight: 800, background: "var(--salie-zacht)", color: "var(--salie-diep)" }, children: "beoordeeld" }) : null;
-                    })(),
-                    !(mfRec && mfRec.id === r.id) && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("button", { className: "btn btn-licht ll-mini", onClick: () => onOpen(r), children: "Bekijk" })
-                  ] }),
-                  opdrachtBlok(r),
-                  /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { id: "bewijs-" + r.id, children: !bewijsDicht[r.id] && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(BewijsOverzicht, { bewijzen: r.bewijzen, api: bewijsApi, onBevestig: onBevestigBewijs ? (b, ja) => onBevestigBewijs(r, b, ja) : null }) }),
-                  !(Array.isArray(r.bewijzen) && r.bewijzen.length) && !r.inlevering && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { className: "lp-stil", "data-wd": "geen-bewijs", style: { marginTop: 8 }, children: r.afgerond ? "Bij deze uitdaging is geen bewijs toegevoegd." : "Er is nog geen bewijs toegevoegd." }),
-                  !(mfRec && mfRec.id === r.id && !bezigOok && !readOnly) && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { style: { marginTop: 10 }, children: contextBlok(r) }),
-                  !(mfRec && mfRec.id === r.id) && r.alpe && r.alpe.mentorfeedback && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { className: "fbb-lijst", "data-wd": "beoordeling", style: { marginTop: 10 }, children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(FeedbackBericht, { m: { ...r.alpe.mentorfeedback, titel: "Beoordeling" } }) }),
-                  !bezigOok && !readOnly && (mfRec && mfRec.id === r.id ? /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { id: "beoordeling-" + r.id, className: "rubric-formulier", children: [
-                    /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "rubric-formulier-kop", children: [
-                      /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "rubric-formulier-icoon", "aria-hidden": "true", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(GroeiFaseIcoon, { index: 1, size: 22 }) }),
-                      /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { style: { flex: 1, minWidth: 160 }, children: [
-                        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("h4", { className: "rubric-formulier-titel", children: "Rubric beoordelen" }),
-                        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { className: "rubric-formulier-sub", children: "Kies per criterium \xE9\xE9n groeiniveau." })
-                      ] }),
-                      /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)(
-                        "button",
-                        {
-                          type: "button",
-                          className: "admin-btn-sec rubric-voorbeeld",
-                          "aria-expanded": !bewijsDicht[r.id],
-                          "aria-controls": "bewijs-" + r.id,
-                          onClick: () => setBewijsDicht((d) => ({ ...d, [r.id]: !d[r.id] })),
-                          children: [
-                            /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: "eye", size: 15 }),
-                            " ",
-                            bewijsDicht[r.id] ? "Bewijs tonen" : "Bewijs verbergen"
-                          ]
-                        }
-                      )
-                    ] }),
-                    contextBlok(r),
-                    (() => {
-                      const eerder = alleRecs.filter((x) => x && x.id !== r.id && x.alpe && x.alpe.mentorfeedback && String(x.alpe.mentorfeedback.feedback || "").trim()).sort((a, b) => String(b.alpe.mentorfeedback.op || "").localeCompare(String(a.alpe.mentorfeedback.op || "")))[0];
-                      if (!eerder) return null;
-                      const mf = eerder.alpe.mentorfeedback;
-                      return /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "muted fbb-ingebed", style: { fontSize: ".8rem", lineHeight: 1.45 }, children: [
-                        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { style: { fontWeight: 700 }, children: "Eerder" }),
-                        " \xB7 ",
-                        eerder.data && eerder.data.titel || "vorige uitdaging",
-                        mf.op ? " \xB7 " + datumNL(mf.op) : "",
-                        mf.door ? " \xB7 " + mf.door : "",
-                        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { style: { marginTop: 3, color: "var(--inkt)" }, children: String(mf.feedback).length > 220 ? String(mf.feedback).slice(0, 220).trim() + "\u2026" : mf.feedback })
-                      ] });
-                    })(),
-                    (() => {
-                      const z = zelfScoreVan(r);
-                      const eerder = r.alpe && r.alpe.mentorfeedback;
-                      return /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "ma-ref", "data-ma": "zelf-ref", role: "note", children: [
-                        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "ma-ref-kop", children: "Zelfbeoordeling leerling" }),
-                        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "ma-ref-waarde", children: z != null ? z + "%" : "niet ingevuld" }),
-                        /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { className: "ma-ref-uitleg", children: [
-                          "Alleen ter referentie: dit telt niet als jouw beoordeling. ",
-                          eerder ? "Je bewerkt de beoordeling van " + (eerder.door || "een docent") + (eerder.op ? " (" + datumNL(eerder.op) + ")" : "") + "." : "Kies hieronder zelf per criterium een niveau."
+                const terugActie = () => {
+                  if (N.van === "acties") {
+                    setMfRec(null);
+                    sluitNav();
+                  } else if (tab === "werk" && N.llWerkVan !== "overzicht" && (N.llWerk || mfRec && alleRecs.some((x) => x && x.id === mfRec.id))) sluitWerk();
+                  else if (tab) {
+                    setMfRec(null);
+                    terugNaarOverzicht();
+                  } else {
+                    setMfRec(null);
+                    sluitNav();
+                  }
+                };
+                const terugLabel = () => N.van === "acties" ? "Terug naar " + ({ bekijken: "Te bekijken", gesprek: "Gesprek nodig", geen: "Bijgewerkt", alle: "Alle open acties" }[N.actieFilter] || "het overzicht") : tab === "werk" && N.llWerkVan !== "overzicht" && (N.llWerk || mfRec && alleRecs.some((x) => x && x.id === mfRec.id)) ? "Terug naar al het werk" : tab ? "Terug naar het overzicht" : "Terug naar " + openKlas.naam;
+                const bfOpen = !!(mfRec && !readOnly && alleRecs.some((x) => x && x.id === mfRec.id && x.afgerond));
+                const eerderBlok = (r) => {
+                  const eerder = alleRecs.filter((x) => x && x.id !== r.id && x.alpe && x.alpe.mentorfeedback && String(x.alpe.mentorfeedback.feedback || "").trim()).sort((a, b) => String(b.alpe.mentorfeedback.op || "").localeCompare(String(a.alpe.mentorfeedback.op || "")))[0];
+                  if (!eerder) return null;
+                  const mf = eerder.alpe.mentorfeedback;
+                  return /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "muted fbb-ingebed", style: { fontSize: ".8rem", lineHeight: 1.45 }, children: [
+                    /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { style: { fontWeight: 700 }, children: "Eerder" }),
+                    " \xB7 ",
+                    eerder.data && eerder.data.titel || "vorige uitdaging",
+                    mf.op ? " \xB7 " + datumNL(mf.op) : "",
+                    mf.door ? " \xB7 " + mf.door : "",
+                    /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { style: { marginTop: 3, color: "var(--inkt)" }, children: String(mf.feedback).length > 220 ? String(mf.feedback).slice(0, 220).trim() + "\u2026" : mf.feedback })
+                  ] });
+                };
+                const werkBlok = (r, bezigOok) => {
+                  const beoordeelt = !!(mfRec && mfRec.id === r.id && !bezigOok && !readOnly);
+                  return /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "ll-werk" + (beoordeelt ? " is-beoordelen" : ""), ...beoordeelt ? { "data-bf": "popup", "aria-label": "Beoordelen: " + (r.data && r.data.titel || themaLabel(r.thema)) } : {}, children: [
+                    /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "ll-werk-kop", children: [
+                      /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(MedalBadge, { tier: r.niveau, size: 22 }),
+                      /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { style: { flex: "1 1 160px", minWidth: 0 }, children: [
+                        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("b", { style: { display: "block", fontSize: ".88rem" }, children: r.data && r.data.titel || themaLabel(r.thema) }),
+                        /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { className: "muted", style: { fontSize: ".74rem" }, children: [
+                          themaLabel(r.thema),
+                          " \xB7 ",
+                          bezigOok ? "gestart " + datumNL(r.datum) : datumNL(r.afgerondOp || r.datum),
+                          !bezigOok && beoordelingLabel(r, { kort: true }) ? " \xB7 " + beoordelingLabel(r, { kort: true }) : ""
                         ] })
-                      ] });
-                    })(),
-                    /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(RubricScorer, { rec: r, waarden: mfForm.rubricNiveaus, onKies: (k, i) => setMfForm((f) => ({ ...f, rubricNiveaus: { ...f.rubricNiveaus, [k]: i } })) }),
-                    /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "rubric-opmerking", children: [
-                      /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Veld, { label: "Opmerking (optioneel)", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("textarea", { className: "field", rows: 3, value: mfForm.feedback, onChange: (e) => setMfForm((f) => ({ ...f, feedback: e.target.value })), placeholder: "Schrijf hier kort je feedback voor de leerling\u2026" }) }),
-                      /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { className: "rubric-teller", "aria-live": "polite", children: [
-                        mfForm.feedback.length,
-                        " / 500"
+                      ] }),
+                      !bezigOok && (() => {
+                        const ist = inleverStatus(r);
+                        if (ist) return /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "pill", style: { fontSize: ".68rem", fontWeight: 800, background: ist.achtergrond, color: ist.kleur }, children: ist.kort || ist.label });
+                        return r.alpe && r.alpe.mentorfeedback ? /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "pill", style: { fontSize: ".68rem", fontWeight: 800, background: "var(--salie-zacht)", color: "var(--salie-diep)" }, children: "beoordeeld" }) : null;
+                      })(),
+                      beoordeelt && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("button", { type: "button", className: "bf-terug", "data-ma": "terug", onClick: terugActie, children: [
+                        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: "left", size: 15 }),
+                        " ",
+                        terugLabel()
+                      ] }),
+                      !(mfRec && mfRec.id === r.id) && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("button", { className: "btn btn-licht ll-mini", onClick: () => onOpen(r), children: "Bekijk" })
+                    ] }),
+                    /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: beoordeelt ? "bf-lint" : "bf-lint is-plat", "data-bf": "lint", children: [
+                      beoordeelt ? /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "bf-kaart bf-kaart-opdracht", children: [
+                        /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { className: "bf-kaart-kop", children: [
+                          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(G6Ic, { n: "doel", size: 16 }),
+                          " Opdracht"
+                        ] }),
+                        opdrachtBlok(r) || /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { className: "lp-stil", children: "Geen opdracht opgeslagen." })
+                      ] }) : opdrachtBlok(r),
+                      /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { id: "bewijs-" + r.id, className: beoordeelt ? "bf-kaart bf-kaart-bewijs" : void 0, children: [
+                        beoordeelt && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { className: "bf-kaart-kop", children: [
+                          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(G6Ic, { n: "foto", size: 16 }),
+                          " Bewijs"
+                        ] }),
+                        !bewijsDicht[r.id] && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(BewijsOverzicht, { bewijzen: r.bewijzen, api: bewijsApi, onBevestig: onBevestigBewijs ? (b, ja) => onBevestigBewijs(r, b, ja) : null }),
+                        beoordeelt && !(Array.isArray(r.bewijzen) && r.bewijzen.length) && !r.inlevering && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { className: "lp-stil", "data-wd": "geen-bewijs", style: { marginTop: 8 }, children: r.afgerond ? "Bij deze uitdaging is geen bewijs toegevoegd." : "Er is nog geen bewijs toegevoegd." })
+                      ] }),
+                      !beoordeelt && !(Array.isArray(r.bewijzen) && r.bewijzen.length) && !r.inlevering && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { className: "lp-stil", "data-wd": "geen-bewijs", style: { marginTop: 8 }, children: r.afgerond ? "Bij deze uitdaging is geen bewijs toegevoegd." : "Er is nog geen bewijs toegevoegd." }),
+                      beoordeelt && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "bf-kaart bf-kaart-context", children: [
+                        /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { className: "bf-kaart-kop", children: [
+                          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(G6Ic, { n: "denken", size: 16 }),
+                          " Reflectie en criteria"
+                        ] }),
+                        contextBlok(r)
+                      ] }),
+                      beoordeelt && eerderBlok(r) && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "bf-kaart bf-kaart-eerder", children: [
+                        /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { className: "bf-kaart-kop", children: [
+                          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(G6Ic, { n: "feedback", size: 16 }),
+                          " Eerdere feedback"
+                        ] }),
+                        eerderBlok(r)
                       ] })
                     ] }),
-                    (() => {
-                      const fb = r.alpe && r.alpe.aiFeedback;
-                      if (!fb) return null;
-                      const sterk = fb.strongPoint || Array.isArray(fb.sterkePunten) && fb.sterkePunten[0] || "";
-                      const nog = fb.improvement || Array.isArray(fb.verbeterpunten) && fb.verbeterpunten[0] || fb.nextAction || "";
-                      const concept = [sterk, nog].filter(Boolean).join(" ").slice(0, 500);
-                      if (!concept) return null;
-                      return mfNeo ? /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { className: "ma-neo-let", role: "status", children: "Concept van Neo staat in het veld. Lees en pas het aan; het wordt pas opgeslagen als jij hieronder kiest." }) : /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("button", { type: "button", className: "ma-link ma-neo", "data-ma": "neo-concept", onClick: () => {
-                        setMfForm((f) => ({ ...f, feedback: f.feedback.trim() ? f.feedback : concept }));
-                        setMfNeo(true);
-                      }, children: "Gebruik een concept van Neo" });
-                    })(),
-                    /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("button", { type: "button", className: "rubric-meer", "aria-expanded": mfMeer ? "true" : "false", onClick: () => setMfMeer((m) => !m), children: [
-                      /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: "chevron", size: 13 }),
-                      " ",
-                      mfMeer ? "Minder velden" : "Meer velden",
-                      !mfMeer && (mfForm.observatie || mfForm.sterke || mfForm.nog || mfForm.rubric) && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "muted", children: " \xB7 ingevuld" })
-                    ] }),
-                    mfMeer && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)(import_jsx_runtime3.Fragment, { children: [
-                      /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Veld, { label: "Observaties (optioneel)", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("textarea", { className: "field", rows: 2, value: mfForm.observatie, onChange: (e) => setMfForm((f) => ({ ...f, observatie: e.target.value })), placeholder: "Gedrag, inzet, samenwerking, zelfstandigheid\u2026" }) }),
-                      /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { style: { display: "grid", gridTemplateColumns: "1fr 1fr", gap: 8 }, children: [
-                        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Veld, { label: "Sterke punten (\xE9\xE9n per regel)", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("textarea", { className: "field", rows: 2, value: mfForm.sterke, onChange: (e) => setMfForm((f) => ({ ...f, sterke: e.target.value })) }) }),
-                        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Veld, { label: "Nog ontwikkelen (\xE9\xE9n per regel)", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("textarea", { className: "field", rows: 2, value: mfForm.nog, onChange: (e) => setMfForm((f) => ({ ...f, nog: e.target.value })) }) })
+                    !(mfRec && mfRec.id === r.id && !bezigOok && !readOnly) && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { style: { marginTop: 10 }, children: contextBlok(r) }),
+                    !(mfRec && mfRec.id === r.id) && r.alpe && r.alpe.mentorfeedback && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { className: "fbb-lijst", "data-wd": "beoordeling", style: { marginTop: 10 }, children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(FeedbackBericht, { m: { ...r.alpe.mentorfeedback, titel: "Beoordeling" } }) }),
+                    !bezigOok && !readOnly && (mfRec && mfRec.id === r.id ? /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { id: "beoordeling-" + r.id, className: "rubric-formulier", children: [
+                      /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "rubric-formulier-kop", children: [
+                        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "rubric-formulier-icoon", "aria-hidden": "true", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(GroeiFaseIcoon, { index: 1, size: 22 }) }),
+                        /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { style: { flex: 1, minWidth: 160 }, children: [
+                          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("h4", { className: "rubric-formulier-titel", children: "Rubric beoordelen" }),
+                          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { className: "rubric-formulier-sub", children: "Kies per criterium \xE9\xE9n groeiniveau." })
+                        ] }),
+                        /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)(
+                          "button",
+                          {
+                            type: "button",
+                            className: "admin-btn-sec rubric-voorbeeld",
+                            "aria-expanded": !bewijsDicht[r.id],
+                            "aria-controls": "bewijs-" + r.id,
+                            onClick: () => setBewijsDicht((d) => ({ ...d, [r.id]: !d[r.id] })),
+                            children: [
+                              /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: "eye", size: 15 }),
+                              " ",
+                              bewijsDicht[r.id] ? "Bewijs tonen" : "Bewijs verbergen"
+                            ]
+                          }
+                        )
                       ] }),
                       (() => {
-                        const ind = rubricIndicatieScore(r, mfForm.rubricNiveaus);
-                        return ind ? /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { style: { display: "flex", alignItems: "center", gap: 10, flexWrap: "wrap" }, children: [
-                          /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { className: "muted", style: { fontSize: ".8rem" }, children: [
-                            "Indicatieve score: ",
-                            /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("b", { style: { color: "var(--accent-diep)" }, children: [
-                              ind.pct,
-                              "%"
-                            ] }),
-                            " (",
-                            ind.aantal,
-                            "/",
-                            ind.totaal,
-                            " criteria beoordeeld)"
-                          ] }),
-                          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("button", { type: "button", className: "btn btn-licht", style: { fontSize: ".76rem", padding: "4px 10px" }, onClick: () => setMfForm((f) => ({ ...f, rubric: String(ind.pct) })), children: "Gebruik als score" })
-                        ] }) : null;
+                        const z = zelfScoreVan(r);
+                        const eerder = r.alpe && r.alpe.mentorfeedback;
+                        return /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "ma-ref", "data-ma": "zelf-ref", role: "note", children: [
+                          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "ma-ref-kop", children: "Zelfbeoordeling leerling" }),
+                          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "ma-ref-waarde", children: z != null ? z + "%" : "niet ingevuld" }),
+                          /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { className: "ma-ref-uitleg", children: [
+                            "Alleen ter referentie: dit telt niet als jouw beoordeling. ",
+                            eerder ? "Je bewerkt de beoordeling van " + (eerder.door || "een docent") + (eerder.op ? " (" + datumNL(eerder.op) + ")" : "") + "." : "Kies hieronder zelf per criterium een niveau."
+                          ] })
+                        ] });
                       })(),
-                      /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Veld, { label: "Rubric-score (0\u2013100, optioneel \u2014 overschrijft de beheersingsscore)", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("input", { className: "field", type: "number", min: 0, max: 100, value: mfForm.rubric, onChange: (e) => setMfForm((f) => ({ ...f, rubric: e.target.value })), placeholder: "bv. 75" }) })
-                    ] }),
-                    mfFout && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { className: "afrond-melding", role: "alert", children: mfFout }),
-                    /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "rubric-acties", children: [
-                      /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("button", { type: "button", className: "admin-btn-sec", onClick: () => setMfRec(null), children: [
-                        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: "x", size: 14 }),
-                        " Annuleren"
+                      (() => {
+                        let n = 0;
+                        try {
+                          n = bouwRubric(r).criteria.length;
+                        } catch {
+                        }
+                        if (!n) return null;
+                        return /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "rubric-snel", "data-ma": "snel", role: "group", "aria-label": "Zet alle criteria in \xE9\xE9n keer op een niveau", children: [
+                          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "rubric-snel-tekst", children: "Alles in \xE9\xE9n klik:" }),
+                          GROEINIVEAU_LABELS.map((l2, i) => /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(
+                            "button",
+                            {
+                              type: "button",
+                              className: "rubric-snel-knop rubric-kol-" + i,
+                              onClick: () => setMfForm((f) => {
+                                const nv = {};
+                                for (let k = 0; k < n; k++) nv[k] = i;
+                                return { ...f, rubricNiveaus: nv };
+                              }),
+                              children: l2
+                            },
+                            l2
+                          ))
+                        ] });
+                      })(),
+                      /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(RubricScorer, { rec: r, waarden: mfForm.rubricNiveaus, onKies: (k, i) => setMfForm((f) => ({ ...f, rubricNiveaus: { ...f.rubricNiveaus, [k]: i } })) }),
+                      /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "rubric-opmerking", children: [
+                        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Veld, { label: "Opmerking (optioneel)", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("textarea", { className: "field", rows: 2, value: mfForm.feedback, onChange: (e) => setMfForm((f) => ({ ...f, feedback: e.target.value })), placeholder: "Schrijf hier kort je feedback voor de leerling\u2026" }) }),
+                        /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { className: "rubric-teller", "aria-live": "polite", children: [
+                          mfForm.feedback.length,
+                          " / 500"
+                        ] })
                       ] }),
-                      /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { className: "ma-vervolg", children: [
-                        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("button", { type: "button", className: "admin-btn-sec", "data-ma": "bespreken", disabled: mfBusy, onClick: () => bewaarMentorFeedback("bespreken"), children: "Bespreken" }),
-                        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("button", { type: "button", className: "admin-btn-sec", "data-ma": "aanvullen", disabled: mfBusy, onClick: () => bewaarMentorFeedback("aanvullen"), children: "Vraag aanvulling" }),
-                        /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("button", { type: "button", className: "btn btn-accent rubric-opslaan", "data-ma": "afronden", disabled: mfBusy, onClick: () => bewaarMentorFeedback("afronden"), style: { opacity: mfBusy ? 0.6 : 1 }, children: [
-                          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: "check", size: 15 }),
-                          " ",
-                          mfBusy ? "Opslaan\u2026" : "Beoordeling opslaan"
+                      (() => {
+                        const fb = r.alpe && r.alpe.aiFeedback;
+                        if (!fb) return null;
+                        const sterk = fb.strongPoint || Array.isArray(fb.sterkePunten) && fb.sterkePunten[0] || "";
+                        const nog = fb.improvement || Array.isArray(fb.verbeterpunten) && fb.verbeterpunten[0] || fb.nextAction || "";
+                        const concept = [sterk, nog].filter(Boolean).join(" ").slice(0, 500);
+                        if (!concept) return null;
+                        return mfNeo ? /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { className: "ma-neo-let", role: "status", children: "Concept van Neo staat in het veld. Lees en pas het aan; het wordt pas opgeslagen als jij hieronder kiest." }) : /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("button", { type: "button", className: "ma-link ma-neo", "data-ma": "neo-concept", onClick: () => {
+                          setMfForm((f) => ({ ...f, feedback: f.feedback.trim() ? f.feedback : concept }));
+                          setMfNeo(true);
+                        }, children: "Gebruik een concept van Neo" });
+                      })(),
+                      /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("button", { type: "button", className: "rubric-meer", "aria-expanded": mfMeer ? "true" : "false", onClick: () => setMfMeer((m) => !m), children: [
+                        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: "chevron", size: 13 }),
+                        " ",
+                        mfMeer ? "Minder velden" : "Meer velden",
+                        !mfMeer && (mfForm.observatie || mfForm.sterke || mfForm.nog || mfForm.rubric) && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("span", { className: "muted", children: " \xB7 ingevuld" })
+                      ] }),
+                      mfMeer && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)(import_jsx_runtime3.Fragment, { children: [
+                        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Veld, { label: "Observaties (optioneel)", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("textarea", { className: "field", rows: 2, value: mfForm.observatie, onChange: (e) => setMfForm((f) => ({ ...f, observatie: e.target.value })), placeholder: "Gedrag, inzet, samenwerking, zelfstandigheid\u2026" }) }),
+                        /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { style: { display: "grid", gridTemplateColumns: "1fr 1fr", gap: 8 }, children: [
+                          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Veld, { label: "Sterke punten (\xE9\xE9n per regel)", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("textarea", { className: "field", rows: 2, value: mfForm.sterke, onChange: (e) => setMfForm((f) => ({ ...f, sterke: e.target.value })) }) }),
+                          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Veld, { label: "Nog ontwikkelen (\xE9\xE9n per regel)", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("textarea", { className: "field", rows: 2, value: mfForm.nog, onChange: (e) => setMfForm((f) => ({ ...f, nog: e.target.value })) }) })
+                        ] }),
+                        (() => {
+                          const ind = rubricIndicatieScore(r, mfForm.rubricNiveaus);
+                          return ind ? /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { style: { display: "flex", alignItems: "center", gap: 10, flexWrap: "wrap" }, children: [
+                            /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { className: "muted", style: { fontSize: ".8rem" }, children: [
+                              "Indicatieve score: ",
+                              /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("b", { style: { color: "var(--accent-diep)" }, children: [
+                                ind.pct,
+                                "%"
+                              ] }),
+                              " (",
+                              ind.aantal,
+                              "/",
+                              ind.totaal,
+                              " criteria beoordeeld)"
+                            ] }),
+                            /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("button", { type: "button", className: "btn btn-licht", style: { fontSize: ".76rem", padding: "4px 10px" }, onClick: () => setMfForm((f) => ({ ...f, rubric: String(ind.pct) })), children: "Gebruik als score" })
+                          ] }) : null;
+                        })(),
+                        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Veld, { label: "Rubric-score (0\u2013100, optioneel \u2014 overschrijft de beheersingsscore)", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("input", { className: "field", type: "number", min: 0, max: 100, value: mfForm.rubric, onChange: (e) => setMfForm((f) => ({ ...f, rubric: e.target.value })), placeholder: "bv. 75" }) })
+                      ] }),
+                      mfFout && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { className: "afrond-melding", role: "alert", children: mfFout }),
+                      /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "rubric-acties", children: [
+                        /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("button", { type: "button", className: "admin-btn-sec", "data-ma": "annuleren", onClick: () => setMfRec(null), children: [
+                          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: "x", size: 14 }),
+                          " Annuleren"
+                        ] }),
+                        /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { className: "ma-vervolg", children: [
+                          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("button", { type: "button", className: "admin-btn-sec", "data-ma": "bespreken", disabled: mfBusy, onClick: () => bewaarMentorFeedback("bespreken"), children: "Bespreken" }),
+                          /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("button", { type: "button", className: "admin-btn-sec", "data-ma": "aanvullen", disabled: mfBusy, onClick: () => bewaarMentorFeedback("aanvullen"), children: "Vraag aanvulling" }),
+                          /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("button", { type: "button", className: "btn btn-accent rubric-opslaan", "data-ma": "afronden", disabled: mfBusy, onClick: () => bewaarMentorFeedback("afronden"), style: { opacity: mfBusy ? 0.6 : 1 }, children: [
+                            /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: "check", size: 15 }),
+                            " ",
+                            mfBusy ? "Opslaan\u2026" : "Beoordeling opslaan"
+                          ] })
                         ] })
                       ] })
-                    ] })
-                  ] }) : /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { style: { marginTop: 8, paddingTop: 8, borderTop: "1px solid var(--lijn-fijn)" }, children: [
-                    /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("button", { className: "btn btn-licht ll-mini", onClick: () => openMentorForm(r), children: [
-                      /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: "spark", size: 13 }),
-                      " ",
-                      r.alpe && r.alpe.mentorfeedback ? "Beoordeling bijwerken" : "Feedback geven"
-                    ] }),
-                    r.thema === PG_THEMA_KEY && onOntwikkelnotitie && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("button", { className: "btn btn-licht ll-mini", "data-pg": "notitie-open", style: { marginLeft: 6 }, onClick: () => {
-                      setNotitieGelukt(null);
-                      setNotitieRec(r);
-                    }, children: [
-                      /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: "gesprek", size: 13 }),
-                      " ",
-                      r.alpe && r.alpe.ontwikkelnotitie ? "Notitie bijwerken" : "Ontwikkelnotitie"
-                    ] }),
-                    notitieGelukt === r.id && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { className: "rubric-gelukt", role: "status", children: [
-                      /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: "check", size: 13 }),
-                      " Notitie opgeslagen"
-                    ] }),
-                    r.alpe && r.alpe.ontwikkelnotitie && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { style: { marginTop: 10 }, children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(OntwikkelnotitieKaart, { n: r.alpe.ontwikkelnotitie, weergave: "mentor" }) }),
-                    notitieRec && notitieRec.id === r.id && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(
-                      OntwikkelnotitieFormulier,
-                      {
-                        rec: notitieRec,
-                        door: gebruiker && gebruiker.naam,
-                        onSluit: () => setNotitieRec(null),
-                        onBewaar: async (n) => {
-                          const uit = await onOntwikkelnotitie(notitieRec, n);
-                          if (!(uit && uit.ok === false)) setNotitieGelukt(notitieRec.id);
-                          return uit;
-                        }
-                      }
-                    ),
-                    mfGelukt === r.id && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { className: "rubric-gelukt", role: "status", children: [
-                      /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: "check", size: 13 }),
-                      " Beoordeling opgeslagen",
-                      mfVolgende && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("button", { type: "button", className: "rubric-volgende", onClick: naarVolgende, children: [
-                        "Volgende: ",
-                        mfVolgende.l.naam,
-                        " \xB7 ",
-                        mfVolgende.r.data && mfVolgende.r.data.titel || themaLabel(mfVolgende.r.thema),
-                        " \u2192"
+                    ] }) : /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { style: { marginTop: 8, paddingTop: 8, borderTop: "1px solid var(--lijn-fijn)" }, children: [
+                      /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("button", { className: "btn btn-licht ll-mini", onClick: () => openMentorForm(r), children: [
+                        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: "spark", size: 13 }),
+                        " ",
+                        r.alpe && r.alpe.mentorfeedback ? "Beoordeling bijwerken" : "Feedback geven"
                       ] }),
-                      N.van === "acties" && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("button", { type: "button", className: "rubric-volgende", "data-ma": "terug-lijst", onClick: () => {
-                        setMfGelukt(null);
-                        setMfVolgende(null);
-                        sluitNav();
+                      r.thema === PG_THEMA_KEY && onOntwikkelnotitie && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("button", { className: "btn btn-licht ll-mini", "data-pg": "notitie-open", style: { marginLeft: 6 }, onClick: () => {
+                        setNotitieGelukt(null);
+                        setNotitieRec(r);
                       }, children: [
-                        "Terug naar ",
-                        { bekijken: "Te bekijken", gesprek: "Gesprek nodig", geen: "Bijgewerkt", alle: "Alle open acties" }[N.actieFilter] || "het overzicht"
+                        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: "gesprek", size: 13 }),
+                        " ",
+                        r.alpe && r.alpe.ontwikkelnotitie ? "Notitie bijwerken" : "Ontwikkelnotitie"
+                      ] }),
+                      notitieGelukt === r.id && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { className: "rubric-gelukt", role: "status", children: [
+                        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: "check", size: 13 }),
+                        " Notitie opgeslagen"
+                      ] }),
+                      r.alpe && r.alpe.ontwikkelnotitie && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { style: { marginTop: 10 }, children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(OntwikkelnotitieKaart, { n: r.alpe.ontwikkelnotitie, weergave: "mentor" }) }),
+                      notitieRec && notitieRec.id === r.id && /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(
+                        OntwikkelnotitieFormulier,
+                        {
+                          rec: notitieRec,
+                          door: gebruiker && gebruiker.naam,
+                          onSluit: () => setNotitieRec(null),
+                          onBewaar: async (n) => {
+                            const uit = await onOntwikkelnotitie(notitieRec, n);
+                            if (!(uit && uit.ok === false)) setNotitieGelukt(notitieRec.id);
+                            return uit;
+                          }
+                        }
+                      ),
+                      mfGelukt === r.id && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("span", { className: "rubric-gelukt", role: "status", children: [
+                        /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: "check", size: 13 }),
+                        " Beoordeling opgeslagen",
+                        mfVolgende && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("button", { type: "button", className: "rubric-volgende", onClick: naarVolgende, children: [
+                          "Volgende: ",
+                          mfVolgende.l.naam,
+                          " \xB7 ",
+                          mfVolgende.r.data && mfVolgende.r.data.titel || themaLabel(mfVolgende.r.thema),
+                          " \u2192"
+                        ] }),
+                        N.van === "acties" && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("button", { type: "button", className: "rubric-volgende", "data-ma": "terug-lijst", onClick: () => {
+                          setMfGelukt(null);
+                          setMfVolgende(null);
+                          sluitNav();
+                        }, children: [
+                          "Terug naar ",
+                          { bekijken: "Te bekijken", gesprek: "Gesprek nodig", geen: "Bijgewerkt", alle: "Alle open acties" }[N.actieFilter] || "het overzicht"
+                        ] })
                       ] })
-                    ] })
-                  ] }))
-                ] }, r.id);
+                    ] }))
+                  ] }, r.id);
+                };
                 const lpOmg = (() => {
                   try {
                     return omgevingVanLeerling(l, recordsVanLeerling(alle || [], l));
@@ -104562,22 +104915,10 @@ ${String(stapTekst).slice(0, 900)}` : ""
                         zetNav({ leerlingId: x.id, llTab: "", llPaneel: "", llOpen: "", llWerk: "", llFilter: "", llWerkVan: "" }, { vervang: true });
                       };
                       return /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "lp-wissel", role: "navigation", "aria-label": "Leerling wisselen", children: [
-                        /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("button", { className: "lp-terug", "data-ma": "terug", onClick: () => {
-                          if (N.van === "acties") {
-                            setMfRec(null);
-                            sluitNav();
-                          } else if (tab === "werk" && N.llWerkVan !== "overzicht" && (N.llWerk || mfRec && alleRecs.some((x) => x && x.id === mfRec.id))) sluitWerk();
-                          else if (tab) {
-                            setMfRec(null);
-                            terugNaarOverzicht();
-                          } else {
-                            setMfRec(null);
-                            sluitNav();
-                          }
-                        }, children: [
+                        /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("button", { className: "lp-terug", ...bfOpen ? {} : { "data-ma": "terug" }, onClick: terugActie, children: [
                           /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: "left", size: 15 }),
                           " ",
-                          N.van === "acties" ? "Terug naar " + ({ bekijken: "Te bekijken", gesprek: "Gesprek nodig", geen: "Bijgewerkt", alle: "Alle open acties" }[N.actieFilter] || "het overzicht") : tab === "werk" && N.llWerkVan !== "overzicht" && (N.llWerk || mfRec && alleRecs.some((x) => x && x.id === mfRec.id)) ? "Terug naar al het werk" : tab ? "Terug naar het overzicht" : "Terug naar " + openKlas.naam
+                          terugLabel()
                         ] }),
                         lln.length > 1 && /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "lp-wissel-rechts", children: [
                           /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("button", { type: "button", className: "lp-wissel-knop", "aria-label": "Vorige leerling" + (ix > 0 ? ": " + lln[ix - 1].naam : ""), disabled: ix <= 0, onClick: () => naar(lln[ix - 1]), children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: "left", size: 16 }) }),
@@ -104732,7 +105073,7 @@ ${String(stapTekst).slice(0, 900)}` : ""
                             /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Icon, { name: "chevron", size: 13 })
                           ] })
                         ] }),
-                        recent.length ? /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { className: "lp-werklijst", children: recent.map(werkRij) }) : /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { className: "lp-stil", children: "Er is nog geen werk ingeleverd." })
+                        recent.length ? /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(ThemaLint, { wat: "werk", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("div", { className: "lp-werklijst g6-tl-baan", children: recent.map(werkRij) }) }) : /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { className: "lp-stil", children: "Er is nog geen werk ingeleverd." })
                       ] }),
                       /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("section", { className: "lp-blok lp-ontwikkeling", "aria-labelledby": "lp-ontw", children: [
                         /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)("div", { className: "lp-sectiekop", children: [
@@ -110768,9 +111109,10 @@ KRITIEK \u2014 GEEN AANNAMES: vul een onderdeel UITSLUITEND wanneer de antwoorde
       const d = bron && bron.data || {};
       setBuilderHervat({
         thema: bron.thema || d.thema || null,
-        subs: d.subthema ? [d.subthema] : [],
+        subs: d.subthema ? [d.subthema] : Array.isArray(bron.subs) ? bron.subs : [],
+        niveau: bron.niveau || d.niveau || null,
         n: Date.now(),
-        bericht: `Transfer: je gebruikt wat je leerde bij "${d.titel || "je uitdaging"}" nu ${ctx.kort}. Kies of houd je subthema en je niveau.`,
+        bericht: `Transfer: je gebruikt wat je leerde bij "${d.titel || "je uitdaging"}" nu ${ctx.kort}. ${d.subthema || Array.isArray(bron.subs) && bron.subs.length ? "Je subthema en niveau staan klaar; pas ze aan als je wilt en druk op Genereer." : "Je niveau staat klaar; kies een subthema en druk op Genereer."}`,
         transfer: { verwijzing: transferVerwijzing(bron, ctx), situatie: ctx.situatie }
       });
       setActiveChallengeRoute(bron.route || d.route || null);
@@ -112170,6 +112512,8 @@ KRITIEK \u2014 GEEN AANNAMES: vul een onderdeel UITSLUITEND wanneer de antwoorde
               ProjectView,
               {
                 project: actiefProject,
+                bewijsApi: platform && platform.bewijs,
+                gebruiker,
                 onBewaar: async (p) => {
                   await bewaarProject(p);
                 },
